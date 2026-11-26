@@ -1,10 +1,10 @@
 {
   "meta": {
     "gender": "women",
-    "updatedAt": "2026-11-25T10:03:00.000Z",
-    "effectiveDate": "2026-11-25",
-    "generatedAt": "2026-11-25 10:03",
-    "fetchedAt": "2026-11-25T15:25:15.534Z",
+    "updatedAt": "2026-11-26T10:03:00.000Z",
+    "effectiveDate": "2026-11-26",
+    "generatedAt": "2026-11-26 10:03",
+    "fetchedAt": "2026-11-26T14:55:56.473Z",
     "totalPlayers": 139
   },
   "players": [
@@ -463,13 +463,13 @@
     },
     {
       "rank": 76,
-      "name": "Karolína Hochmanová",
-      "regNumber": "1144"
-    },
-    {
-      "rank": 84,
       "name": "Ladislava Pitelová",
       "regNumber": "7441"
+    },
+    {
+      "rank": 76,
+      "name": "Karolína Hochmanová",
+      "regNumber": "1144"
     },
     {
       "rank": 85,
