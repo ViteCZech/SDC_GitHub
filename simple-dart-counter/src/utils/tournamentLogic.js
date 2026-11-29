@@ -931,7 +931,7 @@ function collectPromotedPlayersRanked(groups, toTake, matches) {
     const groupMatches = (matches || []).filter((m) => (m.groupId ?? m.group) === groupId);
     const standings = calculateGroupStandings(g.players || [], groupMatches)
       .filter((p) => !p?.isWithdrawn);
-    return { groupName, standings };
+    return { groupId, groupName, standings };
   });
 
   const promoted = [];
@@ -947,6 +947,7 @@ function collectPromotedPlayersRanked(groups, toTake, matches) {
           playerName: p.name ?? p.id ?? '?',
           groupRank: rank + 1,
           groupName: gm.groupName,
+          groupId: gm.groupId,
         });
       }
     }
@@ -1476,6 +1477,134 @@ export function getBracketWinLegsForRound(roundIndex, baseLegs = 3, prelimLegs) 
   return base + ri;
 }
 
+/** Klíč skupiny na slotu 1. kola. BYE skupinu nemá a nesmí se hýbat. */
+function bracketSlotGroupKey(slot) {
+  if (!slot || slot.isBye) return null;
+  const id = slot.groupId != null && slot.groupId !== '' ? slot.groupId : slot.group;
+  if (id == null || id === '') return null;
+  return String(id);
+}
+
+function bracketFirstRoundSameGroup(slots, matchIndex) {
+  const a = slots[matchIndex * 2];
+  const b = slots[matchIndex * 2 + 1];
+  if (!a || !b || a.isBye || b.isBye) return false;
+  const ga = bracketSlotGroupKey(a);
+  const gb = bracketSlotGroupKey(b);
+  return ga != null && ga === gb;
+}
+
+/**
+ * Ochrana 1. kola: dvojice ze stejné skupiny (mimo BYE) se roztrhne.
+ * Hůře nasazený hráč se vymění se soupeřem z jiného zápasu, pokud tím nevznikne nová shoda.
+ * Volné losy zůstávají na svých slotech (nejvyšší seedy).
+ */
+function separateSameGroupFirstRound(slots) {
+  const matchCount = slots.length / 2;
+  for (let pass = 0; pass < matchCount; pass++) {
+    let fixed = false;
+    for (let i = 0; i < matchCount; i++) {
+      if (!bracketFirstRoundSameGroup(slots, i)) continue;
+      const ia = i * 2;
+      const ib = ia + 1;
+      const worseIdx = (slots[ia].seedNum ?? 0) >= (slots[ib].seedNum ?? 0) ? ia : ib;
+
+      const candidates = [];
+      for (let j = 0; j < matchCount; j++) {
+        if (j === i) continue;
+        for (const idx of [j * 2, j * 2 + 1]) {
+          if (slots[idx] && !slots[idx].isBye) candidates.push(idx);
+        }
+      }
+      candidates.sort((left, right) => {
+        const seedDelta = (slots[right].seedNum ?? 0) - (slots[left].seedNum ?? 0);
+        if (seedDelta !== 0) return seedDelta;
+        return left - right;
+      });
+
+      for (const candIdx of candidates) {
+        const candMatch = Math.floor(candIdx / 2);
+        const tmp = slots[worseIdx];
+        slots[worseIdx] = slots[candIdx];
+        slots[candIdx] = tmp;
+        if (!bracketFirstRoundSameGroup(slots, i) && !bracketFirstRoundSameGroup(slots, candMatch)) {
+          fixed = true;
+          break;
+        }
+        const revert = slots[worseIdx];
+        slots[worseIdx] = slots[candIdx];
+        slots[candIdx] = revert;
+      }
+      if (fixed) break;
+    }
+    if (!fixed) break;
+  }
+}
+
+function bracketHalfGroupCounts(slots, fromMatch, toMatch) {
+  const counts = new Map();
+  for (let i = fromMatch; i < toMatch; i++) {
+    for (const slot of [slots[i * 2], slots[i * 2 + 1]]) {
+      const key = bracketSlotGroupKey(slot);
+      if (!key) continue;
+      counts.set(key, (counts.get(key) || 0) + 1);
+    }
+  }
+  return counts;
+}
+
+function bracketHalfHasGroupCollision(counts) {
+  for (const count of counts.values()) {
+    if (count > 1) return true;
+  }
+  return false;
+}
+
+function bracketMatchHasBye(slots, matchIndex) {
+  const a = slots[matchIndex * 2];
+  const b = slots[matchIndex * 2 + 1];
+  return !!(a?.isBye || b?.isBye);
+}
+
+/**
+ * Ochrana polovin až do finále.
+ * U 8-pavouka jsou poloviny m0+m1 a m2+m3. Když v polovině leží dva hráči
+ * ze stejné skupiny a prohození prostředních zápasů (hranice polovin) kolizi
+ * v obou polovinách odstraní, prohodí se celé zápasy. Zápas s BYE se nehýbe.
+ */
+function separateSameGroupBracketHalves(slots) {
+  const matchCount = slots.length / 2;
+  if (matchCount < 4 || matchCount % 2 !== 0) return;
+  const half = matchCount / 2;
+  const upperMid = half - 1;
+  const lowerMid = half;
+  if (bracketMatchHasBye(slots, upperMid) || bracketMatchHasBye(slots, lowerMid)) return;
+
+  const beforeUpper = bracketHalfGroupCounts(slots, 0, half);
+  const beforeLower = bracketHalfGroupCounts(slots, half, matchCount);
+  if (!bracketHalfHasGroupCollision(beforeUpper) && !bracketHalfHasGroupCollision(beforeLower)) return;
+
+  const upperAt = upperMid * 2;
+  const lowerAt = lowerMid * 2;
+  const upperA = slots[upperAt];
+  const upperB = slots[upperAt + 1];
+  slots[upperAt] = slots[lowerAt];
+  slots[upperAt + 1] = slots[lowerAt + 1];
+  slots[lowerAt] = upperA;
+  slots[lowerAt + 1] = upperB;
+
+  const afterUpper = bracketHalfGroupCounts(slots, 0, half);
+  const afterLower = bracketHalfGroupCounts(slots, half, matchCount);
+  if (bracketHalfHasGroupCollision(afterUpper) || bracketHalfHasGroupCollision(afterLower)) {
+    const revertA = slots[upperAt];
+    const revertB = slots[upperAt + 1];
+    slots[upperAt] = slots[lowerAt];
+    slots[upperAt + 1] = slots[lowerAt + 1];
+    slots[lowerAt] = revertA;
+    slots[lowerAt + 1] = revertB;
+  }
+}
+
 /**
  * Vygeneruje strukturu KO pavouka s oficiálním nasazením a podporou volných losů.
  * @param {Array<{groupId?: string, id?: string, name?: string, players: Array}>} groups
@@ -1547,14 +1676,29 @@ export function generateBracketStructure(groups, promotersCount, baseLegs = 3, m
       if (!pp) {
         return { id: `bye-${seedNum}`, isBye: true, name: BRACKET_BYE_LABEL };
       }
+      if (waveSeedPlayers) {
+        return {
+          isBye: false,
+          playerId: pp.playerId,
+          playerName: pp.playerName,
+        };
+      }
       return {
         isBye: false,
         playerId: pp.playerId,
         playerName: pp.playerName,
+        seedNum,
+        group: pp.groupName ?? null,
+        groupId: pp.groupId ?? null,
       };
     }
     return { id: `bye-${seedNum}`, isBye: true, name: BRACKET_BYE_LABEL };
   });
+
+  if (!waveSeedPlayers) {
+    separateSameGroupFirstRound(initialSlots);
+    separateSameGroupBracketHalves(initialSlots);
+  }
 
   const rounds = [];
 

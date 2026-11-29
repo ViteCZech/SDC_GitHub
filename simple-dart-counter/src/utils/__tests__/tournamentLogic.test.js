@@ -856,6 +856,99 @@ describe('přechod skupin → KO pavouk (groups_bracket)', () => {
     );
     expect([...allIds].sort()).toEqual(['a1', 'a2', 'b1', 'b2', 'c1', 'c2']);
   });
+
+  it('3 skupiny × 2 postupující: A1/BYE, C1–B2, A2–C2, B1/BYE a stejná skupina až ve finále', () => {
+    const mkGroup = (gid, ids) => ({
+      groupId: gid,
+      name: gid,
+      players: ids.map((id) => player(id, { name: id.toUpperCase() })),
+    });
+    const groups = [
+      mkGroup('A', ['a1', 'a2', 'a3']),
+      mkGroup('B', ['b1', 'b2', 'b3']),
+      mkGroup('C', ['c1', 'c2', 'c3']),
+    ];
+    const wins = (p1, p2, groupId) =>
+      completedMatch({ p1, p2, winner: p1, p1Legs: 2, p2Legs: 0, groupId });
+    const matches = [
+      wins('a1', 'a2', 'A'),
+      wins('a1', 'a3', 'A'),
+      wins('a2', 'a3', 'A'),
+      wins('b1', 'b2', 'B'),
+      wins('b1', 'b3', 'B'),
+      wins('b2', 'b3', 'B'),
+      wins('c1', 'c2', 'C'),
+      wins('c1', 'c3', 'C'),
+      wins('c2', 'c3', 'C'),
+    ];
+
+    const rounds = generateBracketStructure(groups, 2, 3, matches);
+    const r1 = rounds[0].matches;
+    expect(r1.map((m) => m.id)).toEqual(['r1-m0', 'r1-m1', 'r1-m2', 'r1-m3']);
+    expect(r1[0]).toMatchObject({
+      status: 'completed',
+      player1Id: 'a1',
+      player2Id: null,
+      winnerId: 'a1',
+      player1Name: 'A1',
+      player2Name: 'Volný los',
+    });
+    expect(r1[1]).toMatchObject({
+      status: 'pending',
+      player1Id: 'c1',
+      player2Id: 'b2',
+      winnerId: null,
+      player1Name: 'C1',
+      player2Name: 'B2',
+    });
+    expect(r1[2]).toMatchObject({
+      status: 'pending',
+      player1Id: 'a2',
+      player2Id: 'c2',
+      winnerId: null,
+      player1Name: 'A2',
+      player2Name: 'C2',
+    });
+    expect(r1[3]).toMatchObject({
+      status: 'completed',
+      player1Id: 'b1',
+      player2Id: null,
+      winnerId: 'b1',
+      player1Name: 'B1',
+      player2Name: 'Volný los',
+    });
+
+    for (const m of rounds.flatMap((round) => round.matches)) {
+      expect(m).not.toHaveProperty('seedNum');
+      expect(m).not.toHaveProperty('group');
+      expect(m).not.toHaveProperty('groupId');
+    }
+
+    const groupOfName = (name) => (name && name !== 'Volný los' ? name[0] : null);
+    for (const m of r1) {
+      const g1 = groupOfName(m.player1Name);
+      const g2 = groupOfName(m.player2Name);
+      if (g1 && g2) expect(g1).not.toBe(g2);
+    }
+
+    const namesIn = (slice) =>
+      slice.flatMap((m) => [m.player1Name, m.player2Name]).map(groupOfName).filter(Boolean);
+    const upper = namesIn(r1.slice(0, 2));
+    const lower = namesIn(r1.slice(2));
+    for (const half of [upper, lower]) {
+      expect(new Set(half).size).toBe(half.length);
+    }
+    for (const group of ['A', 'B', 'C']) {
+      expect(upper).toContain(group);
+      expect(lower).toContain(group);
+    }
+
+    expect(rounds[1].matches).toHaveLength(2);
+    expect(rounds[1].matches[0].player1Id).toBe('a1');
+    expect(rounds[1].matches[1].player2Id).toBe('b1');
+    expect(rounds[1].matches[0].player1Id?.[0]).not.toBe(rounds[1].matches[0].player2Id?.[0]);
+    expect(rounds[1].matches[1].player1Id?.[0]).not.toBe(rounds[1].matches[1].player2Id?.[0]);
+  });
 });
 
 describe('tournamentRanking – zámek losu / snapshot', () => {

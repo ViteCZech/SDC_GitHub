@@ -1,0 +1,23 @@
+{
+  "1": "lanRelayConfig.js",
+  "3": "doublesReferee.js",
+  "5": "main.jsx",
+  "6": "translations.js",
+  "14": "react",
+  "27": "ref_node_fs",
+  "32": "ref_vitest",
+  "34": "lanRelay.js",
+  "40": "createLanStore",
+  "45": "TournamentBracketView.jsx",
+  "47": "App.jsx",
+  "53": "preregStorage.js",
+  "64": "TournamentGroupsView.jsx",
+  "66": "groupParallelPlay.js",
+  "69": "tournamentLogic.test.js",
+  "70": "calculateLiveTournamentEndPrediction",
+  "77": "tabletBoardSchedule.js",
+  "78": "wsLite.js",
+  "79": "scripts",
+  "80": "HomeOnlineMenu.jsx",
+  "81": "@testing-library/jest-dom"
+}
