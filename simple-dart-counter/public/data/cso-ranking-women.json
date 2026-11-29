@@ -1,10 +1,10 @@
 {
   "meta": {
     "gender": "women",
-    "updatedAt": "2026-11-28T10:03:00.000Z",
-    "effectiveDate": "2026-11-28",
-    "generatedAt": "2026-11-28 10:03",
-    "fetchedAt": "2026-11-28T14:01:19.305Z",
+    "updatedAt": "2026-11-29T10:03:00.000Z",
+    "effectiveDate": "2026-11-29",
+    "generatedAt": "2026-11-29 10:03",
+    "fetchedAt": "2026-11-29T14:03:19.894Z",
     "totalPlayers": 139
   },
   "players": [
@@ -191,18 +191,18 @@
     },
     {
       "rank": 33,
-      "name": "Tereza Doubravová",
-      "club": "PV-Knihovna Olomouc",
-      "regNumber": "6233"
-    },
-    {
-      "rank": 34,
       "name": "Martina Holubová",
       "club": "Kingsburry Darts",
       "regNumber": "5625"
     },
     {
-      "rank": 34,
+      "rank": 33,
+      "name": "Tereza Doubravová",
+      "club": "PV-Knihovna Olomouc",
+      "regNumber": "6233"
+    },
+    {
+      "rank": 35,
       "name": "Žaneta Šmejcová",
       "regNumber": "5506"
     },
