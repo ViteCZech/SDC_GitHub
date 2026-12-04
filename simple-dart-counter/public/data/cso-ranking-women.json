@@ -1,10 +1,10 @@
 {
   "meta": {
     "gender": "women",
-    "updatedAt": "2026-12-03T04:03:00.000Z",
-    "effectiveDate": "2026-12-03",
-    "generatedAt": "2026-12-03 04:03",
-    "fetchedAt": "2026-12-03T04:47:50.142Z",
+    "updatedAt": "2026-12-04T04:03:00.000Z",
+    "effectiveDate": "2026-12-04",
+    "generatedAt": "2026-12-04 04:03",
+    "fetchedAt": "2026-12-04T05:50:37.771Z",
     "totalPlayers": 139
   },
   "players": [
@@ -153,14 +153,14 @@
     },
     {
       "rank": 26,
-      "name": "Romana Csemerová",
-      "club": "Mouchy v medu",
-      "regNumber": "5086"
+      "name": "Michaela  Kolářová",
+      "regNumber": "7349"
     },
     {
       "rank": 27,
-      "name": "Michaela  Kolářová",
-      "regNumber": "7349"
+      "name": "Romana Csemerová",
+      "club": "Mouchy v medu",
+      "regNumber": "5086"
     },
     {
       "rank": 28,
