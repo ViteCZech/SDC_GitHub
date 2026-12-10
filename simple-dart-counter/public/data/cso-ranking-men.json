@@ -1,11 +1,11 @@
 {
   "meta": {
     "gender": "men",
-    "updatedAt": "2026-12-09T16:01:00.000Z",
-    "effectiveDate": "2026-12-09",
-    "generatedAt": "2026-12-09 16:01",
-    "fetchedAt": "2026-12-09T18:46:40.184Z",
-    "totalPlayers": 1882
+    "updatedAt": "2026-12-10T16:01:00.000Z",
+    "effectiveDate": "2026-12-10",
+    "generatedAt": "2026-12-10 16:01",
+    "fetchedAt": "2026-12-10T20:43:35.143Z",
+    "totalPlayers": 1881
   },
   "players": [
     {
@@ -296,15 +296,15 @@
     },
     {
       "rank": 49,
-      "name": "Tomáš Mikulka",
-      "club": "Black Panthers",
-      "regNumber": "6361"
-    },
-    {
-      "rank": 50,
       "name": "Marek Lang",
       "club": "Pivní Baroni",
       "regNumber": "5750"
+    },
+    {
+      "rank": 50,
+      "name": "Tomáš Mikulka",
+      "club": "Black Panthers",
+      "regNumber": "6361"
     },
     {
       "rank": 51,
@@ -504,21 +504,21 @@
     },
     {
       "rank": 84,
-      "name": "Radek Šenec",
-      "club": "Vostrý koně Pardubice",
-      "regNumber": "1636"
-    },
-    {
-      "rank": 85,
       "name": "Michal  Kašpárek",
       "club": "Terryho máma",
       "regNumber": "4507"
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "Pavel Drtil",
       "club": "Klub 44 Liberec",
       "regNumber": "16"
+    },
+    {
+      "rank": 86,
+      "name": "Radek Šenec",
+      "club": "Vostrý koně Pardubice",
+      "regNumber": "1636"
     },
     {
       "rank": 87,
@@ -581,44 +581,44 @@
     },
     {
       "rank": 97,
-      "name": "Adam Rezek",
-      "club": "ATK",
-      "regNumber": "4266"
-    },
-    {
-      "rank": 97,
       "name": "Jiří Čáp",
       "regNumber": "6265"
     },
     {
-      "rank": 99,
+      "rank": 98,
       "name": "Martin Husák",
       "club": "Cowhand Dušníky",
       "regNumber": "4463"
     },
     {
-      "rank": 99,
+      "rank": 98,
       "name": "Martin Votava",
       "club": "ATK",
       "regNumber": "67"
     },
     {
-      "rank": 101,
+      "rank": 100,
       "name": "Petr Fajmon",
       "club": "Kašna Vraclav",
       "regNumber": "1015"
     },
     {
-      "rank": 102,
+      "rank": 101,
       "name": "Tomáš Treskoň",
       "club": "SD Brno",
       "regNumber": "7043"
     },
     {
-      "rank": 102,
+      "rank": 101,
       "name": "Michal Kubík",
       "club": "Bez klubové příslušnosti",
       "regNumber": "695"
+    },
+    {
+      "rank": 103,
+      "name": "Adam Rezek",
+      "club": "ATK",
+      "regNumber": "4266"
     },
     {
       "rank": 104,
@@ -866,7 +866,7 @@
       "regNumber": "6433"
     },
     {
-      "rank": 145,
+      "rank": 146,
       "name": "Zdeněk Kyndl ml.",
       "club": "Kašna Vraclav",
       "regNumber": "3782"
@@ -885,27 +885,27 @@
     },
     {
       "rank": 149,
+      "name": "Jan Lang st.",
+      "club": "Pivní Baroni",
+      "regNumber": "5752"
+    },
+    {
+      "rank": 150,
       "name": "Simon Zábranský",
       "club": "Bejci Býčkovice",
       "regNumber": "1257"
     },
     {
-      "rank": 150,
+      "rank": 151,
       "name": "David Bašný",
       "club": "DC Mustang Knínice",
       "regNumber": "2054"
     },
     {
-      "rank": 151,
+      "rank": 152,
       "name": "Jiří Dvořák (Blatná)",
       "club": "DC Vikings Blatná",
       "regNumber": "1427"
-    },
-    {
-      "rank": 152,
-      "name": "Jan Lang st.",
-      "club": "Pivní Baroni",
-      "regNumber": "5752"
     },
     {
       "rank": 153,
@@ -914,7 +914,7 @@
       "regNumber": "6557"
     },
     {
-      "rank": 153,
+      "rank": 154,
       "name": "Pavel Králíček",
       "club": "ŠK Sokol Dobříš",
       "regNumber": "2216"
@@ -939,30 +939,30 @@
     },
     {
       "rank": 158,
+      "name": "Tadeáš Čad",
+      "club": "Vostrý koně Pardubice",
+      "regNumber": "6549"
+    },
+    {
+      "rank": 159,
       "name": "Radek Mikeska",
       "club": "Bowling Bar",
       "regNumber": "5394"
     },
     {
-      "rank": 158,
+      "rank": 159,
       "name": "Petr Džujík",
       "club": "Steel Darts Přerov",
       "regNumber": "1715"
     },
     {
-      "rank": 160,
+      "rank": 161,
       "name": "Pavel  Pászti Novák",
       "club": "Plaská Zvěř",
       "regNumber": "5203"
     },
     {
-      "rank": 160,
-      "name": "Jan Sikora",
-      "club": "DC Bull's-eye Riviéra F-M",
-      "regNumber": "5389"
-    },
-    {
-      "rank": 160,
+      "rank": 161,
       "name": "Lukáš  Kazda",
       "regNumber": "4717"
     },
@@ -973,9 +973,9 @@
     },
     {
       "rank": 163,
-      "name": "Tadeáš Čad",
-      "club": "Vostrý koně Pardubice",
-      "regNumber": "6549"
+      "name": "Jan Sikora",
+      "club": "DC Bull's-eye Riviéra F-M",
+      "regNumber": "5389"
     },
     {
       "rank": 163,
@@ -1021,23 +1021,23 @@
     },
     {
       "rank": 172,
-      "name": "Karel Váňa",
-      "club": "Steel Darts Skalička",
-      "regNumber": "4623"
-    },
-    {
-      "rank": 172,
       "name": "Pavel Sajdeman",
       "regNumber": "6144"
     },
     {
-      "rank": 174,
+      "rank": 173,
       "name": "Jan Ligus",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "4486"
     },
     {
-      "rank": 175,
+      "rank": 174,
+      "name": "Karel Váňa",
+      "club": "Steel Darts Skalička",
+      "regNumber": "4623"
+    },
+    {
+      "rank": 174,
       "name": "Jakub Jedlinský",
       "club": "Tělocvičná jednota Sokol Lukavice",
       "regNumber": "6236"
@@ -1073,7 +1073,7 @@
       "regNumber": "2095"
     },
     {
-      "rank": 180,
+      "rank": 181,
       "name": "Tomáš Doležal",
       "club": "ŠK Pivnice Radegast",
       "regNumber": "2639"
@@ -1127,21 +1127,21 @@
     },
     {
       "rank": 190,
-      "name": "David Tamchyna",
-      "club": "Vostrý koně Pardubice",
-      "regNumber": "6007"
-    },
-    {
-      "rank": 190,
       "name": "Jiří Brada",
       "club": "SD Brno",
       "regNumber": "1840"
     },
     {
-      "rank": 192,
+      "rank": 191,
       "name": "Filip Melichařík",
       "club": "Brněnská šipková z.s.",
       "regNumber": "6584"
+    },
+    {
+      "rank": 191,
+      "name": "David Tamchyna",
+      "club": "Vostrý koně Pardubice",
+      "regNumber": "6007"
     },
     {
       "rank": 193,
@@ -1216,46 +1216,46 @@
       "regNumber": "3358"
     },
     {
-      "rank": 204,
-      "name": "Jiří Řehák",
-      "club": "Steel Darts Skalička",
-      "regNumber": "2335"
+      "rank": 205,
+      "name": "Tomáš Kočenda",
+      "regNumber": "4903"
     },
     {
-      "rank": 206,
+      "rank": 205,
       "name": "Jaroslav Kraft",
       "club": "Úlet Křimice",
       "regNumber": "6804"
     },
     {
-      "rank": 206,
+      "rank": 205,
+      "name": "Jiří Řehák",
+      "club": "Steel Darts Skalička",
+      "regNumber": "2335"
+    },
+    {
+      "rank": 205,
       "name": "Tobiáš Tarič",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "6173"
     },
     {
-      "rank": 208,
+      "rank": 209,
       "name": "Kryštof Kazda",
       "club": "Kašna Vraclav",
       "regNumber": "4497"
     },
     {
-      "rank": 208,
+      "rank": 209,
       "name": "Dominik Hořejší",
       "regNumber": "7200"
     },
     {
-      "rank": 210,
-      "name": "Tomáš Kočenda",
-      "regNumber": "4903"
-    },
-    {
-      "rank": 210,
+      "rank": 211,
       "name": "Petr Sinkule",
       "regNumber": "7107"
     },
     {
-      "rank": 210,
+      "rank": 211,
       "name": "Svatopluk Huličný",
       "club": "Dalas Uničov",
       "regNumber": "4190"
@@ -1397,60 +1397,60 @@
     },
     {
       "rank": 236,
+      "name": "Michal Knedlík",
+      "regNumber": "7276"
+    },
+    {
+      "rank": 237,
       "name": "Patrik Swienczek",
       "club": "SD Brno",
       "regNumber": "5359"
     },
     {
-      "rank": 236,
+      "rank": 237,
       "name": "Jakub Kolena",
       "regNumber": "7279"
     },
     {
-      "rank": 238,
+      "rank": 239,
       "name": "Tomáš Brichta",
       "club": "SD Brno",
       "regNumber": "5476"
     },
     {
-      "rank": 238,
+      "rank": 239,
       "name": "Jiří Podhora",
       "club": "Iris Club",
       "regNumber": "806"
     },
     {
-      "rank": 238,
+      "rank": 239,
       "name": "Michal Procházka",
       "club": "DC Mustang Knínice",
       "regNumber": "1482"
     },
     {
-      "rank": 238,
+      "rank": 239,
       "name": "Martin Slobodník",
       "club": "Stiflerovci",
       "regNumber": "4038"
     },
     {
-      "rank": 242,
+      "rank": 243,
       "name": "Radek Dostál",
       "club": "Vostrý Dravci",
       "regNumber": "3459"
     },
     {
-      "rank": 242,
+      "rank": 243,
       "name": "Tomáš Rustler",
       "club": "Piráti Podbořany",
       "regNumber": "4481"
     },
     {
-      "rank": 244,
+      "rank": 245,
       "name": "Lukáš Kostner",
       "regNumber": "7074"
-    },
-    {
-      "rank": 244,
-      "name": "Michal Knedlík",
-      "regNumber": "7276"
     },
     {
       "rank": 246,
@@ -1489,18 +1489,17 @@
     },
     {
       "rank": 252,
-      "name": "Jan Prudký",
-      "club": "DC Bull's-eye Riviéra F-M",
-      "regNumber": "1925"
-    },
-    {
-      "rank": 253,
       "name": "David Zapletal",
       "club": "Black Panthers",
       "regNumber": "3989"
     },
     {
-      "rank": 253,
+      "rank": 252,
+      "name": "Oskar Vegricht",
+      "regNumber": "7277"
+    },
+    {
+      "rank": 252,
       "name": "Patrik Dědina",
       "club": "DC Sokolka Dobříš",
       "regNumber": "6277"
@@ -1518,28 +1517,29 @@
     },
     {
       "rank": 256,
-      "name": "Oskar Vegricht",
-      "regNumber": "7277"
-    },
-    {
-      "rank": 256,
       "name": "Miroslav Vaculík",
       "regNumber": "5699"
     },
     {
-      "rank": 259,
+      "rank": 258,
       "name": "Tomáš Waloszek",
       "club": "DC Pokratice",
       "regNumber": "1235"
     },
     {
-      "rank": 259,
+      "rank": 258,
       "name": "Jan Klimt",
       "club": "ŠK Křižáci Barrandov",
       "regNumber": "6378"
     },
     {
-      "rank": 261,
+      "rank": 260,
+      "name": "Jan Prudký",
+      "club": "DC Bull's-eye Riviéra F-M",
+      "regNumber": "1925"
+    },
+    {
+      "rank": 260,
       "name": "Ondřej Skalický",
       "club": "DC NoA!m",
       "regNumber": "3593"
@@ -1582,71 +1582,71 @@
     },
     {
       "rank": 267,
+      "name": "Libor Chybík",
+      "regNumber": "4864"
+    },
+    {
+      "rank": 267,
       "name": "Stanislav Dostálek",
       "club": "Akademie DC",
       "regNumber": "1550"
     },
     {
-      "rank": 269,
+      "rank": 270,
       "name": "Jiří  Holub",
       "club": "Vostrý koně Pardubice",
       "regNumber": "5730"
     },
     {
-      "rank": 269,
+      "rank": 270,
       "name": "Daniel Pomeje",
       "club": "Eden",
       "regNumber": "2498"
     },
     {
-      "rank": 269,
+      "rank": 270,
       "name": "Maxmilián Olík",
       "regNumber": "6619"
     },
     {
-      "rank": 269,
+      "rank": 270,
       "name": "Pavel Kašuba",
       "club": "Tučňáci Nový Jičín",
       "regNumber": "5477"
     },
     {
-      "rank": 273,
+      "rank": 274,
       "name": "Miroslav Amler",
       "club": "ŠK Pivnice Radegast",
       "regNumber": "2313"
     },
     {
-      "rank": 273,
+      "rank": 274,
       "name": "Marián Eigl",
       "club": "Pivní Jistota Praha",
       "regNumber": "5390"
     },
     {
-      "rank": 275,
+      "rank": 276,
       "name": "Jiří Lakomý",
       "regNumber": "3233"
     },
     {
-      "rank": 276,
+      "rank": 277,
       "name": "Josef Korytář",
       "regNumber": "3967"
     },
     {
-      "rank": 277,
+      "rank": 278,
       "name": "Martin Hanko ml.",
       "club": "ŠK Sokol Dobříš",
       "regNumber": "4137"
     },
     {
-      "rank": 277,
+      "rank": 278,
       "name": "Lukáš Ovečka",
       "club": "U Kalicha Prostějov",
       "regNumber": "5000"
-    },
-    {
-      "rank": 279,
-      "name": "Libor Chybík",
-      "regNumber": "4864"
     },
     {
       "rank": 280,
@@ -1666,15 +1666,15 @@
       "regNumber": "4707"
     },
     {
-      "rank": 283,
+      "rank": 280,
+      "name": "Vojtěch Novotný",
+      "regNumber": "6948"
+    },
+    {
+      "rank": 284,
       "name": "Jaroslav Pavlištík",
       "club": "Hranický Šenk",
       "regNumber": "3961"
-    },
-    {
-      "rank": 283,
-      "name": "Vojtěch Novotný",
-      "regNumber": "6948"
     },
     {
       "rank": 285,
@@ -1690,91 +1690,91 @@
     },
     {
       "rank": 287,
-      "name": "Marcel Suchánek",
-      "club": "Vostrý koně Pardubice",
-      "regNumber": "5158"
-    },
-    {
-      "rank": 287,
       "name": "Jindřich  Horyna",
       "regNumber": "7156"
     },
     {
-      "rank": 289,
+      "rank": 288,
       "name": "Jiří Fojtů",
       "club": "Tučňáci Nový Jičín",
       "regNumber": "5578"
     },
     {
-      "rank": 289,
+      "rank": 288,
       "name": "Vít Vrbický",
       "club": "Š.K. AJETO",
       "regNumber": "2588"
     },
     {
-      "rank": 289,
+      "rank": 288,
       "name": "Petr Rosenzweig",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "6122"
     },
     {
-      "rank": 292,
+      "rank": 291,
       "name": "David Čermák",
       "regNumber": "5720"
     },
     {
-      "rank": 292,
+      "rank": 291,
       "name": "Petr Fiala",
       "club": "DC RR Kraslice",
       "regNumber": "4434"
     },
     {
-      "rank": 292,
+      "rank": 291,
       "name": "Boleslav Krotík",
       "club": "Cowhand Dušníky",
       "regNumber": "3998"
     },
     {
-      "rank": 295,
+      "rank": 294,
       "name": "Petr Kabelka",
       "regNumber": "7267"
     },
     {
-      "rank": 295,
+      "rank": 294,
       "name": "Michal Novák",
       "club": "Plaská Zvěř",
       "regNumber": "4097"
     },
     {
-      "rank": 295,
+      "rank": 294,
       "name": "Libor Batista",
       "club": "DC NoA!m",
       "regNumber": "2918"
     },
     {
-      "rank": 295,
+      "rank": 294,
       "name": "Vlastimil Vít",
       "club": "ŠK Sokol Dobříš",
       "regNumber": "3849"
     },
     {
-      "rank": 295,
+      "rank": 294,
       "name": "Petr Ženatý",
       "club": "Steel Darts Jičín",
       "regNumber": "5163"
     },
     {
-      "rank": 300,
+      "rank": 299,
       "name": "Tomáš  Spurný",
       "regNumber": "7275"
     },
     {
-      "rank": 300,
+      "rank": 299,
+      "name": "Marcel Suchánek",
+      "club": "Vostrý koně Pardubice",
+      "regNumber": "5158"
+    },
+    {
+      "rank": 299,
       "name": "Ondřej Zela",
       "regNumber": "6551"
     },
     {
-      "rank": 300,
+      "rank": 299,
       "name": "Mikuláš Rouč",
       "regNumber": "1466"
     },
@@ -1932,18 +1932,18 @@
     },
     {
       "rank": 329,
-      "name": "Jakub Forejt",
-      "club": "Steel darts club Vršovice",
-      "regNumber": "5916"
-    },
-    {
-      "rank": 329,
       "name": "Jiří Šmatlák",
       "club": "NAPA Darts",
       "regNumber": "4522"
     },
     {
-      "rank": 329,
+      "rank": 330,
+      "name": "Jakub Forejt",
+      "club": "Steel darts club Vršovice",
+      "regNumber": "5916"
+    },
+    {
+      "rank": 330,
       "name": "Radim Böhm",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "4968"
@@ -1974,34 +1974,34 @@
     },
     {
       "rank": 336,
+      "name": "Tomáš Kupilík",
+      "regNumber": "6947"
+    },
+    {
+      "rank": 337,
       "name": "Lukáš Kmoníček",
       "club": "Vostrý koně Pardubice",
       "regNumber": "2594"
     },
     {
-      "rank": 336,
-      "name": "Tomáš Kupilík",
-      "regNumber": "6947"
-    },
-    {
-      "rank": 338,
+      "rank": 337,
       "name": "Karel Kniezek",
       "regNumber": "7197"
     },
     {
-      "rank": 338,
+      "rank": 337,
       "name": "Jakub Žabka",
       "club": "Ostrostřelci",
       "regNumber": "5442"
     },
     {
-      "rank": 338,
+      "rank": 337,
       "name": "Zdeněk Fabišik",
       "club": "SmallBalls",
       "regNumber": "3704"
     },
     {
-      "rank": 338,
+      "rank": 337,
       "name": "Matěj Grabiec",
       "club": "Iris Club",
       "regNumber": "6123"
@@ -2126,11 +2126,6 @@
     },
     {
       "rank": 362,
-      "name": "Vojtěch  Šindelka",
-      "regNumber": "6930"
-    },
-    {
-      "rank": 362,
       "name": "Petr Pusch",
       "club": "DC Steelový Šílenci Teplice",
       "regNumber": "3639"
@@ -2148,24 +2143,29 @@
       "regNumber": "2607"
     },
     {
-      "rank": 366,
+      "rank": 365,
       "name": "Ondřej Miloš",
       "club": "Renegade's",
       "regNumber": "4596"
     },
     {
-      "rank": 366,
+      "rank": 365,
+      "name": "Vojtěch  Šindelka",
+      "regNumber": "6930"
+    },
+    {
+      "rank": 365,
       "name": "Lukáš Adámek",
       "regNumber": "3795"
     },
     {
-      "rank": 366,
+      "rank": 365,
       "name": "Marek Havlíček",
       "club": "ŠK Pivnice Radegast",
       "regNumber": "1937"
     },
     {
-      "rank": 366,
+      "rank": 365,
       "name": "Kristián Pistovčák",
       "club": "Jelen Kyjovice",
       "regNumber": "4300"
@@ -2294,12 +2294,6 @@
     },
     {
       "rank": 389,
-      "name": "Jan Fiala",
-      "club": "ŠK Sokol Dobříš",
-      "regNumber": "5602"
-    },
-    {
-      "rank": 389,
       "name": "Ondřej Jokl",
       "regNumber": "7189"
     },
@@ -2309,87 +2303,88 @@
       "regNumber": "6540"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "Jakub Zadina",
       "club": "Klub 44 Liberec",
       "regNumber": "3801"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "Jan Bobek",
       "club": "ŠK Ložisková Mafie Pšov",
       "regNumber": "5944"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "Jiří Brejcha",
       "club": "Scorpions Plzeň",
       "regNumber": "622"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "David Hrstka",
       "club": "Windson Ostrava",
       "regNumber": "5282"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "Pavel Kovařík",
       "club": "Steel Darts Jičín",
       "regNumber": "4091"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "Sebastian Angene",
       "club": "ŠK Snipers",
       "regNumber": "5594"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "Petr Koňařík",
       "club": "Scorpions Plzeň",
       "regNumber": "2137"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "Richard Wiesner",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "6338"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "Milan Jičínský",
       "club": "Mexiko Chomutov",
       "regNumber": "2500"
     },
     {
-      "rank": 394,
+      "rank": 393,
       "name": "Vojtěch Cibula",
       "club": "Pivní bar ČB",
       "regNumber": "3915"
     },
     {
-      "rank": 404,
+      "rank": 403,
       "name": "Jiří Šobr st.",
       "club": "DC Zelenáči",
       "regNumber": "1824"
     },
     {
-      "rank": 404,
+      "rank": 403,
       "name": "Václav Loudát",
       "club": "Rychlé Šípy Chrastava",
       "regNumber": "4440"
+    },
+    {
+      "rank": 403,
+      "name": "Jan Fiala",
+      "club": "ŠK Sokol Dobříš",
+      "regNumber": "5602"
     },
     {
       "rank": 406,
       "name": "Jakub Kynčl",
       "club": "Banditi z Krkonoš",
       "regNumber": "5992"
-    },
-    {
-      "rank": 406,
-      "name": "Jakub  Pelant",
-      "regNumber": "6537"
     },
     {
       "rank": 406,
@@ -2404,299 +2399,316 @@
       "regNumber": "3525"
     },
     {
-      "rank": 410,
+      "rank": 409,
       "name": "Martin Grulich",
       "regNumber": "6546"
     },
     {
-      "rank": 410,
+      "rank": 409,
       "name": "Milan Černošek",
       "regNumber": "7030"
     },
     {
-      "rank": 410,
+      "rank": 409,
       "name": "Petr Závěšický",
       "club": "DC Barflies",
       "regNumber": "4343"
     },
     {
-      "rank": 410,
+      "rank": 409,
       "name": "Marek Havel",
       "club": "Terryho máma",
       "regNumber": "1006"
     },
     {
-      "rank": 410,
+      "rank": 409,
       "name": "Václav Bomba",
       "club": "DC Radopo Kladno",
       "regNumber": "6168"
     },
     {
-      "rank": 410,
+      "rank": 409,
       "name": "Jindřich Závodník",
       "club": "Brněnská šipková z.s.",
       "regNumber": "2250"
     },
     {
-      "rank": 416,
+      "rank": 415,
       "name": "Lukáš Pups",
       "club": "The Badgers",
       "regNumber": "960"
     },
     {
-      "rank": 416,
+      "rank": 415,
+      "name": "Jakub  Pelant",
+      "regNumber": "6537"
+    },
+    {
+      "rank": 415,
       "name": "Jiří Tichý",
       "regNumber": "4854"
     },
     {
-      "rank": 416,
+      "rank": 415,
       "name": "František Stojaník",
       "club": "Bowling Bar",
       "regNumber": "5433"
     },
     {
-      "rank": 416,
+      "rank": 415,
       "name": "David Král",
       "club": "Brněnská šipková z.s.",
       "regNumber": "2047"
     },
     {
-      "rank": 416,
+      "rank": 415,
       "name": "Josef Kubánek",
       "club": "Darts Club Billiard Bar Ostrava",
       "regNumber": "3772"
     },
     {
-      "rank": 421,
+      "rank": 415,
+      "name": "Tomáš Čabla",
+      "club": "NAPA Darts",
+      "regNumber": "3743"
+    },
+    {
+      "rank": 422,
       "name": "Pavel Svoboda",
       "club": "Šipky Třešť",
       "regNumber": "5847"
     },
     {
-      "rank": 421,
+      "rank": 422,
       "name": "Roman Chudej",
       "club": "Valašské Křídla 2014",
       "regNumber": "1472"
     },
     {
-      "rank": 421,
+      "rank": 422,
       "name": "Jan Fiala",
       "club": "Plaská Zvěř",
       "regNumber": "7002"
     },
     {
-      "rank": 421,
+      "rank": 422,
       "name": "Antonín Zapletal",
       "club": "Black Panthers",
       "regNumber": "6225"
     },
     {
-      "rank": 421,
+      "rank": 422,
       "name": "Jan Boor",
       "club": "Kališníci Litoměřice",
       "regNumber": "1399"
     },
     {
-      "rank": 426,
+      "rank": 427,
       "name": "Ondřej Lukosz",
       "club": "Black Panthers",
       "regNumber": "3933"
     },
     {
-      "rank": 426,
-      "name": "Lukáš Krása",
-      "regNumber": "5385"
-    },
-    {
-      "rank": 426,
+      "rank": 427,
       "name": "Josef Klika",
       "club": "Pojď mi hop",
       "regNumber": "1631"
     },
     {
-      "rank": 429,
+      "rank": 427,
+      "name": "Daniel Čermák",
+      "club": "Vostrý koně Pardubice",
+      "regNumber": "3219"
+    },
+    {
+      "rank": 430,
       "name": "Radek Průša st.",
       "regNumber": "3951"
     },
     {
-      "rank": 429,
+      "rank": 430,
       "name": "Michal Březovják",
       "club": "Black Panthers",
       "regNumber": "2340"
     },
     {
-      "rank": 429,
+      "rank": 430,
       "name": "Gabriel Podmanický",
       "club": "Dart Vaders",
       "regNumber": "2027"
     },
     {
-      "rank": 429,
+      "rank": 430,
       "name": "Jakub Justych",
       "regNumber": "6459"
     },
     {
-      "rank": 429,
+      "rank": 430,
       "name": "Daniel Mach",
       "regNumber": "6643"
     },
     {
-      "rank": 429,
+      "rank": 430,
       "name": "Martin Žďánský",
       "regNumber": "6825"
     },
     {
-      "rank": 429,
+      "rank": 430,
+      "name": "Lukáš Krása",
+      "regNumber": "5385"
+    },
+    {
+      "rank": 430,
       "name": "Petr Zamrazil",
       "club": "ŠK Šneci Bělčice",
       "regNumber": "1718"
     },
     {
-      "rank": 429,
+      "rank": 430,
       "name": "Luboš Němec",
       "regNumber": "6544"
     },
     {
-      "rank": 437,
+      "rank": 439,
       "name": "Petr Rezek",
       "club": "Bombarďáci",
       "regNumber": "2779"
     },
     {
-      "rank": 437,
+      "rank": 439,
       "name": "Jan  Burket",
       "club": "Tělocvičná jednota Sokol Lukavice",
       "regNumber": "5157"
     },
     {
-      "rank": 437,
+      "rank": 439,
       "name": "Jiří Nakládal",
       "club": "U Kalicha Prostějov",
       "regNumber": "4671"
     },
     {
-      "rank": 437,
+      "rank": 439,
       "name": "David Ulčík",
       "club": "Axa",
       "regNumber": "4283"
     },
     {
-      "rank": 441,
+      "rank": 443,
       "name": "Michal Bosák",
       "club": "No score 100chov",
       "regNumber": "726"
     },
     {
-      "rank": 441,
+      "rank": 443,
       "name": "Jan Baláž",
       "club": "Iris Club",
       "regNumber": "1882"
     },
     {
-      "rank": 441,
+      "rank": 443,
       "name": "Vladimír Pašek",
       "regNumber": "3582"
     },
     {
-      "rank": 441,
+      "rank": 443,
       "name": "Pavel Gregar",
       "club": "Drni",
       "regNumber": "2077"
     },
     {
-      "rank": 441,
+      "rank": 443,
       "name": "Patrik Veselý",
       "regNumber": "7011"
     },
     {
-      "rank": 441,
-      "name": "Antonín Kubáň",
-      "regNumber": "3984"
-    },
-    {
-      "rank": 441,
-      "name": "Martin Zelenka",
-      "club": "Bowling Bar",
-      "regNumber": "5432"
-    },
-    {
-      "rank": 441,
-      "name": "Bohuslav Motl",
-      "regNumber": "6991"
-    },
-    {
-      "rank": 441,
-      "name": "Jan Kuneš",
-      "regNumber": "7274"
-    },
-    {
-      "rank": 450,
-      "name": "Jaroslav Faltín",
-      "club": "Kanec Most",
-      "regNumber": "4028"
-    },
-    {
-      "rank": 450,
-      "name": "Radek Švagr",
-      "regNumber": "5386"
-    },
-    {
-      "rank": 450,
-      "name": "Jiří  Grulich",
-      "club": "Steel Brothers",
-      "regNumber": "6637"
-    },
-    {
-      "rank": 450,
-      "name": "Petr Sláma",
-      "regNumber": "2836"
-    },
-    {
-      "rank": 450,
-      "name": "Petr Rogowski",
-      "club": "Sport Bar Miapr",
-      "regNumber": "6082"
-    },
-    {
-      "rank": 455,
-      "name": "Lukáš Kucián",
-      "club": "Steel Darts Hodonín",
-      "regNumber": "3920"
-    },
-    {
-      "rank": 455,
-      "name": "René Kurečka",
-      "club": "Darts Team SC Velké Meziříčí",
-      "regNumber": "5048"
-    },
-    {
-      "rank": 455,
-      "name": "Adam Nezbeda",
-      "club": "ŠK Pivnice Radegast",
-      "regNumber": "4820"
-    },
-    {
-      "rank": 455,
+      "rank": 443,
       "name": "Vlastimil Frána",
       "club": "Pivní Baroni",
       "regNumber": "6579"
     },
     {
-      "rank": 455,
+      "rank": 443,
+      "name": "Antonín Kubáň",
+      "regNumber": "3984"
+    },
+    {
+      "rank": 443,
+      "name": "Martin Zelenka",
+      "club": "Bowling Bar",
+      "regNumber": "5432"
+    },
+    {
+      "rank": 443,
+      "name": "Bohuslav Motl",
+      "regNumber": "6991"
+    },
+    {
+      "rank": 443,
+      "name": "Jan Kuneš",
+      "regNumber": "7274"
+    },
+    {
+      "rank": 453,
+      "name": "Jaroslav Faltín",
+      "club": "Kanec Most",
+      "regNumber": "4028"
+    },
+    {
+      "rank": 453,
+      "name": "Jiří  Grulich",
+      "club": "Steel Brothers",
+      "regNumber": "6637"
+    },
+    {
+      "rank": 453,
+      "name": "Petr Sláma",
+      "regNumber": "2836"
+    },
+    {
+      "rank": 453,
+      "name": "Petr Rogowski",
+      "club": "Sport Bar Miapr",
+      "regNumber": "6082"
+    },
+    {
+      "rank": 457,
+      "name": "René Kurečka",
+      "club": "Darts Team SC Velké Meziříčí",
+      "regNumber": "5048"
+    },
+    {
+      "rank": 457,
+      "name": "Adam Nezbeda",
+      "club": "ŠK Pivnice Radegast",
+      "regNumber": "4820"
+    },
+    {
+      "rank": 457,
       "name": "Zdeněk Pangrác",
       "regNumber": "6413"
     },
     {
-      "rank": 455,
+      "rank": 457,
       "name": "Igor Mrviš",
       "club": "Bowling Bar",
       "regNumber": "4719"
     },
     {
-      "rank": 455,
+      "rank": 457,
       "name": "Tomáš Chládek",
       "club": "Brněnská šipková z.s.",
       "regNumber": "5775"
+    },
+    {
+      "rank": 462,
+      "name": "Lukáš Kucián",
+      "club": "Steel Darts Hodonín",
+      "regNumber": "3920"
+    },
+    {
+      "rank": 462,
+      "name": "Radek Švagr",
+      "regNumber": "5386"
     },
     {
       "rank": 462,
@@ -2705,43 +2717,31 @@
       "regNumber": "1221"
     },
     {
-      "rank": 462,
-      "name": "Daniel Čermák",
-      "club": "Vostrý koně Pardubice",
-      "regNumber": "3219"
-    },
-    {
-      "rank": 464,
+      "rank": 465,
       "name": "Štěpán Paclt",
       "club": "Club Náplavka",
       "regNumber": "5216"
     },
     {
-      "rank": 464,
+      "rank": 465,
       "name": "Martin Zoula",
       "club": "Terryho máma",
       "regNumber": "2404"
     },
     {
-      "rank": 464,
+      "rank": 465,
       "name": "Radek Kugler",
       "club": "Piráti Podbořany",
       "regNumber": "5226"
     },
     {
-      "rank": 464,
-      "name": "Tomáš Čabla",
-      "club": "NAPA Darts",
-      "regNumber": "3743"
-    },
-    {
-      "rank": 464,
+      "rank": 465,
       "name": "Václav Mikesch",
       "club": "Eden",
       "regNumber": "3360"
     },
     {
-      "rank": 464,
+      "rank": 465,
       "name": "Josef Hošek",
       "club": "Pojď mi hop",
       "regNumber": "3116"
@@ -2805,11 +2805,6 @@
     },
     {
       "rank": 477,
-      "name": "Radek Klas st.",
-      "regNumber": "5763"
-    },
-    {
-      "rank": 477,
       "name": "Josef Holub",
       "club": "Kingsburry Darts",
       "regNumber": "5626"
@@ -2821,16 +2816,21 @@
       "regNumber": "2263"
     },
     {
-      "rank": 483,
+      "rank": 482,
       "name": "Jan Hiltbrunner",
       "club": "Legendario Plzeň",
       "regNumber": "3634"
     },
     {
-      "rank": 483,
+      "rank": 482,
       "name": "Pavel Foršt",
       "club": "Kanec Most",
       "regNumber": "6932"
+    },
+    {
+      "rank": 482,
+      "name": "Radek Klas st.",
+      "regNumber": "5763"
     },
     {
       "rank": 485,
@@ -3081,6 +3081,12 @@
     },
     {
       "rank": 525,
+      "name": "David Šmatlák",
+      "club": "NAPA Darts",
+      "regNumber": "4751"
+    },
+    {
+      "rank": 525,
       "name": "Daniel Luštinec",
       "club": "Bombarďáci",
       "regNumber": "5169"
@@ -3101,35 +3107,29 @@
       "regNumber": "6536"
     },
     {
-      "rank": 531,
+      "rank": 532,
       "name": "Daniel Kalát",
       "regNumber": "6539"
     },
     {
-      "rank": 531,
+      "rank": 532,
       "name": "Pavel Šuba",
       "club": "Šipky Třešť",
       "regNumber": "5852"
     },
     {
-      "rank": 531,
-      "name": "David Šmatlák",
-      "club": "NAPA Darts",
-      "regNumber": "4751"
-    },
-    {
-      "rank": 531,
+      "rank": 532,
       "name": "Tomáš Ujčík",
       "club": "DC Steelový Šílenci Teplice",
       "regNumber": "3378"
     },
     {
-      "rank": 531,
+      "rank": 532,
       "name": "Radek Julínek",
       "regNumber": "6310"
     },
     {
-      "rank": 531,
+      "rank": 532,
       "name": "Lukáš Novotný",
       "club": "Terryho máma",
       "regNumber": "5930"
@@ -3205,12 +3205,6 @@
     },
     {
       "rank": 547,
-      "name": "Lukáš Vyvial",
-      "club": "DC Bull's-eye Riviéra F-M",
-      "regNumber": "6640"
-    },
-    {
-      "rank": 547,
       "name": "Martin Havelka",
       "regNumber": "7280"
     },
@@ -3245,65 +3239,71 @@
       "regNumber": "4833"
     },
     {
-      "rank": 556,
+      "rank": 555,
       "name": "Matyáš  Vystrčil",
       "club": "Guru-Caffé Nekonečný příběh ...",
       "regNumber": "6577"
     },
     {
-      "rank": 556,
+      "rank": 555,
       "name": "Petr Kubík",
       "regNumber": "7066"
     },
     {
-      "rank": 556,
+      "rank": 555,
       "name": "Josef Holub",
       "club": "Kingsburry Darts",
       "regNumber": "5697"
     },
     {
-      "rank": 556,
+      "rank": 555,
       "name": "Matyáš Galuška",
       "club": "NAPA Darts",
       "regNumber": "6559"
     },
     {
-      "rank": 556,
+      "rank": 555,
       "name": "Adam Mareš",
       "club": "Banditi z Krkonoš",
       "regNumber": "6641"
     },
     {
-      "rank": 556,
+      "rank": 555,
       "name": "Karel Dupenopulos",
       "regNumber": "5497"
     },
     {
-      "rank": 562,
+      "rank": 561,
+      "name": "Lukáš Vyvial",
+      "club": "DC Bull's-eye Riviéra F-M",
+      "regNumber": "6640"
+    },
+    {
+      "rank": 561,
       "name": "Josef Fikrle",
       "club": "OKO Plzeň",
       "regNumber": "2144"
     },
     {
-      "rank": 562,
+      "rank": 561,
       "name": "Marek Hollaschke",
       "club": "Steel Darts Skalička",
       "regNumber": "6199"
     },
     {
-      "rank": 562,
+      "rank": 561,
       "name": "David Berky",
       "club": "Hex Pool ČB",
       "regNumber": "2029"
     },
     {
-      "rank": 562,
+      "rank": 561,
       "name": "Radek Kotrba",
       "club": "ŠK Velké Meziříčí",
       "regNumber": "3480"
     },
     {
-      "rank": 562,
+      "rank": 561,
       "name": "Tomáš Gasser",
       "club": "Eden",
       "regNumber": "1689"
@@ -3368,37 +3368,37 @@
       "regNumber": "7121"
     },
     {
-      "rank": 574,
-      "name": "Filip Dobřanský",
-      "club": "Vostrý koně Pardubice",
-      "regNumber": "5273"
-    },
-    {
-      "rank": 579,
+      "rank": 578,
       "name": "Stanislav Surma",
       "club": "Windson Ostrava",
       "regNumber": "804"
     },
     {
-      "rank": 579,
+      "rank": 578,
+      "name": "Jiří Švamberg",
+      "club": "Tělovýchovná jednota Kožlany z.s.",
+      "regNumber": "6855"
+    },
+    {
+      "rank": 578,
       "name": "Martin Kliment",
       "club": "Guru-Caffé Nekonečný příběh ...",
       "regNumber": "2035"
     },
     {
-      "rank": 579,
+      "rank": 578,
       "name": "Vlastimil Šmerák",
       "club": "Pivní Baroni",
       "regNumber": "6198"
     },
     {
-      "rank": 579,
+      "rank": 578,
       "name": "Antonín Müller",
       "club": "Banditi z Krkonoš",
       "regNumber": "4780"
     },
     {
-      "rank": 579,
+      "rank": 578,
       "name": "Lukáš Mareš",
       "club": "Eden",
       "regNumber": "6931"
@@ -3429,6 +3429,12 @@
     },
     {
       "rank": 584,
+      "name": "Filip Dobřanský",
+      "club": "Vostrý koně Pardubice",
+      "regNumber": "5273"
+    },
+    {
+      "rank": 584,
       "name": "Martin Filka",
       "regNumber": "7070"
     },
@@ -3449,326 +3455,320 @@
       "regNumber": "4644"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Adam Kedroň",
       "regNumber": "7281"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Roman Mudřík",
       "club": "Renegade's",
       "regNumber": "4593"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Jiří Tichý",
       "regNumber": "6986"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Ondřej Novotný",
       "club": "Desítka",
       "regNumber": "2627"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Filip Alexa",
       "club": "Samuraj Olomouc",
       "regNumber": "5782"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Kamil Baláž",
       "club": "Kanec Most",
       "regNumber": "6059"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "David Hvolka",
       "regNumber": "1592"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Václav Váňa",
       "club": "Tučňáci Nový Jičín",
       "regNumber": "6560"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Roman Příkazský",
       "club": "Brněnská šipková z.s.",
       "regNumber": "5651"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Petr Kolda",
       "club": "Terryho máma",
       "regNumber": "845"
     },
     {
-      "rank": 592,
+      "rank": 593,
       "name": "Max Valenčík",
       "regNumber": "7265"
     },
     {
-      "rank": 603,
+      "rank": 604,
       "name": "Filip Zeronik",
       "regNumber": "7353"
     },
     {
-      "rank": 603,
+      "rank": 604,
       "name": "Ondřej Kročil",
       "club": "Bowling Bar",
       "regNumber": "6043"
     },
     {
-      "rank": 603,
+      "rank": 604,
       "name": "Petr Grecman ml.",
       "regNumber": "4425"
     },
     {
-      "rank": 603,
+      "rank": 604,
       "name": "Martin Chvojka",
       "club": "Bombarďáci",
       "regNumber": "5316"
     },
     {
-      "rank": 603,
-      "name": "Viktor Bukač",
-      "club": "Mendosino Joint 902 10",
-      "regNumber": "214"
-    },
-    {
-      "rank": 603,
-      "name": "Tomáš Dinter",
-      "club": "Jelen Kyjovice",
-      "regNumber": "5482"
-    },
-    {
-      "rank": 603,
-      "name": "Jan Nepraš",
-      "regNumber": "7343"
-    },
-    {
-      "rank": 603,
-      "name": "Vilém Mičulka",
-      "club": "Tučňáci Nový Jičín",
-      "regNumber": "5485"
-    },
-    {
-      "rank": 603,
-      "name": "Šimon Šimík",
-      "regNumber": "7082"
-    },
-    {
-      "rank": 603,
-      "name": "Petr Hindi",
-      "club": "Bejvávalo u Kolečka - spolek",
-      "regNumber": "4053"
-    },
-    {
-      "rank": 603,
-      "name": "Tomáš Navrátil",
-      "club": "Piráti Podbořany",
-      "regNumber": "6889"
-    },
-    {
-      "rank": 603,
-      "name": "Josef Mihalkanin",
-      "club": "DARTS CLUB ORLOVÁ",
-      "regNumber": "5772"
-    },
-    {
-      "rank": 603,
-      "name": "Vladimír Klíma",
-      "regNumber": "6532"
-    },
-    {
-      "rank": 603,
-      "name": "Vilém Šedivý",
-      "club": "Barbaři Vysoké Mýto",
-      "regNumber": "1736"
-    },
-    {
-      "rank": 603,
-      "name": "Miroslav Janeček",
-      "regNumber": "4944"
-    },
-    {
-      "rank": 618,
-      "name": "Robert Holcát",
-      "club": "ŠK Sokol Dobříš",
-      "regNumber": "6384"
-    },
-    {
-      "rank": 618,
-      "name": "Robert Kalát",
-      "club": "Terryho máma",
-      "regNumber": "2321"
-    },
-    {
-      "rank": 618,
-      "name": "Michal Hutňan",
-      "club": "Jelen Kyjovice",
-      "regNumber": "4936"
-    },
-    {
-      "rank": 618,
-      "name": "František Šejna",
-      "regNumber": "7342"
-    },
-    {
-      "rank": 618,
-      "name": "Tomáš Lammel",
-      "regNumber": "6475"
-    },
-    {
-      "rank": 618,
-      "name": "František Holý",
-      "club": "SmallBalls",
-      "regNumber": "6272"
-    },
-    {
-      "rank": 624,
-      "name": "Jan Havel 2003",
-      "regNumber": "6117"
-    },
-    {
-      "rank": 624,
-      "name": "Pavel Doležal",
-      "club": "Pitbull Bažiny",
-      "regNumber": "2518"
-    },
-    {
-      "rank": 624,
-      "name": "Martin Švec",
-      "club": "U Kalicha Prostějov",
-      "regNumber": "5005"
-    },
-    {
-      "rank": 624,
-      "name": "Filip Weishaupl",
-      "club": "OKO Plzeň",
-      "regNumber": "3725"
-    },
-    {
-      "rank": 624,
-      "name": "Radek Řebíček",
-      "club": "ŠK Pivnice Radegast",
-      "regNumber": "4445"
-    },
-    {
-      "rank": 629,
-      "name": "Matyáš Sinkule",
-      "regNumber": "7106"
-    },
-    {
-      "rank": 629,
-      "name": "Jiří Švamberg",
-      "club": "Tělovýchovná jednota Kožlany z.s.",
-      "regNumber": "6855"
-    },
-    {
-      "rank": 629,
-      "name": "Adam Bílek",
-      "regNumber": "7424"
-    },
-    {
-      "rank": 629,
-      "name": "František Kovář",
-      "club": "Schovi Darts",
-      "regNumber": "795"
-    },
-    {
-      "rank": 633,
-      "name": "Martin Chuchel",
-      "club": "Steel darts club Vršovice",
-      "regNumber": "4916"
-    },
-    {
-      "rank": 633,
-      "name": "Milan Beneš",
-      "club": "Kladno Steel",
-      "regNumber": "6717"
-    },
-    {
-      "rank": 633,
-      "name": "Lukáš Adámek",
-      "club": "Pivníci z Jablonce nad Nisou",
-      "regNumber": "3194"
-    },
-    {
-      "rank": 633,
-      "name": "Ondřej Bali ml.",
-      "club": "DC Steel Masters Těmice",
-      "regNumber": "6382"
-    },
-    {
-      "rank": 633,
-      "name": "Jiří Plch",
-      "club": "ŠK Sokol Dobříš",
-      "regNumber": "4106"
-    },
-    {
-      "rank": 633,
+      "rank": 604,
       "name": "Jakub Šimek",
       "club": "NAPA Darts",
       "regNumber": "3736"
     },
     {
-      "rank": 633,
+      "rank": 604,
+      "name": "Viktor Bukač",
+      "club": "Mendosino Joint 902 10",
+      "regNumber": "214"
+    },
+    {
+      "rank": 604,
+      "name": "Tomáš Dinter",
+      "club": "Jelen Kyjovice",
+      "regNumber": "5482"
+    },
+    {
+      "rank": 604,
+      "name": "Jan Nepraš",
+      "regNumber": "7343"
+    },
+    {
+      "rank": 604,
+      "name": "Vilém Mičulka",
+      "club": "Tučňáci Nový Jičín",
+      "regNumber": "5485"
+    },
+    {
+      "rank": 604,
+      "name": "Šimon Šimík",
+      "regNumber": "7082"
+    },
+    {
+      "rank": 604,
+      "name": "Tomáš Navrátil",
+      "club": "Piráti Podbořany",
+      "regNumber": "6889"
+    },
+    {
+      "rank": 604,
+      "name": "Josef Mihalkanin",
+      "club": "DARTS CLUB ORLOVÁ",
+      "regNumber": "5772"
+    },
+    {
+      "rank": 604,
+      "name": "Vladimír Klíma",
+      "regNumber": "6532"
+    },
+    {
+      "rank": 604,
+      "name": "Vilém Šedivý",
+      "club": "Barbaři Vysoké Mýto",
+      "regNumber": "1736"
+    },
+    {
+      "rank": 604,
+      "name": "Miroslav Janeček",
+      "regNumber": "4944"
+    },
+    {
+      "rank": 619,
+      "name": "Robert Holcát",
+      "club": "ŠK Sokol Dobříš",
+      "regNumber": "6384"
+    },
+    {
+      "rank": 619,
+      "name": "Robert Kalát",
+      "club": "Terryho máma",
+      "regNumber": "2321"
+    },
+    {
+      "rank": 619,
+      "name": "Michal Hutňan",
+      "club": "Jelen Kyjovice",
+      "regNumber": "4936"
+    },
+    {
+      "rank": 619,
+      "name": "František Šejna",
+      "regNumber": "7342"
+    },
+    {
+      "rank": 619,
+      "name": "Petr Hindi",
+      "club": "Bejvávalo u Kolečka - spolek",
+      "regNumber": "4053"
+    },
+    {
+      "rank": 619,
+      "name": "Tomáš Lammel",
+      "regNumber": "6475"
+    },
+    {
+      "rank": 619,
+      "name": "František Holý",
+      "club": "SmallBalls",
+      "regNumber": "6272"
+    },
+    {
+      "rank": 626,
+      "name": "Jan Havel 2003",
+      "regNumber": "6117"
+    },
+    {
+      "rank": 626,
+      "name": "Pavel Doležal",
+      "club": "Pitbull Bažiny",
+      "regNumber": "2518"
+    },
+    {
+      "rank": 626,
+      "name": "Martin Švec",
+      "club": "U Kalicha Prostějov",
+      "regNumber": "5005"
+    },
+    {
+      "rank": 626,
+      "name": "Filip Weishaupl",
+      "club": "OKO Plzeň",
+      "regNumber": "3725"
+    },
+    {
+      "rank": 626,
+      "name": "Radek Řebíček",
+      "club": "ŠK Pivnice Radegast",
+      "regNumber": "4445"
+    },
+    {
+      "rank": 631,
+      "name": "Matyáš Sinkule",
+      "regNumber": "7106"
+    },
+    {
+      "rank": 631,
+      "name": "Adam Bílek",
+      "regNumber": "7424"
+    },
+    {
+      "rank": 631,
+      "name": "František Kovář",
+      "club": "Schovi Darts",
+      "regNumber": "795"
+    },
+    {
+      "rank": 634,
+      "name": "Martin Chuchel",
+      "club": "Steel darts club Vršovice",
+      "regNumber": "4916"
+    },
+    {
+      "rank": 634,
+      "name": "Milan Beneš",
+      "club": "Kladno Steel",
+      "regNumber": "6717"
+    },
+    {
+      "rank": 634,
+      "name": "Lukáš Adámek",
+      "club": "Pivníci z Jablonce nad Nisou",
+      "regNumber": "3194"
+    },
+    {
+      "rank": 634,
+      "name": "Ondřej Bali ml.",
+      "club": "DC Steel Masters Těmice",
+      "regNumber": "6382"
+    },
+    {
+      "rank": 634,
+      "name": "Jiří Plch",
+      "club": "ŠK Sokol Dobříš",
+      "regNumber": "4106"
+    },
+    {
+      "rank": 634,
       "name": "Martin Trobl",
       "club": "DC Budějce",
       "regNumber": "2005"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Stanislav Mikšánek",
       "club": "Hranický Šenk",
       "regNumber": "6884"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Tomáš Karásek",
       "club": "DC Steelový Šílenci Teplice",
       "regNumber": "1983"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Josef Sedláček",
       "club": "TJ START Olešnice v Orlických horách, z.s.",
       "regNumber": "3678"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Václav Panoš",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "5858"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Richard Gola",
       "regNumber": "7009"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Petr Dian",
       "club": "Terryho máma",
       "regNumber": "1108"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Bohumil Bureš",
       "club": "Bowling Bar",
       "regNumber": "4991"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Svatopluk Kluka",
       "regNumber": "6646"
     },
     {
-      "rank": 633,
+      "rank": 634,
       "name": "Pavel Korbelář",
       "regNumber": "7404"
     },
@@ -3858,204 +3858,204 @@
       "regNumber": "1682"
     },
     {
-      "rank": 657,
-      "name": "Josef Šimončík",
-      "club": "DC Bull's-eye Riviéra F-M",
-      "regNumber": "4687"
-    },
-    {
-      "rank": 665,
+      "rank": 664,
       "name": "Jan Bubla",
       "club": "DC RR Kraslice",
       "regNumber": "3851"
     },
     {
-      "rank": 665,
+      "rank": 664,
       "name": "Zdeněk Holeček",
       "club": "S.D.A. CB",
       "regNumber": "769"
     },
     {
-      "rank": 665,
+      "rank": 664,
       "name": "René Kohoutek",
       "club": "Bowling Bar",
       "regNumber": "6735"
     },
     {
-      "rank": 668,
+      "rank": 667,
       "name": "Libor  Fučík",
       "club": "Steel Darts Hodonín",
       "regNumber": "4816"
     },
     {
-      "rank": 668,
+      "rank": 667,
       "name": "Petr Brož",
       "club": "Havrani Veltrusy",
       "regNumber": "4139"
     },
     {
-      "rank": 668,
+      "rank": 667,
       "name": "Marek Pivoda",
       "regNumber": "6367"
     },
     {
-      "rank": 668,
-      "name": "Jan Sleza",
-      "regNumber": "6929"
-    },
-    {
-      "rank": 668,
+      "rank": 667,
       "name": "Jiří Grégr",
       "club": "Samuraj Olomouc",
       "regNumber": "2834"
     },
     {
-      "rank": 668,
+      "rank": 667,
       "name": "Marek Bártek",
       "regNumber": "4551"
     },
     {
-      "rank": 668,
+      "rank": 667,
       "name": "Tomáš Červinka",
       "regNumber": "242"
     },
     {
-      "rank": 668,
+      "rank": 667,
+      "name": "Josef Šimončík",
+      "club": "DC Bull's-eye Riviéra F-M",
+      "regNumber": "4687"
+    },
+    {
+      "rank": 667,
       "name": "Jan Tarič",
       "regNumber": "6333"
     },
     {
-      "rank": 668,
+      "rank": 667,
       "name": "Jaroslav Kolář",
       "regNumber": "7128"
     },
     {
-      "rank": 668,
+      "rank": 667,
       "name": "Jiří Beran",
       "club": "SBH Česká Lípa",
       "regNumber": "5384"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Jaroslav Košař",
       "regNumber": "7291"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Vlastimil Pokorný",
       "club": "WFS Evaň",
       "regNumber": "1290"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Karel David",
       "club": "Korbel II Litvínov",
       "regNumber": "3694"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Martin Kabelka",
       "regNumber": "6486"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Roman Ondrašík",
       "club": "ŠK Sokol Dobříš",
       "regNumber": "1889"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Jaroslav Wagner",
       "club": "Piráti Podbořany",
       "regNumber": "5894"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Stanislav Kúřil",
       "club": "ŠK Velké Meziříčí",
       "regNumber": "3479"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Josef Lexa",
       "regNumber": "5279"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Michal Kukuczka",
       "regNumber": "7260"
     },
     {
-      "rank": 678,
+      "rank": 677,
+      "name": "Jan Sleza",
+      "regNumber": "6929"
+    },
+    {
+      "rank": 677,
       "name": "Radek Matějičný",
       "club": "Drni",
       "regNumber": "2078"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Michal Ulrich",
       "club": "Bombarďáci",
       "regNumber": "2100"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Jakub Moravec",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "5912"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "David Císovský",
       "regNumber": "6186"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Dominik Belka",
       "club": "Ferrari Darts Kyjov",
       "regNumber": "6437"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Vladimír Milý",
       "club": "SmallBalls",
       "regNumber": "2119"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Martin Schejbal",
       "club": "ATK",
       "regNumber": "2453"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "David Kořínek",
       "club": "Brněnská šipková z.s.",
       "regNumber": "2841"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Patrik Skácel",
       "regNumber": "7555"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Jiří Vaina ml.",
       "regNumber": "7446"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Vojtěch Kalčík",
       "club": "Dart Vaders",
       "regNumber": "7071"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Martin Hoffmann",
       "club": "Dřeváci",
       "regNumber": "221"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "name": "Arkadiusz Sikora",
       "club": "Dart Club Podbeskidzie",
       "regNumber": "1799"
@@ -4075,11 +4075,6 @@
       "rank": 700,
       "name": "Petr Havlík",
       "regNumber": "4708"
-    },
-    {
-      "rank": 700,
-      "name": "Jiří Štolfa",
-      "regNumber": "1910"
     },
     {
       "rank": 700,
@@ -4128,339 +4123,343 @@
       "regNumber": "5043"
     },
     {
-      "rank": 712,
+      "rank": 711,
       "name": "Jiří Polena",
       "club": "Šestadvacítka z Běchovic",
       "regNumber": "1559"
     },
     {
-      "rank": 712,
-      "name": "Michal Vosmik",
-      "regNumber": "3228"
-    },
-    {
-      "rank": 712,
-      "name": "Jan Ott",
-      "regNumber": "6971"
-    },
-    {
-      "rank": 715,
-      "name": "Matyáš Stejskal",
-      "club": "D.C. Žoldáci Kladno",
-      "regNumber": "4216"
-    },
-    {
-      "rank": 715,
-      "name": "Filip Josef Hubač",
-      "regNumber": "7419"
-    },
-    {
-      "rank": 715,
-      "name": "Jakub  Tisoň",
-      "club": "Samuraj Olomouc",
-      "regNumber": "6302"
-    },
-    {
-      "rank": 715,
-      "name": "Jan Stoklasa",
-      "club": "Posázavský Pacifik Kožlí",
-      "regNumber": "1356"
-    },
-    {
-      "rank": 715,
-      "name": "Tomáš Šabata",
-      "club": "Tělocvičná jednota Sokol Lukavice",
-      "regNumber": "3758"
-    },
-    {
-      "rank": 715,
-      "name": "Jakub Štěrba",
-      "regNumber": "5810"
-    },
-    {
-      "rank": 715,
-      "name": "Jakub Novák",
-      "regNumber": "5682"
-    },
-    {
-      "rank": 715,
-      "name": "David Šebela",
-      "club": "SD Brno",
-      "regNumber": "6394"
-    },
-    {
-      "rank": 715,
-      "name": "Martin Moravec",
-      "club": "Akademie DC",
-      "regNumber": "3791"
-    },
-    {
-      "rank": 715,
+      "rank": 711,
       "name": "Tomáš Vydržal",
       "club": "NAPA Darts",
       "regNumber": "4989"
     },
     {
-      "rank": 715,
+      "rank": 711,
+      "name": "Jan Ott",
+      "regNumber": "6971"
+    },
+    {
+      "rank": 714,
+      "name": "Matyáš Stejskal",
+      "club": "D.C. Žoldáci Kladno",
+      "regNumber": "4216"
+    },
+    {
+      "rank": 714,
+      "name": "Filip Josef Hubač",
+      "regNumber": "7419"
+    },
+    {
+      "rank": 714,
+      "name": "Jakub  Tisoň",
+      "club": "Samuraj Olomouc",
+      "regNumber": "6302"
+    },
+    {
+      "rank": 714,
+      "name": "Jan Stoklasa",
+      "club": "Posázavský Pacifik Kožlí",
+      "regNumber": "1356"
+    },
+    {
+      "rank": 714,
+      "name": "Tomáš Šabata",
+      "club": "Tělocvičná jednota Sokol Lukavice",
+      "regNumber": "3758"
+    },
+    {
+      "rank": 714,
+      "name": "Jakub Štěrba",
+      "regNumber": "5810"
+    },
+    {
+      "rank": 714,
+      "name": "Michal Vosmik",
+      "regNumber": "3228"
+    },
+    {
+      "rank": 714,
+      "name": "Jakub Novák",
+      "regNumber": "5682"
+    },
+    {
+      "rank": 714,
+      "name": "David Šebela",
+      "club": "SD Brno",
+      "regNumber": "6394"
+    },
+    {
+      "rank": 714,
       "name": "Jan Mareš",
       "club": "Mendosino Joint 902 10",
       "regNumber": "4"
     },
     {
-      "rank": 715,
+      "rank": 714,
       "name": "Lukáš Pilař",
       "club": "Vostrý koně Pardubice",
       "regNumber": "4341"
     },
     {
-      "rank": 715,
+      "rank": 714,
       "name": "Ondřej Fiala",
       "club": "DC Sokolka Dobříš",
       "regNumber": "6383"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Michal Antoš",
       "club": "Steel Darts Hodonín",
       "regNumber": "7095"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Marek Bradáč",
       "club": "Brněnská šipková z.s.",
       "regNumber": "2353"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Pavel Václav Touš",
       "regNumber": "7435"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Miroslav Slusarčík",
       "club": "Kanec Most",
       "regNumber": "763"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Jakub Trojan",
       "regNumber": "7174"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Václav Vicka",
       "regNumber": "6748"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Petr Merva",
       "club": "Iris Club",
       "regNumber": "5966"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Libor Pěnička",
       "club": "Šipky Třešť",
       "regNumber": "5844"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Petr Materna",
       "regNumber": "1074"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Ondřej Hron",
       "club": "Bohunická Šipka",
       "regNumber": "3948"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Radek Kreisel",
       "regNumber": "7289"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Martin Pospíšil",
       "regNumber": "851"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Zbyněk Benda",
       "club": "Brněnská šipková z.s.",
       "regNumber": "3302"
     },
     {
-      "rank": 728,
+      "rank": 726,
       "name": "Tomáš Michna",
       "regNumber": "6030"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Matěj Ogrodník",
       "club": "Hero steel Ostrava",
       "regNumber": "6661"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Michael Sedláček",
       "regNumber": "4689"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "David Staško",
       "club": "Kališníci Litoměřice",
       "regNumber": "1348"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Tomáš Fedurco",
       "club": "Pitbull Bažiny",
       "regNumber": "5036"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Petr Kolář",
       "club": "Bez klubové příslušnosti",
       "regNumber": "907"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Miroslav Miller",
       "regNumber": "447"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Marek Václavík",
       "club": "Kališníci Litoměřice",
       "regNumber": "1236"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Jaroslav Sedlák",
       "regNumber": "6294"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Milan Bradáč",
       "club": "Bombarďáci",
       "regNumber": "3921"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Václav Menčl",
       "regNumber": "7133"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Martin  Sedláček",
       "regNumber": "7109"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Jan Muška",
       "club": "ŠK Rebelové Myštěves",
       "regNumber": "5998"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Petr Havlíček",
       "club": "Steel Darts Jičín",
       "regNumber": "2058"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Jiří Hájek",
       "club": "WFS Evaň",
       "regNumber": "1259"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Martin Karafiát",
       "club": "ŠK Velké Meziříčí",
       "regNumber": "7135"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Radim Hruboš",
       "club": "Steel Darts Hodonín",
       "regNumber": "4848"
     },
     {
-      "rank": 742,
+      "rank": 740,
+      "name": "Jiří Štolfa",
+      "regNumber": "1910"
+    },
+    {
+      "rank": 740,
       "name": "Petr Sadloň",
       "club": "S.D.A. CB",
       "regNumber": "5278"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Zdenek Hájek",
       "club": "Kališníci Litoměřice",
       "regNumber": "1289"
     },
     {
-      "rank": 742,
+      "rank": 740,
+      "name": "Pavel Mach",
+      "regNumber": "6945"
+    },
+    {
+      "rank": 740,
       "name": "Jan Šťastný",
       "club": "HO-WADA AŠ",
       "regNumber": "2550"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Filip Slavík",
       "regNumber": "7116"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Milan Sazima",
       "regNumber": "3283"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Pavel Hečko",
       "regNumber": "7137"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Petr Šváb",
       "regNumber": "6379"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Filip Molek",
       "regNumber": "7233"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Michal Kubiš",
       "club": "Valašské Křídla 2014",
       "regNumber": "1704"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Martin  Sluka",
       "club": "DC Fénix Strakonice",
       "regNumber": "6221"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Daniel Horčík",
       "club": "Bejci Býčkovice",
       "regNumber": "1385"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Peter Chrt",
       "club": "Darts Steel NHK",
       "regNumber": "4047"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Kamil Holek",
       "club": "Windson Ostrava",
       "regNumber": "1817"
     },
     {
-      "rank": 742,
+      "rank": 740,
       "name": "Tomáš Křížek",
       "regNumber": "6844"
     },
@@ -4494,11 +4493,6 @@
     },
     {
       "rank": 772,
-      "name": "Pavel Mach",
-      "regNumber": "6945"
-    },
-    {
-      "rank": 772,
       "name": "Miloslav Vaněk",
       "regNumber": "6982"
     },
@@ -4509,75 +4503,81 @@
       "regNumber": "4033"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Karel Bělohorský",
       "club": "Phoenix Ústí nad Labem",
       "regNumber": "4221"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Tomáš Jirchář ml.",
       "club": "Bowling Bar",
       "regNumber": "2693"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Marek Janůšek",
       "club": "Bowling Bar",
       "regNumber": "4313"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Patrik Semsch",
       "regNumber": "6497"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Pavel Pokorný",
       "club": "Kingsburry Darts",
       "regNumber": "6771"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Radim Fikáček",
       "club": "Desítka",
       "regNumber": "2286"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Roman  Mikeska",
       "regNumber": "7464"
     },
     {
-      "rank": 780,
+      "rank": 779,
+      "name": "Jan Zelinka",
+      "club": "Vostrý koně Pardubice",
+      "regNumber": "7050"
+    },
+    {
+      "rank": 779,
       "name": "Dalibor Sedlář",
       "regNumber": "7461"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Sebastián Geschwandtner",
       "club": "Steel Darts Hodonín",
       "regNumber": "5671"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Jan Doležal",
       "club": "Darts Team SC Velké Meziříčí",
       "regNumber": "3472"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Jakub Štěch",
       "club": "Rychlé Šípy Chrastava",
       "regNumber": "5285"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Vojtěch Žák",
       "regNumber": "2851"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "name": "Dian Samuel",
       "regNumber": "7038"
     },
@@ -4610,12 +4610,6 @@
     },
     {
       "rank": 793,
-      "name": "Jan Zelinka",
-      "club": "Vostrý koně Pardubice",
-      "regNumber": "7050"
-    },
-    {
-      "rank": 793,
       "name": "Lukáš Sadílek",
       "regNumber": "7140"
     },
@@ -4627,62 +4621,68 @@
     },
     {
       "rank": 793,
-      "name": "Jiří Rybák",
-      "regNumber": "4208"
-    },
-    {
-      "rank": 793,
       "name": "Jan Bendl",
       "regNumber": "7184"
     },
     {
-      "rank": 803,
+      "rank": 801,
       "name": "Lukáš Kalaš",
       "regNumber": "6438"
     },
     {
-      "rank": 803,
+      "rank": 801,
       "name": "Daniel Markovský",
       "club": "PV - Knihovna Olomouc",
       "regNumber": "2874"
     },
     {
-      "rank": 803,
+      "rank": 801,
       "name": "Jindřich Zmidloch ml.",
       "club": "Mendosino Joint 902 10",
       "regNumber": "333"
     },
     {
-      "rank": 803,
+      "rank": 801,
       "name": "Jiří Jáchym",
       "regNumber": "7193"
     },
     {
-      "rank": 803,
+      "rank": 801,
+      "name": "Jiří Rybák",
+      "regNumber": "4208"
+    },
+    {
+      "rank": 801,
       "name": "Šimon Mahdal",
       "club": "Bowling Bar",
       "regNumber": "7021"
     },
     {
-      "rank": 803,
+      "rank": 801,
       "name": "Teo Novák",
       "club": "Piráti Podbořany",
       "regNumber": "6090"
     },
     {
-      "rank": 803,
+      "rank": 801,
+      "name": "Martin Moravec",
+      "club": "Akademie DC",
+      "regNumber": "3791"
+    },
+    {
+      "rank": 801,
       "name": "Jindřich Špeil",
       "club": "Terryho máma",
       "regNumber": "3172"
     },
     {
-      "rank": 803,
+      "rank": 801,
       "name": "Dušan Chromý",
       "club": "Steels Bulls",
       "regNumber": "6905"
     },
     {
-      "rank": 803,
+      "rank": 801,
       "name": "David Srb",
       "regNumber": "7381"
     },
@@ -4729,6 +4729,11 @@
       "name": "Ivan Jekielek",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "3763"
+    },
+    {
+      "rank": 812,
+      "name": "Jaroslav Olach",
+      "regNumber": "7323"
     },
     {
       "rank": 812,
@@ -4783,92 +4788,87 @@
     },
     {
       "rank": 812,
+      "name": "Pavel Vydržal",
+      "club": "NAPA Darts",
+      "regNumber": "5642"
+    },
+    {
+      "rank": 812,
       "name": "Roman Albrecht",
       "regNumber": "5496"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "David Šperl",
       "regNumber": "7194"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Pavel Paděra",
       "club": "U Kalicha Prostějov",
       "regNumber": "3498"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Tomáš Dvořák",
       "regNumber": "6248"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Radek Till",
       "club": "SBH Česká Lípa",
       "regNumber": "5030"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Patrik Kovář",
       "regNumber": "7377"
     },
     {
-      "rank": 830,
-      "name": "Jaroslav Olach",
-      "regNumber": "7323"
-    },
-    {
-      "rank": 830,
+      "rank": 832,
       "name": "David Melichar",
       "club": "Bombarďáci",
       "regNumber": "1919"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Ondřej Vaníček",
       "club": "Terryho máma",
       "regNumber": "1009"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "David Holub",
       "club": "Bombarďáci",
       "regNumber": "1227"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Pavel Fuksa",
       "club": "Vostrý koně Pardubice",
       "regNumber": "5734"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Radek Václavík",
       "regNumber": "1402"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Jaroslav Jerhot",
       "club": "Piráti Podbořany",
       "regNumber": "2494"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Lukáš Karkula",
       "club": "Šipky Třešť",
       "regNumber": "6912"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "name": "Michal Skalický",
       "regNumber": "6445"
-    },
-    {
-      "rank": 830,
-      "name": "Pavel Vydržal",
-      "club": "NAPA Darts",
-      "regNumber": "5642"
     },
     {
       "rank": 845,
@@ -5364,11 +5364,6 @@
     },
     {
       "rank": 894,
-      "name": "Lukáš  Klas",
-      "regNumber": "6105"
-    },
-    {
-      "rank": 894,
       "name": "Tomáš Václavík",
       "club": "Steel Darts Jičín",
       "regNumber": "4743"
@@ -5487,422 +5482,427 @@
       "regNumber": "3629"
     },
     {
-      "rank": 956,
+      "rank": 955,
+      "name": "Jakub Skácel",
+      "club": "Black Panthers",
+      "regNumber": "4023"
+    },
+    {
+      "rank": 955,
       "name": "Vladislav Alt",
       "club": "Tučňáci Nový Jičín",
       "regNumber": "6295"
     },
     {
-      "rank": 956,
+      "rank": 955,
       "name": "Martin Šurkal",
       "club": "Samuraj Olomouc",
       "regNumber": "3154"
     },
     {
-      "rank": 956,
+      "rank": 955,
       "name": "Martin Ochmann",
       "club": "Samuraj Olomouc",
       "regNumber": "4408"
     },
     {
-      "rank": 956,
+      "rank": 955,
       "name": "Radek Adamec",
       "club": "Stromovka Humpolec",
       "regNumber": "1927"
     },
     {
-      "rank": 956,
+      "rank": 955,
       "name": "Šimon Novotný",
       "regNumber": "7249"
     },
     {
-      "rank": 956,
+      "rank": 955,
       "name": "Martin Čimbora",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "6606"
     },
     {
-      "rank": 956,
+      "rank": 955,
+      "name": "Lukáš  Klas",
+      "regNumber": "6105"
+    },
+    {
+      "rank": 955,
       "name": "Martin Prus",
       "regNumber": "6127"
     },
     {
-      "rank": 956,
+      "rank": 955,
       "name": "Miroslav Petr",
       "club": "Steel Brothers",
       "regNumber": "5817"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Martin Koubek",
       "regNumber": "7327"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Martin Bostl",
       "club": "Pivní Jistota Praha",
       "regNumber": "6200"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Stanislav Hozman",
       "club": "DC Vodrát",
       "regNumber": "1884"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Ondřej Bureš",
       "regNumber": "6398"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Milan Lichnovský",
       "regNumber": "6518"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "David Codl",
       "regNumber": "739"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Denis Hruda",
       "regNumber": "4508"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Jan Valenčat",
       "club": "FJ Sokol AŠKK Vejprnice",
       "regNumber": "274"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Jakub Trčka",
       "club": "DC Bizoni",
       "regNumber": "7061"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Martin Karvay",
       "club": "Hranický Šenk",
       "regNumber": "6329"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Martin Šmídek",
       "club": "Vzteklí Medvědi Borohrádek",
       "regNumber": "6792"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Matyáš Břížek",
       "regNumber": "7324"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Martin Gál",
       "club": "Bowling Bar",
       "regNumber": "4312"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Miloš Nevídal",
       "club": "To je toho",
       "regNumber": "3078"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Tomáš Navrátil",
       "club": "STEEL HUNTERS",
       "regNumber": "5635"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Ondřej Bokiš",
       "regNumber": "1346"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Antonín Molek",
       "club": "ŠK Velké Meziříčí",
       "regNumber": "6614"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Petr Doležal",
       "club": "Avengers Dašice",
       "regNumber": "3435"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Jindřich Krša",
       "club": "Pivní Baroni",
       "regNumber": "5756"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Zdeněk  Hájek (Lib)",
       "regNumber": "5521"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Radek Tvarůžek",
       "club": "Steel Brothers",
       "regNumber": "6632"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Roman Pech",
       "regNumber": "4782"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Jan Dolívka",
       "club": "ALL-IN-DARTS MT",
       "regNumber": "4330"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "name": "Martin Čábelka",
       "regNumber": "3833"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Tomáš Taťák",
       "club": "Bowling Bar",
       "regNumber": "5244"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Pavel Králíček",
       "regNumber": "7192"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Tomáš Leipner",
       "regNumber": "7179"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Luboš Prusík",
       "club": "Pivní Baroni",
       "regNumber": "5757"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Jakub Hons",
       "regNumber": "5431"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Filip Hasoň",
       "regNumber": "6529"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Jan Prajza",
       "regNumber": "6354"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Petr Jelínek",
       "club": "DC Pohoda Kladno",
       "regNumber": "460"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Radim Pišín",
       "regNumber": "6992"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Martin Kaňok",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "6824"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Tomáš Zoulek",
       "club": "Pivní Jistota Praha",
       "regNumber": "6697"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Vojtěch Korynta",
       "club": "Terryho máma",
       "regNumber": "6155"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Petr Král",
       "club": "NAPA Darts",
       "regNumber": "4627"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Ivo Šuman",
       "club": "Bažbend steel Praha",
       "regNumber": "729"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Štěpán Pastor",
       "regNumber": "6964"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Tomáš Kačinetz",
       "club": "Klub 44 Liberec",
       "regNumber": "3976"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Radim Krejčí",
       "regNumber": "6078"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "name": "Tadeáš Pykal",
       "regNumber": "6245"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Filip Nejedlý",
       "regNumber": "3312"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Marek Švehlík",
       "regNumber": "228"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Oldřich Veselý",
       "club": "Vostrý koně Pardubice",
       "regNumber": "5161"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Jakub Mrviš",
       "club": "Bowling Bar",
       "regNumber": "4943"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Štěpán Folejtar",
       "club": "Vostrý Dravci",
       "regNumber": "5050"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Marcel Tydlačka",
       "regNumber": "7261"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Jan Bron",
       "club": "Steel Gang Rokycany",
       "regNumber": "6642"
     },
     {
-      "rank": 1006,
-      "name": "Marek Polach",
-      "club": "DC Kansas",
-      "regNumber": "509"
-    },
-    {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Pavel Jurča",
       "club": "Brněnská šipková z.s.",
       "regNumber": "4835"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Pavel Bubaň",
       "club": "Banditi z Krkonoš",
       "regNumber": "3106"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Jiří Kučera",
       "club": "ŠK Slováci Plzeň",
       "regNumber": "3818"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Pavol Mázor",
       "club": "Vostrý koně Pardubice",
       "regNumber": "6002"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Pavel Ščudla",
       "club": "DC Mustang Knínice",
       "regNumber": "1467"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Tomáš Hanák",
       "regNumber": "6831"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Jan Novotný",
       "club": "Vostrý Dravci",
       "regNumber": "2973"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Karel Prokýšek",
       "club": "D.C.O.B.",
       "regNumber": "603"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Michal Vencl",
       "club": "Drni",
       "regNumber": "5570"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Lukáš  Štefanko",
       "regNumber": "7226"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "David Šimonek",
       "club": "Vostrý koně Pardubice",
       "regNumber": "4018"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Richard Hauge",
       "regNumber": "7180"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Jan Petřík",
       "regNumber": "2723"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Theodor Liguš",
       "club": "SmallBalls",
       "regNumber": "6815"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Mohamed Farhat",
       "club": "Šipkaři Stvolová",
       "regNumber": "3371"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Zbyšek Pořízka",
       "regNumber": "6990"
     },
     {
-      "rank": 1006,
+      "rank": 1007,
       "name": "Lukáš Čunek",
       "club": "Brněnská šipková z.s.",
       "regNumber": "3384"
@@ -5928,12 +5928,6 @@
       "rank": 1031,
       "name": "Rostislav Nový",
       "regNumber": "6412"
-    },
-    {
-      "rank": 1031,
-      "name": "Jakub Skácel",
-      "club": "Black Panthers",
-      "regNumber": "4023"
     },
     {
       "rank": 1031,
@@ -6249,92 +6243,98 @@
       "regNumber": "7014"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Kamil Giercuskiewicz",
       "club": "DC Kansas",
       "regNumber": "1607"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "František Vašíček",
       "regNumber": "261"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Petr Malý (Liberec)",
       "club": "Démoni Chotyně",
       "regNumber": "1012"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Tomáš Hobža",
       "regNumber": "2838"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
+      "name": "Marek Polach",
+      "club": "DC Kansas",
+      "regNumber": "509"
+    },
+    {
+      "rank": 1090,
       "name": "Václav Kulenda",
       "club": "Black Panthers",
       "regNumber": "3621"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Luděk Rambousek",
       "regNumber": "6454"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Jiří Hons",
       "club": "ALL-IN-DARTS MT",
       "regNumber": "4332"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Tomáš Cirkl",
       "regNumber": "7100"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Juraj Hodonský",
       "club": "Bowling Bar",
       "regNumber": "4902"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Marek Hrubeš",
       "club": "DC Ostrovani Šebestěnice",
       "regNumber": "1086"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Tomáš Jindra",
       "regNumber": "5822"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Roman  Staněk",
       "club": "Bull Dog's Darts Pub",
       "regNumber": "3592"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Daniel Kadaník",
       "club": "Banditi z Krkonoš",
       "regNumber": "7087"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Karel Boldiš",
       "club": "Kaceřov Zámecká",
       "regNumber": "398"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "Miloš  Tesař",
       "club": "Plaská Zvěř",
       "regNumber": "6089"
     },
     {
-      "rank": 1091,
+      "rank": 1090,
       "name": "David Jelínek",
       "club": "Brněnská šipková z.s.",
       "regNumber": "4308"
@@ -6624,12 +6624,6 @@
     },
     {
       "rank": 1142,
-      "name": "Jindřich Adamus",
-      "club": "DC Bull's-eye Riviéra F-M",
-      "regNumber": "4684"
-    },
-    {
-      "rank": 1142,
       "name": "Petr Vych",
       "regNumber": "3111"
     },
@@ -6652,451 +6646,457 @@
       "regNumber": "2682"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Tomáš Stříbný",
       "club": "Iris Club",
       "regNumber": "1101"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Vojtěch Kopáček",
       "club": "DC Sokolka Dobříš",
       "regNumber": "6396"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jiří Vimr",
       "club": "DC Ravens Říčany",
       "regNumber": "426"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Tomáš Navrátil",
       "club": "Steel Darts Hodonín",
       "regNumber": "4873"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Otakar Špás",
       "club": "Darts Steel NHK",
       "regNumber": "1847"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jan Šindelář",
       "regNumber": "6348"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Stanislav Petro",
       "regNumber": "6345"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Luděk Ekstein",
       "club": "FJ Sokol AŠKK Vejprnice",
       "regNumber": "1940"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Rudolf Valášek",
       "regNumber": "5494"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Adam Janda",
       "club": "Brněnská šipková z.s.",
       "regNumber": "7268"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Milan Vytlačil",
       "club": "Pitbull Bažiny",
       "regNumber": "2522"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Roman Orgoň",
       "regNumber": "7437"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Petr Zelenka",
       "regNumber": "28"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Lukáš Pavelka",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "5130"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Kilián Hrdina",
       "regNumber": "2738"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Václav Lahovský",
       "club": "DC Vikingové Litoměřice",
       "regNumber": "3688"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jiří Charvát",
       "club": "Renegade's",
       "regNumber": "4993"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Petr Kluch",
       "regNumber": "3632"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Dušan Chlebek",
       "regNumber": "4051"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Kilián SLOVÁK",
       "regNumber": "7548"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Vlastimil Černý",
       "club": "DC RR Kraslice",
       "regNumber": "5284"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Václav Kuchař",
       "club": "Steel Darts Hodonín",
       "regNumber": "4865"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jan  Hromada",
       "regNumber": "7229"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Miroslav Nauč",
       "regNumber": "7460"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Roman Stromšík",
       "regNumber": "7237"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Václav Wertheim",
       "regNumber": "7241"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Josef Jůna",
       "regNumber": "395"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jiří Vítek",
       "regNumber": "3960"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Tomáš Trefil",
       "regNumber": "5317"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Václav Šťotka",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "5529"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Martin Pasterčík",
       "club": "DC Nagano Kladno",
       "regNumber": "3973"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Michal Weintritt",
       "club": "Bowling Bar",
       "regNumber": "4311"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Filip Vedral",
       "regNumber": "7250"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Ondřej Sedlák",
       "regNumber": "7224"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Matěj Krejčí",
       "regNumber": "7590"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Tomáš Novobilský",
       "club": "Tučňáci Nový Jičín",
       "regNumber": "6503"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jiří Pajkrt",
       "club": "Havrani Veltrusy",
       "regNumber": "3363"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Petr Koreczki",
       "regNumber": "7509"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Lukáš Lajvr",
       "regNumber": "7540"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Stanislav Kouba",
       "regNumber": "6327"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Michal Kulhánek",
       "club": "Eden",
       "regNumber": "5231"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Pavel Novák",
       "regNumber": "5704"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Michal Zelenka",
       "club": "Steel Darts Club Petrovice",
       "regNumber": "3671"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Petr Křížek",
       "club": "Darts Steel NHK",
       "regNumber": "3955"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Marek Truhlář",
       "regNumber": "7416"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jan Koždoň",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "3055"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "David Kummer",
       "club": "Brněnská šipková z.s.",
       "regNumber": "2890"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Marcel Pešek",
       "club": "Plaská Zvěř",
       "regNumber": "5116"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Miroslav Kolář",
       "regNumber": "87"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Stanislav Novák",
       "regNumber": "6418"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Petr Smrček",
       "regNumber": "6647"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Matěj Hampl",
       "regNumber": "3877"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jindřich Polek",
       "regNumber": "6334"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Tadeáš Slivka",
       "regNumber": "6552"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Marek Pýcha",
       "regNumber": "7413"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Karel Polomis",
       "club": "Steel ORTHODOX",
       "regNumber": "3631"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Tomáš Počta",
       "club": "Club Náplavka",
       "regNumber": "5076"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Martin Cingel",
       "club": "Windson Ostrava",
       "regNumber": "2881"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Zdeněk Patala",
       "club": "Valašské Křídla 2014",
       "regNumber": "1629"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Vladimír Šopf",
       "club": "Black Panthers",
       "regNumber": "1706"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Robert Přibyl",
       "club": "Blankyt",
       "regNumber": "3226"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Babka Matyáš",
       "club": "Flamethrowers Kytschow",
       "regNumber": "7215"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jakub Matulík",
       "regNumber": "6430"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
+      "name": "Jindřich Adamus",
+      "club": "DC Bull's-eye Riviéra F-M",
+      "regNumber": "4684"
+    },
+    {
+      "rank": 1161,
       "name": "Matyáš Kaufner",
       "regNumber": "7439"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Lukáš Hájek",
       "regNumber": "7420"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Adam Lukáč",
       "regNumber": "7182"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jiří Balaštík",
       "club": "Steel Darts Hodonín",
       "regNumber": "4249"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Michal Jeřábek",
       "club": "Slimáci v Běhu",
       "regNumber": "3292"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Pavel Novák",
       "club": "Speed Flies Kostelec n. L.",
       "regNumber": "780"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Tomáš Matoušek",
       "regNumber": "7132"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jan Zolman",
       "regNumber": "6977"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Pert Dušek",
       "club": "AC STAR Arena",
       "regNumber": "6759"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Zdeněk  Hájek (Varnsdorf)",
       "regNumber": "6204"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Václav Lochman",
       "regNumber": "836"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Patrik Fuciman st.",
       "regNumber": "7062"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Pavel Tájek",
       "club": "DC Vikingové Litoměřice",
       "regNumber": "3687"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Filip Dřevojan",
       "regNumber": "5603"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Daniel Velebný",
       "club": "Bumerang Team Plzeň",
       "regNumber": "4438"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Marcin Bolek",
       "club": "Plaská Zvěř",
       "regNumber": "5115"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Jan Bartoš",
       "regNumber": "7421"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Lukáš Chromý",
       "club": "Šipky Třešť",
       "regNumber": "5845"
     },
     {
-      "rank": 1162,
+      "rank": 1161,
       "name": "Tomáš Nešpor",
       "regNumber": "7220"
     },
@@ -7584,11 +7584,6 @@
     },
     {
       "rank": 1314,
-      "name": "Vojtěch Mňuk",
-      "regNumber": "6946"
-    },
-    {
-      "rank": 1314,
       "name": "Jan Kujal",
       "club": "Darts Steel NHK",
       "regNumber": "6790"
@@ -7615,220 +7610,225 @@
       "regNumber": "7505"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Jan Buřič",
       "club": "D.C. Qýčepu",
       "regNumber": "759"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Karel Kabát",
       "club": "Pojď mi hop",
       "regNumber": "4338"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Michal Šubín",
       "club": "Steel Darts Hodonín",
       "regNumber": "4021"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Lukáš Říčař",
       "club": "Hanácká Trefa Prostějov",
       "regNumber": "3619"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Petr Janda",
       "club": "Plaská Zvěř",
       "regNumber": "5266"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Ondřej Novák",
       "club": "Ostrostřelci",
       "regNumber": "6094"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Josef Máčala",
       "regNumber": "5414"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Dominik Hach",
       "regNumber": "3806"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Adam Eichhorn",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "6841"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Petr Šula",
       "club": "Piráti Podbořany",
       "regNumber": "6336"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Jakub Studecký",
       "club": "Flyers",
       "regNumber": "6963"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Adam Vašica",
       "regNumber": "6829"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Jiří Švec",
       "regNumber": "1539"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Aleš Chrastina",
       "club": "Renegade's",
       "regNumber": "6230"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Dominik Beran",
       "club": "Šipky Třešť",
       "regNumber": "6350"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Radomír Paldus",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "6958"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Tomáš Ziembinski",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "6608"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Petr  Soušek",
       "club": "DC Lipenský expres",
       "regNumber": "4978"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Dominik Škarda",
       "club": "Vostrý koně Pardubice",
       "regNumber": "5950"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Milan  Lichnovský",
       "club": "D.C. Žoldáci Kladno",
       "regNumber": "4950"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Jan Dezort",
       "regNumber": "7557"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Michal Klement",
       "club": "Pitbull Bažiny",
       "regNumber": "6201"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Ondřej Veselý",
       "club": "ŠK Pivnice Radegast",
       "regNumber": "4027"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Martin Staněk",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "1549"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Stanislav Kouřil",
       "regNumber": "5615"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Lukáš Říha",
       "club": "The Badgers",
       "regNumber": "3625"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Michal Píštěk",
       "club": "Bowling Bar",
       "regNumber": "4907"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Alex Javorský",
       "regNumber": "5613"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Jan Baszczynski",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "4204"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Martin Patócs",
       "club": "Hvězdonice Stars",
       "regNumber": "3388"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Jan Sadílek",
       "club": "PBL45",
       "regNumber": "2251"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
+      "name": "Vojtěch Mňuk",
+      "regNumber": "6946"
+    },
+    {
+      "rank": 1337,
       "name": "Ondřej Klimeš",
       "club": "U Pilnáčka",
       "regNumber": "6789"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Roman Kubíček",
       "regNumber": "3623"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Aleš Tomcsányi",
       "regNumber": "3590"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Josef Horáček",
       "club": "Piráti Podbořany",
       "regNumber": "1979"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Martin Vlk",
       "club": "Schovi Darts",
       "regNumber": "6351"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Pavel Šimek",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "927"
     },
     {
-      "rank": 1338,
+      "rank": 1337,
       "name": "Jiří Uldrich",
       "club": "Bumerang Team Plzeň",
       "regNumber": "3980"
@@ -7855,6 +7855,12 @@
       "rank": 1376,
       "name": "Tobias Jonák",
       "regNumber": "7409"
+    },
+    {
+      "rank": 1376,
+      "name": "Petr Novák",
+      "club": "NAPA Darts",
+      "regNumber": "3740"
     },
     {
       "rank": 1376,
@@ -8014,12 +8020,6 @@
     },
     {
       "rank": 1376,
-      "name": "Pavel Frei",
-      "club": "DC Ravens Říčany",
-      "regNumber": "2876"
-    },
-    {
-      "rank": 1376,
       "name": "Dušan  Hájek",
       "club": "Korbel II Litvínov",
       "regNumber": "5223"
@@ -8116,12 +8116,6 @@
       "name": "Zdeněk  Kroča",
       "club": "Bowling Bar",
       "regNumber": "5683"
-    },
-    {
-      "rank": 1422,
-      "name": "Petr Novák",
-      "club": "NAPA Darts",
-      "regNumber": "3740"
     },
     {
       "rank": 1422,
@@ -8567,2096 +8561,2096 @@
       "regNumber": "635"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Daniel Šimek",
       "club": "NAPA Darts",
       "regNumber": "3737"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Martin Kříž",
       "club": "SD Brno",
       "regNumber": "5797"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Alexandr Vaněk",
       "club": "ALL-IN-DARTS MT",
       "regNumber": "6145"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Aleš Satinský",
       "club": "Iris Club",
       "regNumber": "3050"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Ján Melich",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "3034"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Tomáš Frank",
       "regNumber": "7556"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Petr Svoboda",
       "regNumber": "1573"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Petr Wiedeman",
       "regNumber": "6175"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Daniel Volf",
       "club": "ŠK Pivnice Radegast",
       "regNumber": "1962"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Martin Ševčík",
       "club": "Double Trouble",
       "regNumber": "4748"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Petr Verner",
       "regNumber": "7514"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Milan Bučil",
       "regNumber": "3269"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "David Chvosta",
       "club": "DC Fénix Strakonice",
       "regNumber": "5351"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Ondřej Pavlík",
       "regNumber": "7139"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Marek Ploc",
       "regNumber": "3581"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Vojtěch Kohoutek",
       "club": "ŠK eMHáčko z.s.",
       "regNumber": "6777"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Martin Košťál",
       "club": "Pomatenci steel darts",
       "regNumber": "3502"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Jan Stezka",
       "regNumber": "6344"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Daniel Jaroš",
       "club": "Steel ORTHODOX",
       "regNumber": "2118"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Jiří Vanžura",
       "club": "Bombarďáci",
       "regNumber": "1855"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Jiří Svět",
       "club": "Dřeváci",
       "regNumber": "3575"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Jiří  Myšák",
       "regNumber": "4905"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Richard Rajman",
       "club": "Dream team Jirkov",
       "regNumber": "372"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Patrik Vrba",
       "regNumber": "6530"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Sáva Cvak",
       "regNumber": "7504"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Jakub Ondračka",
       "club": "Sport Bar Miapr",
       "regNumber": "5789"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Jan Ksandr st.",
       "club": "TJ START Olešnice v Orlických horách, z.s.",
       "regNumber": "3657"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Zdeněk Kubík",
       "club": "Stromovka Humpolec",
       "regNumber": "6897"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Lukáš Pekař",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "7039"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Vojtěch Veselý",
       "club": "U Pilnáčka",
       "regNumber": "6011"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Radek Šeďa",
       "regNumber": "5668"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Petr Polách",
       "club": "Dalas Uničov",
       "regNumber": "905"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Martin Bednář",
       "club": "To je toho",
       "regNumber": "4975"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Martin Hofman",
       "club": "Bombarďáci",
       "regNumber": "1726"
     },
     {
-      "rank": 1509,
+      "rank": 1508,
       "name": "Michal Marčišovský",
       "club": "Steel Brothers",
       "regNumber": "6635"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jan Fák",
       "club": "Šipky Třešť",
       "regNumber": "5843"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jaroslav Raška",
       "club": "Black Panthers",
       "regNumber": "6870"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Marek Stolín",
       "club": "The Badgers",
       "regNumber": "3684"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Michael Horák",
       "regNumber": "7164"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Petr Čámský",
       "club": "Posázavský Pacifik Kožlí",
       "regNumber": "3184"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Martin Chrobák",
       "club": "DC Renegades",
       "regNumber": "1721"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Petr Bosák",
       "regNumber": "783"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Tomáš Bervid",
       "regNumber": "7190"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Petr Kubját",
       "club": "Steel Darts Přerov",
       "regNumber": "2902"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "David Doležal",
       "club": "U Pilnáčka",
       "regNumber": "3881"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Vlastimil Sliva",
       "regNumber": "7286"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "David Davídek",
       "regNumber": "4827"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Tomáš Hodný",
       "club": "Olešnický Jožini",
       "regNumber": "6567"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Slávek Paclt",
       "regNumber": "5328"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Pavel Havrlík",
       "regNumber": "6693"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "David Redeker",
       "club": "Mouchy v medu",
       "regNumber": "5092"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Vojtěch Klaub",
       "club": "Plaská Zvěř",
       "regNumber": "5760"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Michal Fiala",
       "regNumber": "5329"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Pavel Rutar",
       "club": "Bez klubové příslušnosti",
       "regNumber": "411"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Eduard Beneš",
       "regNumber": "4628"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Lukáš Popďakunik",
       "club": "STS Chvojkovice Brod",
       "regNumber": "2220"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "David Staš",
       "regNumber": "6047"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Tomáš Schröder",
       "club": "OKO Plzeň",
       "regNumber": "5898"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jaroslav Chytil",
       "club": "U Kalicha Prostějov",
       "regNumber": "6309"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Petr Gebauer",
       "club": "Tučňáci Nový Jičín",
       "regNumber": "5707"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Marek Lihotský",
       "club": "Hanácká Trefa Prostějov",
       "regNumber": "6874"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jan Lukeš",
       "regNumber": "7432"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Radek Boháček",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "2318"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Petr Svoboda",
       "regNumber": "951"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Radek Kopp",
       "regNumber": "2942"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Lubomír Pokorný",
       "club": "DC RR Kraslice",
       "regNumber": "5877"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Pavel Vintrlík",
       "regNumber": "293"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Karel Hošek",
       "regNumber": "1968"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Lukáš Opravil",
       "club": "DC Kansas",
       "regNumber": "1606"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Pavel Landa",
       "club": "DC Renegades",
       "regNumber": "1722"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jan Kuchař",
       "club": "DC Bastards Praha",
       "regNumber": "1778"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Zdeněk Hamerník",
       "club": "Samuraj Olomouc",
       "regNumber": "3117"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Petr Dočkal",
       "club": "PitBull Senice na Hané",
       "regNumber": "4407"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Šimon Kořístka",
       "regNumber": "6149"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Oldřich Ott",
       "regNumber": "6972"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Lukáš Záhoř",
       "club": "Démoni od 5V",
       "regNumber": "5297"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Piotr Dabski",
       "club": "Démoni Chotyně",
       "regNumber": "2797"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jakub Škrdla",
       "club": "ŠK Pivnice Radegast",
       "regNumber": "7309"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Ondřej Kubík (Zlín)",
       "club": "Guru-Caffé Nekonečný příběh ...",
       "regNumber": "3353"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Karel Král",
       "club": "Bowling Bar",
       "regNumber": "4747"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jiří Huml",
       "club": "Eden",
       "regNumber": "1291"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Petr Cimrman",
       "club": "Bez klubové příslušnosti",
       "regNumber": "560"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Kryštof Coufal",
       "regNumber": "7355"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Aleš Kužma",
       "club": "Rukolet Koldín",
       "regNumber": "963"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jan Karas",
       "club": "D.C. Qýčepu",
       "regNumber": "663"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jan Rambousek",
       "regNumber": "7332"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Šimon Kamarád",
       "regNumber": "6362"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Martin Skokan",
       "regNumber": "5499"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Tomáš Graz",
       "club": "Steel Darts Hodonín",
       "regNumber": "3988"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Bronislav Kuda",
       "regNumber": "4168"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Lukáš Koudelka",
       "club": "Samuraj Olomouc",
       "regNumber": "1359"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Vladimír Pritoka",
       "regNumber": "5573"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Matěj Brejla",
       "club": "Jelen Kyjovice",
       "regNumber": "5726"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Adam Franěk",
       "club": "Bowling Bar",
       "regNumber": "4315"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Ondřej Souček",
       "club": "DC Pohoda Kladno",
       "regNumber": "6942"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Kilián Kopáč",
       "regNumber": "7311"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Štefan Bočkay",
       "club": "Démoni od 5V",
       "regNumber": "6258"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jakub Hrdlička",
       "club": "Bull Dog's Darts Pub",
       "regNumber": "6101"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Radek Stržínek",
       "regNumber": "4887"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Radek Vajda",
       "club": "ŠK Pačlavice",
       "regNumber": "5111"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Dominik Vémola",
       "club": "Hamerské kladivo",
       "regNumber": "3496"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "David Drmota",
       "regNumber": "7568"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Ladislav Tomov",
       "club": "ŠK Ložisková Mafie Pšov",
       "regNumber": "3061"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Radoslav Štoppl",
       "regNumber": "2210"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Michal Silbernágl",
       "regNumber": "2266"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Břetislav Lukáš",
       "regNumber": "5937"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jindřích Vacek",
       "club": "Bohunická Šipka",
       "regNumber": "6671"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Luboš Pochobradský st.",
       "regNumber": "4096"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Vladimír Duda ml.",
       "club": "Legendario Plzeň",
       "regNumber": "2248"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Martin Pohl",
       "club": "Kobry Liberec",
       "regNumber": "4410"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jan Minařík",
       "regNumber": "3253"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jiří Švaříček",
       "club": "Wüdle Brtnice",
       "regNumber": "2971"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "David Bártů",
       "club": "Šipky Třešť",
       "regNumber": "6911"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "David Stropnický",
       "club": "Piráti Podbořany",
       "regNumber": "2496"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Martin Vavřina",
       "club": "Ferrari Darts Kyjov",
       "regNumber": "5193"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Ondřej Tomeček",
       "club": "ŠK Pivnice Radegast",
       "regNumber": "3932"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Tomáš Jankovský",
       "regNumber": "3959"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jan Příkaszký",
       "club": "Plaská Zvěř",
       "regNumber": "4380"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jan Sýkora",
       "regNumber": "7430"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Michal Gášek",
       "regNumber": "5310"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Marek Moravec",
       "regNumber": "7134"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Daniel Koščál",
       "club": "Banditi z Krkonoš",
       "regNumber": "5990"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jindřich Zmidloch st.",
       "regNumber": "336"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Radomír Kaša",
       "regNumber": "4207"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Tomáš Rotyka",
       "club": "Legendario Plzeň",
       "regNumber": "2538"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Vojtěch Zárychta",
       "club": "Jelen Kyjovice",
       "regNumber": "5480"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Aleš Drozda",
       "regNumber": "7118"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Filip Jelínek",
       "club": "Brněnská šipková z.s.",
       "regNumber": "7094"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Miloslav Sýkora",
       "club": "DC Barflies",
       "regNumber": "3721"
     },
     {
-      "rank": 1544,
-      "name": "Pavel Kaplan",
-      "regNumber": "6355"
-    },
-    {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Tomáš Draštík",
       "regNumber": "4505"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Michal Petřek",
       "club": "ŠK Pačlavice",
       "regNumber": "3354"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Lukáš Novotný",
       "regNumber": "3987"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Petr Příkazský",
       "club": "Steel Darts Hodonín",
       "regNumber": "4690"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Zdeněk Janda",
       "regNumber": "7145"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jiří Balaštík",
       "regNumber": "5187"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Roman Kropáček",
       "club": "Steel Darts Jičín",
       "regNumber": "6195"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "František Spilka",
       "club": "Vostrý koně Pardubice",
       "regNumber": "6004"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jakub Szabó",
       "club": "TJ Sokol Luka nad Jihlavou",
       "regNumber": "6323"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jiří Pelan",
       "club": "ŠK Slováci Plzeň",
       "regNumber": "3724"
     },
     {
-      "rank": 1544,
+      "rank": 1543,
       "name": "Jiří Helcl ml.",
       "regNumber": "7020"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ondřej Langr",
       "club": "Vostrý koně Pardubice",
       "regNumber": "2599"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš Veber",
       "club": "FJ Sokol AŠKK Vejprnice",
       "regNumber": "5600"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Pastrňák",
       "club": "Iris Club",
       "regNumber": "805"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Václav Procházka",
       "club": "U Pilnáčka",
       "regNumber": "4093"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Martin Bačík",
       "club": "Steel Darts Skalička",
       "regNumber": "3128"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ivo Losík",
       "club": "Hanácká Trefa Prostějov",
       "regNumber": "6299"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jakub Němec",
       "regNumber": "7042"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Zdeněk Machala",
       "club": "Šipky Třešť",
       "regNumber": "6910"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jan Krawiec",
       "club": "Formanský Dravci",
       "regNumber": "6955"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Roman Šmudla",
       "club": "Hamerské kladivo",
       "regNumber": "3494"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ivan Seidl",
       "club": "Bažbend steel Praha",
       "regNumber": "1265"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Alexander Briosi",
       "regNumber": "7405"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Bezděk",
       "regNumber": "7501"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Konečný",
       "club": "Steel Darts Hodonín",
       "regNumber": "4786"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Filip Čepelka",
       "club": "Olešnický Jožini",
       "regNumber": "6561"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Roman Klempíř",
       "club": "Banditi z Krkonoš",
       "regNumber": "5991"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ondřej Dlouhý",
       "regNumber": "2262"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jiří Řiháček",
       "club": "Guru-Caffé Nekonečný příběh ...",
       "regNumber": "4409"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ondřej Sosna",
       "regNumber": "5556"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Sedláček",
       "regNumber": "5457"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Šup",
       "regNumber": "7012"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Patrik Toman",
       "regNumber": "2115"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jiří Blaha",
       "club": "Ferrari Darts Kyjov",
       "regNumber": "6683"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jiří Horsicza",
       "regNumber": "6051"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jiří Libertin",
       "club": "ŠK Pivnice Radegast",
       "regNumber": "4821"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Vojtěch Polák",
       "regNumber": "2327"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Kevin Astr",
       "club": "Dart Vaders",
       "regNumber": "3518"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Martin Myška",
       "regNumber": "6240"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Radim Petružálek",
       "club": "Pytlíci z Kraje",
       "regNumber": "2598"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Pavel Trupl",
       "club": "AJ JÁ TO KOUPIL",
       "regNumber": "6715"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ondřej Jurka",
       "regNumber": "6205"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Adamec",
       "regNumber": "6322"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Andrej Belák",
       "club": "DC Barflies",
       "regNumber": "3864"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Nikola Višněvský",
       "regNumber": "3924"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Viktor Fiala",
       "club": "ŠK Sokol Dobříš",
       "regNumber": "3873"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Milan Šafařík",
       "club": "Darts Club Břeclav",
       "regNumber": "6654"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "David Pintera",
       "regNumber": "5674"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Zoltán Porteleki",
       "regNumber": "2261"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Holub",
       "regNumber": "6243"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ladislav Šimek",
       "club": "DC Bastards Praha",
       "regNumber": "3607"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Lukáš Kuldanek",
       "club": "Steel Darts Jičín",
       "regNumber": "3183"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal  Babický",
       "club": "Formanský Dravci",
       "regNumber": "4756"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Radek Ťápal",
       "club": "Šipky Třešť",
       "regNumber": "6909"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jakub Dačo",
       "club": "Stromovka Humpolec",
       "regNumber": "6900"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Blažek",
       "club": "D.C.O.B.",
       "regNumber": "1773"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Josef Kohoutek",
       "regNumber": "6652"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Žůrek",
       "regNumber": "7398"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Martin Zajíc",
       "club": "Kanec Most",
       "regNumber": "5211"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Marek Hořín",
       "club": "Pomatenci steel darts",
       "regNumber": "1929"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš Bajgar",
       "regNumber": "6467"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš  Psotka",
       "regNumber": "5413"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš Černý",
       "regNumber": "1378"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Kohout",
       "club": "OKO Plzeň",
       "regNumber": "4722"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Karel Žeravík",
       "club": "Hranický Šenk",
       "regNumber": "3963"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ivo Deszkas",
       "regNumber": "5621"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Oldřich Kovařík",
       "club": "ŠK Šneci Bělčice",
       "regNumber": "1392"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jiří  Brussmann",
       "club": "Wüdle Brtnice",
       "regNumber": "5993"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "František Schottl",
       "regNumber": "5183"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Martin Mihulka",
       "club": "Darts Steel NHK",
       "regNumber": "4324"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jiří Mrkvánek",
       "regNumber": "2294"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Žáček",
       "regNumber": "5509"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Lubomír Kopřiva",
       "club": "Phoenix Ústí nad Labem",
       "regNumber": "4218"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Jeníček",
       "regNumber": "3230"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Pavel Kozel",
       "regNumber": "835"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jakub Princ",
       "regNumber": "5727"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Žáček",
       "regNumber": "7566"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Lukáš Wiedeman",
       "regNumber": "6174"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Zdeněk Vohnout",
       "club": "Steel Darts Jičín",
       "regNumber": "2572"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš Prudík",
       "club": "Darts Club Břeclav",
       "regNumber": "6511"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Rychard  Sýkora",
       "club": "D.C. Žoldáci Kladno",
       "regNumber": "4951"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Šiml",
       "regNumber": "7073"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Martin  Dvořák",
       "club": "Stýlaři Jundrov",
       "regNumber": "5955"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Josef Javornický",
       "club": "Kbely",
       "regNumber": "4256"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Martin Šabršula",
       "club": "Brněnská šipková z.s.",
       "regNumber": "2680"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Roman Očenášek",
       "club": "Darts Club Břeclav",
       "regNumber": "6620"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Alexandr Vlachynský",
       "club": "Black Panthers",
       "regNumber": "6873"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Lukáš Andoniadis",
       "regNumber": "7531"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš Stavinoha",
       "regNumber": "7383"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jan Řezníček",
       "regNumber": "7491"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Zaplatílek",
       "club": "Švihadlo Dolní Kalná",
       "regNumber": "6020"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Lukáš Matela",
       "club": "Black Panthers",
       "regNumber": "6869"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jakub  Černý",
       "regNumber": "6387"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Vladimír Slavík",
       "club": "Steel Darts Jičín",
       "regNumber": "4042"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jiří Glogovský",
       "club": "Stromovka Humpolec",
       "regNumber": "5366"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "David Knesl",
       "regNumber": "7207"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Martin Šimon",
       "club": "ŠK Křižáci Barrandov",
       "regNumber": "1966"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Zdeněk Homola",
       "club": "Pivní bar ČB",
       "regNumber": "4389"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Milan Vašata",
       "club": "Bejvávalo u Kolečka - spolek",
       "regNumber": "6263"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Šimon Mlíčko",
       "regNumber": "6435"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jakub Šleis",
       "club": "Bumerang Team Plzeň",
       "regNumber": "4518"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš Kunc",
       "regNumber": "5634"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš Holek",
       "club": "Steel Darts Hodonín",
       "regNumber": "4248"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ondřej Pecha",
       "club": "Ostrostřelci",
       "regNumber": "1674"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "David Štirba",
       "club": "Sport Bar Miapr",
       "regNumber": "5787"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Matěj  Sedláček ml",
       "regNumber": "4917"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Bohuslav Weintritt",
       "club": "Bowling Bar",
       "regNumber": "4310"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Roman Beneš",
       "club": "Indiana's Darts Steel Club",
       "regNumber": "2996"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš Krainer",
       "club": "TJ Sokol Luka nad Jihlavou",
       "regNumber": "3333"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Vladimír Klimeš",
       "club": "Mouchy v medu",
       "regNumber": "5331"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Kryštof Bohumír",
       "regNumber": "6300"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jan Klíma",
       "regNumber": "7569"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
+      "name": "Pavel Frei",
+      "club": "DC Ravens Říčany",
+      "regNumber": "2876"
+    },
+    {
+      "rank": 1648,
       "name": "Jan Mrenica",
       "club": "Škodíci Ostrov",
       "regNumber": "5074"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Kounovský",
       "club": "AC STAR Arena",
       "regNumber": "6760"
     },
     {
-      "rank": 1650,
-      "name": "Filip Kaplan",
-      "regNumber": "6215"
-    },
-    {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Šot",
       "club": "Tělovýchovná jednota Kožlany z.s.",
       "regNumber": "6998"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Luboš Hájek",
       "club": "Kanec Most",
       "regNumber": "3650"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Lukáš Vaníček",
       "club": "Steel Darts Jičín",
       "regNumber": "5405"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Pavel Adamec",
       "regNumber": "2612"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jan Rejnek",
       "regNumber": "4699"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Daniel Boháč",
       "club": "Pivní Baroni",
       "regNumber": "5759"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ondřej  Vilímek",
       "club": "Iris Club",
       "regNumber": "4299"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Šimon Oplatek",
       "club": "Štiky Rosice",
       "regNumber": "4692"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Pavel Martínek",
       "club": "Démoni od 5V",
       "regNumber": "7040"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
+      "name": "Pavel Kaplan",
+      "regNumber": "6355"
+    },
+    {
+      "rank": 1648,
       "name": "Milan Vondrák",
       "club": "Wüdle Brtnice",
       "regNumber": "2970"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Matyáš Schovanec",
       "regNumber": "6443"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Radim Nikl",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "3770"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Milan Lajmr",
       "regNumber": "6493"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jakub Tomeček",
       "regNumber": "6301"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ondřej Janda",
       "club": "DC Sokolka Dobříš",
       "regNumber": "6533"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "jiří Richter",
       "regNumber": "6457"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Tomáš Grassl",
       "club": "DC Pohoda Kladno",
       "regNumber": "2004"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Jiřík",
       "regNumber": "2400"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Nikolas Flessas",
       "regNumber": "7522"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Ondřej Rapáč",
       "regNumber": "7554"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Michal Vaněk",
       "club": "ALL-IN-DARTS MT",
       "regNumber": "5951"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Martin Mišovič",
       "regNumber": "5478"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Jáchym Pavlík",
       "regNumber": "7380"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Lukáš Zápotočný",
       "regNumber": "2234"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Vojtěch Bajgar",
       "club": "PV-Knihovna Olomouc",
       "regNumber": "2822"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Škrabal",
       "club": "Hornet Litovel",
       "regNumber": "6689"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Petr Nguyen",
       "club": "Havrani Veltrusy",
       "regNumber": "5341"
     },
     {
-      "rank": 1650,
+      "rank": 1648,
       "name": "Radim Čech",
       "regNumber": "6507"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Filip Mück",
       "regNumber": "7209"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Jan Popelář",
       "regNumber": "7567"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "David Smejkal",
       "club": "Samuraj Olomouc",
       "regNumber": "3997"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Martin Komárek",
       "club": "Dart Vaders",
       "regNumber": "2026"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Jan Kořínek",
       "club": "Steel Darts Jičín",
       "regNumber": "5166"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Tomáš Vlček",
       "club": "DC Bastards Praha",
       "regNumber": "6706"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Tomáš Dokoupil",
       "regNumber": "4119"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr Kuzniarský",
       "club": "Kulďas Darts Team Rychvald",
       "regNumber": "5771"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Tomáš Sleza",
       "club": "ŠK Sokol Dobříš",
       "regNumber": "4294"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Vojtěch Pražák",
       "regNumber": "7396"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Vladimír Šveňha",
       "club": "STS Chvojkovice Brod",
       "regNumber": "938"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Jakub Haisman",
       "club": "DC Nagano Kladno",
       "regNumber": "3166"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Tomáš Hala",
       "club": "Stýlaři Jundrov",
       "regNumber": "5954"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Vojtěch Rubeš",
       "regNumber": "6134"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Marek Rychnavský",
       "regNumber": "7201"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Jan Sládek",
       "club": "Brněnská šipková z.s.",
       "regNumber": "3385"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "David Křeček",
       "club": "Brněnská šipková z.s.",
       "regNumber": "4125"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Martin Ševr",
       "club": "Dart Vaders",
       "regNumber": "3519"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Jan Čábelka",
       "club": "DC Steel Masters Těmice",
       "regNumber": "2802"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Antonín  Sobotka",
       "club": "Šipky Třešť",
       "regNumber": "5846"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Miloslav Mlejnek",
       "club": "Steel Darts Jičín",
       "regNumber": "5658"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Daniel Spilka",
       "club": "Pivní Jistota Praha",
       "regNumber": "6696"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš Gajdošík",
       "club": "Bowling Bar",
       "regNumber": "6734"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr Durčák",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "5125"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Jakub Jánošík",
       "club": "NAPA Darts",
       "regNumber": "4670"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Radek Sedláček ml.",
       "regNumber": "6505"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lumír Číž",
       "regNumber": "6410"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Jan Šprinc",
       "club": "Sport Bar Miapr",
       "regNumber": "5358"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Radek Svoboda",
       "club": "Iris Club",
       "regNumber": "3765"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Martin  Buchta (Zlín)",
       "club": "Bowling Bar",
       "regNumber": "5198"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš  Pokorný",
       "regNumber": "7130"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Adam Sliva",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "3927"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš Vaněk",
       "regNumber": "5559"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "David Michal",
       "club": "DC Lipenský expres",
       "regNumber": "2480"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Tomáš Strnisko",
       "regNumber": "5503"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Pavel Raška",
       "regNumber": "2240"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr Nesnídal",
       "club": "Stýlaři Jundrov",
       "regNumber": "5842"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš Hrabák",
       "regNumber": "2267"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Ondřej Javorský",
       "club": "DC Barflies",
       "regNumber": "4630"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Stanislav Motáň",
       "club": "PV-Knihovna Olomouc",
       "regNumber": "6040"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr Dulava",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "3346"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Miroslav Lichý",
       "club": "Jelen Kyjovice",
       "regNumber": "4933"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Martin Sedláček",
       "regNumber": "7055"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Josef Jouza",
       "regNumber": "6501"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Jindřich Pavlica",
       "regNumber": "5492"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš Dlouhý",
       "regNumber": "5397"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr Ročňák",
       "club": "Vostrý koně Pardubice",
       "regNumber": "3994"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr  Litman",
       "club": "Ostrostřelci",
       "regNumber": "5857"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Vojtěch Lyčka",
       "regNumber": "5736"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Dominik Uhliárik",
       "regNumber": "7399"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Patrik Čech",
       "regNumber": "6592"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Aleš Pavelka",
       "regNumber": "3243"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Roman Veselý",
       "club": "Ripper Ostrava",
       "regNumber": "1644"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Václav Baroch",
       "club": "DC Nagano Kladno",
       "regNumber": "2948"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Pavel Šroubek",
       "club": "PV - Knihovna Olomouc",
       "regNumber": "913"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš Pšenčík",
       "regNumber": "7336"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Tomáš Vondrovský",
       "club": "Steel ORTHODOX",
       "regNumber": "2123"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Milan Krčma",
       "regNumber": "7472"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Roman Duna",
       "regNumber": "2189"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Pavel Rýznar",
       "club": "SD Brno",
       "regNumber": "3925"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Martin  Hübl",
       "club": "Steel Darts Hodonín",
       "regNumber": "4247"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš Kalina",
       "club": "AJ JÁ TO KOUPIL",
       "regNumber": "6709"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Vladimír Kůrka",
       "club": "DC Sokolka Dobříš",
       "regNumber": "6278"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Radek Šulc",
       "club": "DC New Village",
       "regNumber": "3008"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš Valchař",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "6778"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Quido Boleloucký",
       "regNumber": "6212"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Kamil Chalachan",
       "club": "Maníci Frýdek-Místek",
       "regNumber": "4767"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Ondřej Davídek",
       "club": "Steel ORTHODOX",
       "regNumber": "2124"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Václav Srba",
       "regNumber": "7195"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Marek Nemáš",
       "regNumber": "6099"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Martin Hampejs",
       "regNumber": "4111"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Roman Heinz",
       "club": "Bejvávalo u Kolečka - spolek",
       "regNumber": "6678"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Josef Danihelka",
       "club": "Tělovýchovná jednota Kožlany z.s.",
       "regNumber": "7001"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Vojtěch Voštinka",
       "club": "DC Nagano Kladno",
       "regNumber": "2909"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Vojtěch Novotný",
       "club": "Šipky Třešť",
       "regNumber": "6913"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Stanislav Písek",
       "regNumber": "3268"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Radim Ganczarczyk",
       "club": "Iris Club",
       "regNumber": "5814"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr Oliva",
       "regNumber": "7492"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lubomír Krayzel",
       "club": "Jelen Kyjovice",
       "regNumber": "4940"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Pavel Polách",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "4298"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
+      "name": "Filip Kaplan",
+      "regNumber": "6215"
+    },
+    {
+      "rank": 1781,
       "name": "Peter Markovič",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "4488"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Marek Viščak",
       "club": "Stiflerovci",
       "regNumber": "3651"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr Drmola",
       "club": "Steel Darts Přerov",
       "regNumber": "1833"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Radek Krůta",
       "regNumber": "5604"
     },
     {
-      "rank": 1782,
-      "name": "Petr Schraml",
-      "club": "Ostrostřelci",
-      "regNumber": "5289"
-    },
-    {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Tomáš Vala",
       "club": "Wüdle Brtnice",
       "regNumber": "6050"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš Kučera",
       "club": "Brněnská šipková z.s.",
       "regNumber": "2843"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Dušan Bíza",
       "regNumber": "4867"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Jindřich Ottl",
       "club": "Dart Vaders",
       "regNumber": "2025"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Luboš Hrabák",
       "club": "ŠK Panapr 2011",
       "regNumber": "1793"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáč Kamil",
       "regNumber": "5360"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr Vaněk",
       "regNumber": "2707"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Lukáš Marek",
       "club": "Bohunická Šipka",
       "regNumber": "6674"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Ondřej Kostelecký",
       "club": "Sport Bar Miapr",
       "regNumber": "6586"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Tomáš Felis",
       "club": "DC Nagano Kladno",
       "regNumber": "3820"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Michal Hanák",
       "regNumber": "4745"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Tomáš Jirchář st.",
       "club": "Bowling Bar",
       "regNumber": "2692"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Petr Vaněk",
       "regNumber": "7205"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Antonín Kůt",
       "club": "Bez klubové příslušnosti",
       "regNumber": "551"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "David Roháček",
       "regNumber": "7503"
     },
     {
-      "rank": 1782,
+      "rank": 1781,
       "name": "Michal Franc",
       "club": "DC NoA!m",
       "regNumber": "4591"
