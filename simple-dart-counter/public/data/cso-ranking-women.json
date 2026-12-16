@@ -1,10 +1,10 @@
 {
   "meta": {
     "gender": "women",
-    "updatedAt": "2026-12-15T22:03:00.000Z",
-    "effectiveDate": "2026-12-15",
-    "generatedAt": "2026-12-15 22:03",
-    "fetchedAt": "2026-12-16T00:59:59.881Z",
+    "updatedAt": "2026-12-16T10:03:00.000Z",
+    "effectiveDate": "2026-12-16",
+    "generatedAt": "2026-12-16 10:03",
+    "fetchedAt": "2026-12-16T15:53:42.222Z",
     "totalPlayers": 138
   },
   "players": [
@@ -615,12 +615,6 @@
     },
     {
       "rank": 111,
-      "name": "Radka Langová",
-      "club": "Pivní Baroni",
-      "regNumber": "5751"
-    },
-    {
-      "rank": 111,
       "name": "Andrea Homolová",
       "club": "Bumerang Team Plzeň",
       "regNumber": "5104"
@@ -632,53 +626,59 @@
       "regNumber": "5897"
     },
     {
-      "rank": 114,
+      "rank": 113,
       "name": "Barbora Dlabalová",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "4151"
     },
     {
-      "rank": 114,
+      "rank": 113,
       "name": "Viktorie Axmannová",
       "regNumber": "6848"
     },
     {
-      "rank": 114,
+      "rank": 113,
       "name": "Vlasta Nováková",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "5519"
     },
     {
-      "rank": 117,
+      "rank": 116,
       "name": "Jitka Dorazilová",
       "club": "PV-Knihovna Olomouc",
       "regNumber": "6049"
     },
     {
-      "rank": 117,
+      "rank": 116,
       "name": "Anna Krčmáriková",
       "regNumber": "4889"
     },
     {
-      "rank": 117,
+      "rank": 116,
+      "name": "Radka Langová",
+      "club": "Pivní Baroni",
+      "regNumber": "5751"
+    },
+    {
+      "rank": 116,
       "name": "Jana Ullrichová",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "6607"
     },
     {
-      "rank": 117,
+      "rank": 116,
       "name": "Pavla Petraniová",
       "club": "Plaská Zvěř",
       "regNumber": "7333"
     },
     {
-      "rank": 117,
+      "rank": 116,
       "name": "Michaela Zelenková",
       "club": "Steel Darts Club Petrovice",
       "regNumber": "3674"
     },
     {
-      "rank": 117,
+      "rank": 116,
       "name": "Pavla Jurigová",
       "club": "Guru-Caffé Nekonečný příběh ...",
       "regNumber": "2036"
