@@ -1,10 +1,10 @@
 {
   "meta": {
     "gender": "women",
-    "updatedAt": "2026-12-16T10:03:00.000Z",
-    "effectiveDate": "2026-12-16",
-    "generatedAt": "2026-12-16 10:03",
-    "fetchedAt": "2026-12-16T15:53:42.222Z",
+    "updatedAt": "2026-12-17T10:03:00.000Z",
+    "effectiveDate": "2026-12-17",
+    "generatedAt": "2026-12-17 10:03",
+    "fetchedAt": "2026-12-17T11:32:47.114Z",
     "totalPlayers": 138
   },
   "players": [
@@ -463,270 +463,270 @@
     },
     {
       "rank": 83,
-      "name": "Miroslava Komanová",
-      "club": "DC Vikings Blatná",
-      "regNumber": "1068"
-    },
-    {
-      "rank": 83,
-      "name": "Tereza Šlichtová",
-      "club": "Brněnská šipková z.s.",
-      "regNumber": "5680"
-    },
-    {
-      "rank": 85,
-      "name": "Vanessa Pitelová",
-      "regNumber": "7443"
-    },
-    {
-      "rank": 86,
-      "name": "Lenka Domaniková",
-      "regNumber": "6853"
-    },
-    {
-      "rank": 87,
-      "name": "Kateřina Šildbergerová",
-      "club": "Pojď mi hop",
-      "regNumber": "2883"
-    },
-    {
-      "rank": 88,
-      "name": "Patricie Pitelová",
-      "regNumber": "7442"
-    },
-    {
-      "rank": 88,
-      "name": "Lucie Reinišová",
-      "club": "OKO Plzeň",
-      "regNumber": "3726"
-    },
-    {
-      "rank": 88,
-      "name": "Kristýna Sedláčková",
-      "regNumber": "6477"
-    },
-    {
-      "rank": 91,
-      "name": "Renata Brandejsová",
-      "club": "Tělocvičná jednota Sokol Lukavice",
-      "regNumber": "3761"
-    },
-    {
-      "rank": 91,
-      "name": "Helena Božiková",
-      "regNumber": "6250"
-    },
-    {
-      "rank": 93,
-      "name": "Renata Řeháková",
-      "club": "Steel Darts Skalička",
-      "regNumber": "2336"
-    },
-    {
-      "rank": 94,
-      "name": "Lucie Jirásková",
-      "regNumber": "1367"
-    },
-    {
-      "rank": 94,
-      "name": "Jaroslava Skoumalová",
-      "club": "Steel Darts Jičín",
-      "regNumber": "2298"
-    },
-    {
-      "rank": 94,
-      "name": "Alice Hromádková",
-      "club": "Piráti Podbořany",
-      "regNumber": "4534"
-    },
-    {
-      "rank": 97,
-      "name": "Eliška Smékalová",
-      "regNumber": "4024"
-    },
-    {
-      "rank": 97,
-      "name": "Dita Schmied",
-      "regNumber": "6500"
-    },
-    {
-      "rank": 97,
-      "name": "Veronika Kocařová",
-      "regNumber": "6314"
-    },
-    {
-      "rank": 100,
-      "name": "Karla Wetterová",
-      "regNumber": "6425"
-    },
-    {
-      "rank": 100,
       "name": "Lucie Ditrychová",
       "club": "Desítka",
       "regNumber": "94"
     },
     {
+      "rank": 84,
+      "name": "Miroslava Komanová",
+      "club": "DC Vikings Blatná",
+      "regNumber": "1068"
+    },
+    {
+      "rank": 84,
+      "name": "Tereza Šlichtová",
+      "club": "Brněnská šipková z.s.",
+      "regNumber": "5680"
+    },
+    {
+      "rank": 86,
+      "name": "Vanessa Pitelová",
+      "regNumber": "7443"
+    },
+    {
+      "rank": 87,
+      "name": "Lenka Domaniková",
+      "regNumber": "6853"
+    },
+    {
+      "rank": 88,
+      "name": "Kateřina Šildbergerová",
+      "club": "Pojď mi hop",
+      "regNumber": "2883"
+    },
+    {
+      "rank": 89,
+      "name": "Patricie Pitelová",
+      "regNumber": "7442"
+    },
+    {
+      "rank": 89,
+      "name": "Lucie Reinišová",
+      "club": "OKO Plzeň",
+      "regNumber": "3726"
+    },
+    {
+      "rank": 89,
+      "name": "Kristýna Sedláčková",
+      "regNumber": "6477"
+    },
+    {
+      "rank": 92,
+      "name": "Renata Brandejsová",
+      "club": "Tělocvičná jednota Sokol Lukavice",
+      "regNumber": "3761"
+    },
+    {
+      "rank": 92,
+      "name": "Helena Božiková",
+      "regNumber": "6250"
+    },
+    {
+      "rank": 94,
+      "name": "Renata Řeháková",
+      "club": "Steel Darts Skalička",
+      "regNumber": "2336"
+    },
+    {
+      "rank": 95,
+      "name": "Lucie Jirásková",
+      "regNumber": "1367"
+    },
+    {
+      "rank": 95,
+      "name": "Jaroslava Skoumalová",
+      "club": "Steel Darts Jičín",
+      "regNumber": "2298"
+    },
+    {
+      "rank": 95,
+      "name": "Alice Hromádková",
+      "club": "Piráti Podbořany",
+      "regNumber": "4534"
+    },
+    {
+      "rank": 98,
+      "name": "Eliška Smékalová",
+      "regNumber": "4024"
+    },
+    {
+      "rank": 98,
+      "name": "Dita Schmied",
+      "regNumber": "6500"
+    },
+    {
+      "rank": 98,
+      "name": "Veronika Kocařová",
+      "regNumber": "6314"
+    },
+    {
+      "rank": 101,
+      "name": "Karla Wetterová",
+      "regNumber": "6425"
+    },
+    {
       "rank": 102,
+      "name": "Silvie Hronová",
+      "regNumber": "6305"
+    },
+    {
+      "rank": 103,
       "name": "Martina Vańková",
       "club": "DC Vikingové Litoměřice",
       "regNumber": "6256"
     },
     {
-      "rank": 102,
+      "rank": 103,
       "name": "Lucie Václavíková",
       "regNumber": "7282"
     },
     {
-      "rank": 102,
+      "rank": 103,
       "name": "Iva Macháčková",
       "club": "Pojď mi hop",
       "regNumber": "2067"
     },
     {
-      "rank": 105,
+      "rank": 106,
       "name": "Martina Solnařová",
       "regNumber": "1509"
     },
     {
-      "rank": 105,
+      "rank": 106,
       "name": "Nela Rychlíková",
       "regNumber": "5184"
     },
     {
-      "rank": 107,
+      "rank": 108,
       "name": "Zdeňka Zonová",
       "regNumber": "6851"
     },
     {
-      "rank": 108,
+      "rank": 109,
       "name": "Petra Chytilová",
       "regNumber": "6231"
     },
     {
-      "rank": 108,
+      "rank": 109,
       "name": "Klára Goldschmidtová",
       "regNumber": "7117"
     },
     {
-      "rank": 108,
+      "rank": 109,
       "name": "Pavla Nováková",
       "club": "Plaská Zvěř",
       "regNumber": "5119"
     },
     {
-      "rank": 111,
+      "rank": 112,
       "name": "Andrea Homolová",
       "club": "Bumerang Team Plzeň",
       "regNumber": "5104"
     },
     {
-      "rank": 111,
+      "rank": 112,
       "name": "Tereza Kaiserová",
       "club": "OKO Plzeň",
       "regNumber": "5897"
     },
     {
-      "rank": 113,
+      "rank": 114,
       "name": "Barbora Dlabalová",
       "club": "DC Bull's-eye Riviéra F-M",
       "regNumber": "4151"
     },
     {
-      "rank": 113,
+      "rank": 114,
       "name": "Viktorie Axmannová",
       "regNumber": "6848"
     },
     {
-      "rank": 113,
+      "rank": 114,
       "name": "Vlasta Nováková",
       "club": "Spolek neratovických šipkařů",
       "regNumber": "5519"
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Jitka Dorazilová",
       "club": "PV-Knihovna Olomouc",
       "regNumber": "6049"
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Anna Krčmáriková",
       "regNumber": "4889"
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Radka Langová",
       "club": "Pivní Baroni",
       "regNumber": "5751"
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Jana Ullrichová",
       "club": "DARTS CLUB ORLOVÁ",
       "regNumber": "6607"
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Pavla Petraniová",
       "club": "Plaská Zvěř",
       "regNumber": "7333"
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Michaela Zelenková",
       "club": "Steel Darts Club Petrovice",
       "regNumber": "3674"
     },
     {
-      "rank": 116,
+      "rank": 117,
       "name": "Pavla Jurigová",
       "club": "Guru-Caffé Nekonečný příběh ...",
       "regNumber": "2036"
     },
     {
-      "rank": 123,
+      "rank": 124,
       "name": "Pavlína Fürstová",
       "club": "Steel Gang Rokycany",
       "regNumber": "3445"
     },
     {
-      "rank": 123,
-      "name": "Silvie Hronová",
-      "regNumber": "6305"
-    },
-    {
-      "rank": 123,
+      "rank": 124,
       "name": "Eliška Steinová",
       "regNumber": "6417"
     },
     {
-      "rank": 123,
+      "rank": 124,
       "name": "Jana Juráková",
       "regNumber": "5685"
     },
     {
-      "rank": 123,
+      "rank": 124,
       "name": "Michaela Zahradníková",
       "regNumber": "104"
     },
     {
-      "rank": 123,
+      "rank": 124,
       "name": "Kateřina Čepelová",
       "regNumber": "309"
     },
     {
-      "rank": 123,
+      "rank": 124,
       "name": "Renata Nejezchlebová st.",
       "club": "DC Steelový Šílenci Teplice",
       "regNumber": "5945"
     },
     {
-      "rank": 123,
+      "rank": 124,
       "name": "Petra Nykodemová",
       "regNumber": "1089"
     },
     {
-      "rank": 123,
+      "rank": 124,
       "name": "Helena Krausová",
       "club": "Mouchy v medu",
       "regNumber": "5112"
