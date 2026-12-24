@@ -1,10 +1,10 @@
 {
   "meta": {
     "gender": "women",
-    "updatedAt": "2026-12-23T10:03:00.000Z",
-    "effectiveDate": "2026-12-23",
-    "generatedAt": "2026-12-23 10:03",
-    "fetchedAt": "2026-12-23T12:06:48.845Z",
+    "updatedAt": "2026-12-24T10:04:00.000Z",
+    "effectiveDate": "2026-12-24",
+    "generatedAt": "2026-12-24 10:04",
+    "fetchedAt": "2026-12-24T12:16:10.159Z",
     "totalPlayers": 140
   },
   "players": [
@@ -74,13 +74,13 @@
     },
     {
       "rank": 12,
-      "name": "Dagmar Jandová",
-      "regNumber": "7144"
+      "name": "Lucie Škardová",
+      "regNumber": "7423"
     },
     {
       "rank": 13,
-      "name": "Lucie Škardová",
-      "regNumber": "7423"
+      "name": "Dagmar Jandová",
+      "regNumber": "7144"
     },
     {
       "rank": 14,
@@ -242,21 +242,21 @@
     },
     {
       "rank": 42,
+      "name": "Kateřina Amlerová",
+      "club": "D.C.O.B.",
+      "regNumber": "1743"
+    },
+    {
+      "rank": 43,
       "name": "Jitka Šnejdarová",
       "club": "Dřeváci",
       "regNumber": "3606"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Alena Vestfálová",
       "club": "DC Vikings Blatná",
       "regNumber": "1069"
-    },
-    {
-      "rank": 44,
-      "name": "Kateřina Amlerová",
-      "club": "D.C.O.B.",
-      "regNumber": "1743"
     },
     {
       "rank": 45,
@@ -463,42 +463,42 @@
     },
     {
       "rank": 83,
+      "name": "Kateřina Šildbergerová",
+      "club": "Pojď mi hop",
+      "regNumber": "2883"
+    },
+    {
+      "rank": 84,
       "name": "Lucie Ditrychová",
       "club": "Desítka",
       "regNumber": "94"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "name": "Miroslava Komanová",
       "club": "DC Vikings Blatná",
       "regNumber": "1068"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "name": "Tereza Šlichtová",
       "club": "Brněnská šipková z.s.",
       "regNumber": "5680"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "Vanessa Pitelová",
       "regNumber": "7443"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "Lenka Domaniková",
       "regNumber": "6853"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "Eliška Smékalová",
       "regNumber": "4024"
-    },
-    {
-      "rank": 89,
-      "name": "Kateřina Šildbergerová",
-      "club": "Pojď mi hop",
-      "regNumber": "2883"
     },
     {
       "rank": 90,
@@ -567,25 +567,25 @@
     },
     {
       "rank": 102,
+      "name": "Iva Macháčková",
+      "club": "Pojď mi hop",
+      "regNumber": "2067"
+    },
+    {
+      "rank": 103,
       "name": "Silvie Hronová",
       "regNumber": "6305"
     },
     {
-      "rank": 103,
+      "rank": 104,
       "name": "Martina Vańková",
       "club": "DC Vikingové Litoměřice",
       "regNumber": "6256"
     },
     {
-      "rank": 103,
+      "rank": 104,
       "name": "Lucie Václavíková",
       "regNumber": "7282"
-    },
-    {
-      "rank": 103,
-      "name": "Iva Macháčková",
-      "club": "Pojď mi hop",
-      "regNumber": "2067"
     },
     {
       "rank": 106,
