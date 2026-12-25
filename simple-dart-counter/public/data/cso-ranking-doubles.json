@@ -1,10 +1,10 @@
 {
   "meta": {
     "gender": "doubles",
-    "updatedAt": "2026-12-24T10:07:00.000Z",
-    "effectiveDate": "2026-12-24",
-    "generatedAt": "2026-12-24 10:07",
-    "fetchedAt": "2026-12-24T12:16:11.470Z",
+    "updatedAt": "2026-12-25T10:07:00.000Z",
+    "effectiveDate": "2026-12-25",
+    "generatedAt": "2026-12-25 10:07",
+    "fetchedAt": "2026-12-25T12:01:27.981Z",
     "totalPlayers": 1061
   },
   "players": [
