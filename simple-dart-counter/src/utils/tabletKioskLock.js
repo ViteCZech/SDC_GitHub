@@ -6,8 +6,9 @@
  * nebo odejít z relace. Citlivé akce vyžadují 4místný Kiosk PIN.
  *
  * Zdroj Kiosk PINu (první platná 4místná hodnota):
- *  1. heslo tabletu z přihlášení (`tabletPassword`), je-li 4místné číselné,
- *  2. PIN turnaje (`activePin` / `tournamentData.pin`) — „admin PIN turnaje".
+ *  1. samostatný `kioskPin` (tajemství turnaje, jiné než PIN turnaje),
+ *  2. heslo tabletu z přihlášení (`tabletPassword`), je-li 4místné číselné,
+ *  3. PIN turnaje (`activePin` / `tournamentData.pin`) — jen staré turnaje bez kioskPin.
  *
  * Stav zamčení (`isKioskLocked`) se drží perzistentně v `localStorage`
  * pod klíčem navázaným na číslo desky (`SDC_TABLET_KIOSK_LOCKED_<boardNumber>`),
@@ -39,12 +40,35 @@ export function normalizeKioskPinCandidate(raw) {
 }
 
 /**
+ * Platný 4místný Kiosk PIN jiný než PIN turnaje. Jinak náhodný, také jiný než PIN turnaje.
+ * @param {unknown} candidate
+ * @param {unknown} tournamentPin
+ * @returns {string}
+ */
+export function ensureKioskPin(candidate, tournamentPin) {
+  const forbidden = normalizeKioskPinCandidate(tournamentPin);
+  const chosen = normalizeKioskPinCandidate(candidate);
+  if (chosen && chosen !== forbidden) return chosen;
+  let next = '';
+  do {
+    next = String(Math.floor(1000 + Math.random() * 9000));
+  } while (next === forbidden);
+  return next;
+}
+
+/**
  * Vyřeší aktivní Kiosk PIN tabletu.
- * @param {{ tabletPassword?: string, activePin?: string, tournamentPin?: string }} src
+ * @param {{ kioskPin?: string, tabletPassword?: string, activePin?: string, tournamentPin?: string }} src
  * @returns {string} 4místný PIN, nebo '' když nelze odvodit (zámek se neaktivuje).
  */
-export function resolveTabletKioskPin({ tabletPassword = '', activePin = '', tournamentPin = '' } = {}) {
+export function resolveTabletKioskPin({
+  kioskPin = '',
+  tabletPassword = '',
+  activePin = '',
+  tournamentPin = '',
+} = {}) {
   return (
+    normalizeKioskPinCandidate(kioskPin) ||
     normalizeKioskPinCandidate(tabletPassword) ||
     normalizeKioskPinCandidate(activePin) ||
     normalizeKioskPinCandidate(tournamentPin)

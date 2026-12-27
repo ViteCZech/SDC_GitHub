@@ -141,6 +141,7 @@ export default function TabletBoardQrPanel({
   );
   const totalBoards = resolveTotalBoards(tdWithTokens);
   const tokens = tdWithTokens?.boardAuthTokens ?? {};
+  const kioskPin = String(tournamentData?.kioskPin ?? '').trim();
 
   useEffect(() => {
     if (!onEnsureTokens || !tdWithTokens?.boardAuthTokens) return;
@@ -262,6 +263,11 @@ export default function TabletBoardQrPanel({
                     {t('tabletQrSectionHint') ||
                       'Zobrazte QR kód pro daný terč. Po naskenování tabletu uvidíte okamžité potvrzení připojení.'}
                   </p>
+                  {/^\d{4}$/.test(kioskPin) ? (
+                    <p className="text-xs font-bold text-white mt-2">
+                      {t('tournKioskPinLabel') || 'Kiosk PIN'}: {kioskPin}
+                    </p>
+                  ) : null}
                 </div>
                 <button
                   type="button"
@@ -310,6 +316,11 @@ export default function TabletBoardQrPanel({
           {t('tabletQrSectionHint') ||
             'Zobrazte QR kód pro daný terč. Po naskenování tabletu uvidíte okamžité potvrzení připojení.'}
         </p>
+        {/^\d{4}$/.test(kioskPin) ? (
+          <p className="text-sm font-bold text-white mb-4">
+            {t('tournKioskPinLabel') || 'Kiosk PIN'}: {kioskPin}
+          </p>
+        ) : null}
         <div className="mb-4">
           <VenueTvLinkCard
             lang={lang}

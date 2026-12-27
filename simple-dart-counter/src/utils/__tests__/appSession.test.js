@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import {
   SESSION_BOARD_KEY,
+  SESSION_KIOSK_PIN_KEY,
   SESSION_PIN_KEY,
   SESSION_ROLE_KEY,
   SESSION_TABLET_PW_KEY,
@@ -8,6 +9,7 @@ import {
   createDefaultTournamentDraft,
   generatePin,
   loadSafeTournamentData,
+  loadStoredKioskPin,
   mergeDraftFromResume,
   persistSpectatorSession,
   tabletCloudAuthOpts,
@@ -50,6 +52,17 @@ describe('appSession', () => {
     clearSpectatorSession();
     expect(localStorage.getItem(SESSION_ROLE_KEY)).toBeNull();
     expect(tabletCloudAuthOpts()).toEqual({ tabletPassword: '' });
+  });
+
+  it('uloží Kiosk PIN u tabletu a smaže ho u diváka i při clear', () => {
+    persistSpectatorSession('tablet', '1234', '1', 'pw', '', '2468');
+    expect(localStorage.getItem(SESSION_KIOSK_PIN_KEY)).toBe('2468');
+    expect(loadStoredKioskPin()).toBe('2468');
+    persistSpectatorSession('viewer', '1234');
+    expect(localStorage.getItem(SESSION_KIOSK_PIN_KEY)).toBeNull();
+    persistSpectatorSession('tablet', '1234', '1', 'pw', '', '1357');
+    clearSpectatorSession();
+    expect(loadStoredKioskPin()).toBe('');
   });
 
   it('ignoruje neplatný PIN a nemění relaci', () => {

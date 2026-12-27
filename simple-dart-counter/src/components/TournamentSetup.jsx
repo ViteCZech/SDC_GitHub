@@ -36,6 +36,7 @@ import {
   resolveCsoPlayerId,
 } from '../utils/playerIdentity';
 import { handleExternalLinkClick } from '../utils/openExternalUrl';
+import { ensureKioskPin } from '../utils/tabletKioskLock';
 import { normalizeCompetitionType, usesDoublesRanking } from '../utils/preregCompetition';
 import {
   drawRandomPairs,
@@ -339,6 +340,7 @@ export default function TournamentSetup({
       ...prev,
       cloudEnabled: false,
       tabletPassword: '',
+      kioskPin: '',
     }));
     onTournamentModeChange?.('lan');
   };
@@ -872,6 +874,10 @@ export default function TournamentSetup({
           tournamentDraft.cloudEnabled && isLoggedIn
             ? String(tournamentDraft.tabletPassword ?? '').trim().slice(0, 5)
             : null,
+        kioskPin:
+          tournamentDraft.cloudEnabled && isLoggedIn
+            ? ensureKioskPin(tournamentDraft.kioskPin, pinToSave)
+            : null,
         competitionType,
         pairDrawReserve: isRandomDoubles ? tournamentDraft.pairDrawReserve ?? null : null,
       };
@@ -1241,6 +1247,32 @@ export default function TournamentSetup({
                           }))
                         }
                         placeholder={t('tournTabletPasswordPlaceholder') || 'např. ab12'}
+                        className={inputBase}
+                      />
+                      <label
+                        className="block text-[10px] font-bold uppercase tracking-widest text-slate-400 pt-1"
+                        htmlFor="tournament-kiosk-pin"
+                      >
+                        {t('tournKioskPinLabel') || 'Kiosk PIN'}
+                      </label>
+                      <p className="text-[11px] text-slate-500 leading-snug">
+                        {t('tournKioskPinHint') ||
+                          '4 číslice, jiné než PIN turnaje. Odemyká tablet u terče. Prázdné pole doplní náhodný kód.'}
+                      </p>
+                      <input
+                        id="tournament-kiosk-pin"
+                        type="text"
+                        inputMode="numeric"
+                        autoComplete="off"
+                        maxLength={4}
+                        value={String(tournamentDraft.kioskPin ?? '')}
+                        onChange={(e) =>
+                          setTournamentDraft((prev) => ({
+                            ...prev,
+                            kioskPin: e.target.value.replace(/\D/g, '').slice(0, 4),
+                          }))
+                        }
+                        placeholder="0000"
                         className={inputBase}
                       />
                     </div>

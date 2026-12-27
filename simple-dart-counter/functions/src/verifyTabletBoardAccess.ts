@@ -25,7 +25,7 @@ export const verifyTabletBoardAccess = onCall(
   CALLABLE_PUBLIC,
   async (
     request
-  ): Promise<{ ok: boolean; reason?: 'not_found' | 'bad_password' }> => {
+  ): Promise<{ ok: boolean; reason?: 'not_found' | 'bad_password'; kioskPin?: string }> => {
     const data = (request.data ?? {}) as Payload;
     const pin = String(data.pin ?? '').trim();
     if (!/^\d{4}$/.test(pin)) {
@@ -48,6 +48,8 @@ export const verifyTabletBoardAccess = onCall(
     if (!validateTabletAuth(authSource, board, boardToken, tabletPassword)) {
       return { ok: false, reason: 'bad_password' };
     }
-    return { ok: true };
+    const secretSnap = await db.collection('tournament_secrets').doc(pin).get();
+    const kioskPin = String(secretSnap.data()?.kioskPin ?? '').trim();
+    return /^\d{4}$/.test(kioskPin) ? { ok: true, kioskPin } : { ok: true };
   }
 );

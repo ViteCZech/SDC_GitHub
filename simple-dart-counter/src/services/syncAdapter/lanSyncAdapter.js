@@ -251,7 +251,10 @@ export function createLanSyncAdapter(opts = {}) {
             token: opts.boardToken,
           }),
         });
-        if (body?.ok === true) return { ok: true };
+        if (body?.ok === true) {
+          const kioskPin = String(body.kioskPin ?? '').trim();
+          return /^\d{4}$/.test(kioskPin) ? { ok: true, kioskPin } : { ok: true };
+        }
         return { ok: false, reason: body?.reason === 'bad_password' ? 'bad_password' : 'not_found' };
       } catch {
         return { ok: false, reason: 'error' };

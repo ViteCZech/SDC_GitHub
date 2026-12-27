@@ -141,6 +141,7 @@ import {
   getInitialTournamentBootstrapOnce,
   getSkipUiResumePersist,
   loadSafeMatchHistory,
+  loadStoredKioskPin,
   loadStoredTabletBoard,
   mergeDraftFromResume,
   parsePreregTournamentIdFromPath,
@@ -1008,7 +1009,11 @@ function AppMain({ lang, setLang }) {
     setActivePin(p);
     if (role === 'tablet') {
       const b = safeStorage.getItem(SESSION_BOARD_KEY) ?? '';
-      setTournamentDraft((prev) => ({ ...prev, hubTabletBoard: String(b).trim() }));
+      setTournamentDraft((prev) => ({
+        ...prev,
+        hubTabletBoard: String(b).trim(),
+        kioskPin: loadStoredKioskPin() || prev.kioskPin || '',
+      }));
       setAppState('tournament_tablet');
     } else {
       setAppState('tournament_groups');
@@ -1070,8 +1075,12 @@ function AppMain({ lang, setLang }) {
       setTournamentMatchContext(null);
       setActivePin(pin);
       setUserRole('tablet');
-      setTournamentDraft((prev) => ({ ...prev, hubTabletBoard: board }));
-      persistSpectatorSession('tablet', pin, board, '', token);
+      setTournamentDraft((prev) => ({
+        ...prev,
+        hubTabletBoard: board,
+        kioskPin: access.kioskPin || prev.kioskPin || '',
+      }));
+      persistSpectatorSession('tablet', pin, board, '', token, access.kioskPin);
       setAppState('tournament_tablet');
       window.history.replaceState(null, '', '/');
     };
@@ -1388,16 +1397,26 @@ function AppMain({ lang, setLang }) {
     const pin = String(activePin ?? '').trim();
     if (!/^\d{4}$/.test(pin)) return;
     if (!tournamentData) return;
-    if (tournamentData.boardAuthTokens && Object.keys(tournamentData.boardAuthTokens).length) return;
+    const hasTokens = !!(
+      tournamentData.boardAuthTokens && Object.keys(tournamentData.boardAuthTokens).length
+    );
+    const hasKiosk = Object.prototype.hasOwnProperty.call(tournamentData, 'kioskPin');
+    if (hasTokens && hasKiosk) return;
     if (typeof syncAdapter.loadTournamentSecrets !== 'function') return;
     let cancelled = false;
     void syncAdapter.loadTournamentSecrets(pin).then((secrets) => {
       if (cancelled || !secrets) return;
+      setTournamentDraft((d) => ({
+        ...d,
+        tabletPassword: d.tabletPassword || secrets.tabletPassword || '',
+        kioskPin: d.kioskPin || secrets.kioskPin || '',
+      }));
       setTournamentData((prev) => {
         if (!prev) return prev;
         const next = {
           ...prev,
           tabletPassword: prev.tabletPassword || secrets.tabletPassword || '',
+          kioskPin: prev.kioskPin || secrets.kioskPin || '',
           boardAuthTokens: prev.boardAuthTokens || secrets.boardAuthTokens || prev.boardAuthTokens,
         };
         try {
@@ -1414,6 +1433,7 @@ function AppMain({ lang, setLang }) {
     activePin,
     remoteSyncEnabled,
     tournamentData?.boardAuthTokens,
+    tournamentData?.kioskPin,
     syncAdapter,
   ]);
 
@@ -1745,8 +1765,8 @@ function AppMain({ lang, setLang }) {
 
   /* ---- Kiosk PIN zámek tabletu u terče ----
    * Tablet je kiosk: citlivé akce (odpojit tablet, opustit/resetovat zápas,
-   * otevřít pause menu s nastavením) vyžadují 4místný Kiosk PIN. PIN se odvodí
-   * z hesla tabletu, jinak z PINu turnaje. Stav zámku přežívá refresh i restart prohlížeče
+   * otevřít pause menu s nastavením) vyžadují 4místný Kiosk PIN. PIN je samostatný
+   * kioskPin, u starých turnajů heslo tabletu nebo PIN turnaje. Stav zámku přežívá refresh i restart prohlížeče
    * (localStorage s klíčem desky) po celou dobu provozu tabletu. Běžný herní režim netkne. */
   const [isKioskLocked, setIsKioskLocked] = React.useState(() =>
     loadTabletKioskLocked(safeStorage, String(tournamentDraft?.hubTabletBoard ?? loadStoredTabletBoard()).trim())
@@ -1764,11 +1784,19 @@ function AppMain({ lang, setLang }) {
   const tabletKioskPin = React.useMemo(
     () =>
       resolveTabletKioskPin({
+        kioskPin: loadStoredKioskPin() || tournamentDraft?.kioskPin || tournamentData?.kioskPin || '',
         tabletPassword: String(tabletPresence?.tabletPassword ?? '').trim(),
         activePin,
         tournamentPin: tournamentData?.pin ?? tournamentData?.tournamentId,
       }),
-    [tabletPresence?.tabletPassword, activePin, tournamentData?.pin, tournamentData?.tournamentId]
+    [
+      tournamentDraft?.kioskPin,
+      tabletPresence?.tabletPassword,
+      activePin,
+      tournamentData?.pin,
+      tournamentData?.kioskPin,
+      tournamentData?.tournamentId,
+    ]
   );
   const tabletKioskActive =
     userRole === 'tablet' &&
@@ -2015,6 +2043,7 @@ function AppMain({ lang, setLang }) {
         pin: prev?.pin || d.pin || '',
         cloudEnabled: prev?.cloudEnabled ?? d.cloudEnabled,
         tabletPassword: prev?.tabletPassword ?? d.tabletPassword,
+        kioskPin: prev?.kioskPin ?? d.kioskPin,
         format:
           prev?.tournamentFormat === 'bracket_only' ? 'bracket_only' : d.format || 'groups_bracket',
         players: stripPlayerRankingsForLive(sourcePlayers),
@@ -2421,8 +2450,12 @@ function AppMain({ lang, setLang }) {
     setTournamentBracket([]);
     setActivePin(p);
     setUserRole('tablet');
-    setTournamentDraft((prev) => ({ ...prev, hubTabletBoard: b }));
-    persistSpectatorSession('tablet', p, b, tp);
+    setTournamentDraft((prev) => ({
+      ...prev,
+      hubTabletBoard: b,
+      kioskPin: access.kioskPin || prev.kioskPin || '',
+    }));
+    persistSpectatorSession('tablet', p, b, tp, '', access.kioskPin);
     setAppState('tournament_tablet');
   };
 

@@ -340,6 +340,9 @@ gameStatsTitle: 'Statistiky her', activity7Days: 'Aktivita za posledních 7 dní
       'Máte zapnuté herní tablety — vyplňte heslo pro ně (1–5 znaků, nesmí být stejné jako PIN). Bez toho nelze pokračovat do dalšího kroku.',
     tournTabletPasswordInvalid: 'Heslo pro herní tablety musí mít 1–5 znaků a nesmí být stejné jako PIN.',
     tournTabletPasswordDistinct: 'Heslo nesmí být stejné jako PIN turnaje.',
+    tournKioskPinLabel: 'Kiosk PIN',
+    tournKioskPinHint:
+      '4 číslice, jiné než PIN turnaje. Tablet u terče ho chce při odemčení. Prázdné pole doplní náhodný kód.',
     preregCsoRecreationalHint:
       'Pokud nejste v žebříčku ČŠO, zadejte jméno ručně — registrace proběhne bez ČŠO ID.',
     tabletQrSectionTitle: 'Terče / Tablety',

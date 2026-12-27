@@ -1,0 +1,1780 @@
+{
+  ".github/workflows/firebase-hosting-merge.yml": {
+    "mtime": 1787516719.5265825,
+    "seen": 1795942630.9637942,
+    "ast_hash": "1b2a71e977ab1dcaac14eb6f47e44b41",
+    "semantic_hash": "1b2a71e977ab1dcaac14eb6f47e44b41"
+  },
+  ".github/workflows/firebase-hosting-pull-request.yml": {
+    "mtime": 1787516719.47118,
+    "seen": 1795942630.9637942,
+    "ast_hash": "8908f0105c9c1ad96beaa5a432185989",
+    "semantic_hash": "8908f0105c9c1ad96beaa5a432185989"
+  },
+  ".github/workflows/update-rankings.yml": {
+    "mtime": 1787471583.7695804,
+    "seen": 1795942630.9649813,
+    "ast_hash": "3aed7d67710a395e97d8b7777e0a8eb8",
+    "semantic_hash": "3aed7d67710a395e97d8b7777e0a8eb8"
+  },
+  "simple-dart-counter/e2e/light-theme-help.spec.js": {
+    "mtime": 1788808593.8598988,
+    "seen": 1795942630.9649813,
+    "ast_hash": "f7a80f4b45325e6bf7f8079ea2d92622",
+    "semantic_hash": "f7a80f4b45325e6bf7f8079ea2d92622"
+  },
+  "simple-dart-counter/e2e/smoke.spec.js": {
+    "mtime": 1787519829.9269857,
+    "seen": 1795942630.9649813,
+    "ast_hash": "c094c84d87bd521e71fadc6ebab7e03e",
+    "semantic_hash": "c094c84d87bd521e71fadc6ebab7e03e"
+  },
+  "simple-dart-counter/eslint.config.js": {
+    "mtime": 1791636750.2181573,
+    "seen": 1795942630.9659808,
+    "ast_hash": "59c535aa115ebc0a73f6244685f78b91",
+    "semantic_hash": "59c535aa115ebc0a73f6244685f78b91"
+  },
+  "simple-dart-counter/firebase.json": {
+    "mtime": 1788808593.8598988,
+    "seen": 1795942630.9659808,
+    "ast_hash": "5e8ed72d0ff68ddbda68a8e93838763e",
+    "semantic_hash": "5e8ed72d0ff68ddbda68a8e93838763e",
+    "ast_empty": true
+  },
+  "simple-dart-counter/firestore.indexes.json": {
+    "mtime": 1788808593.8598988,
+    "seen": 1795942630.9659808,
+    "ast_hash": "aced4a4dcedc9fcef214ae3c5a1bff09",
+    "semantic_hash": "aced4a4dcedc9fcef214ae3c5a1bff09",
+    "ast_empty": true
+  },
+  "simple-dart-counter/functions/package.json": {
+    "mtime": 1787515063.129635,
+    "seen": 1795942630.9659808,
+    "ast_hash": "e913e506e871bf69abc1522e00a8b6b0",
+    "semantic_hash": "e913e506e871bf69abc1522e00a8b6b0"
+  },
+  "simple-dart-counter/functions/src/__tests__/authzPlayerActor.test.ts": {
+    "mtime": 1788808593.8598988,
+    "seen": 1795942630.9659808,
+    "ast_hash": "88c7eb8028f0e1597ad55133bce7ad63",
+    "semantic_hash": "88c7eb8028f0e1597ad55133bce7ad63"
+  },
+  "simple-dart-counter/functions/src/__tests__/claimRegistration.test.ts": {
+    "mtime": 1787515014.286458,
+    "seen": 1795942630.966978,
+    "ast_hash": "0e381dcf70fc54f9556464a59f779884",
+    "semantic_hash": "0e381dcf70fc54f9556464a59f779884"
+  },
+  "simple-dart-counter/functions/src/__tests__/firestoreMock.ts": {
+    "mtime": 1787515429.492139,
+    "seen": 1795942630.966978,
+    "ast_hash": "af8a2a8db4176e261577d4d31780072b",
+    "semantic_hash": "af8a2a8db4176e261577d4d31780072b"
+  },
+  "simple-dart-counter/functions/src/__tests__/getWebRtcIceServers.test.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.966978,
+    "ast_hash": "cb9696c231c843443cb9ccc35061561a",
+    "semantic_hash": "cb9696c231c843443cb9ccc35061561a"
+  },
+  "simple-dart-counter/functions/src/__tests__/pairing.test.ts": {
+    "mtime": 1787515016.8206398,
+    "seen": 1795942630.9679751,
+    "ast_hash": "3e9c8b1a3107601dbcbcbdbbffffcff7",
+    "semantic_hash": "3e9c8b1a3107601dbcbcbdbbffffcff7"
+  },
+  "simple-dart-counter/functions/src/__tests__/pairingTransactions.test.ts": {
+    "mtime": 1787515434.625691,
+    "seen": 1795942630.9679751,
+    "ast_hash": "9b875f5b36c0ae25e44fba913fee62e3",
+    "semantic_hash": "9b875f5b36c0ae25e44fba913fee62e3"
+  },
+  "simple-dart-counter/functions/src/__tests__/playerIdentity.test.ts": {
+    "mtime": 1787515016.8206398,
+    "seen": 1795942630.9679751,
+    "ast_hash": "d9b41eb3c6807a45f34d738f8eb6aa7f",
+    "semantic_hash": "d9b41eb3c6807a45f34d738f8eb6aa7f"
+  },
+  "simple-dart-counter/functions/src/__tests__/registrationCancel.test.ts": {
+    "mtime": 1787515437.5840964,
+    "seen": 1795942630.9689739,
+    "ast_hash": "9cca157be133cf7f541a8819ade131f5",
+    "semantic_hash": "9cca157be133cf7f541a8819ade131f5"
+  },
+  "simple-dart-counter/functions/src/__tests__/stedarHtmlFetch.test.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.9689739,
+    "ast_hash": "f72f9f128f67476fd6e636b73bc53818",
+    "semantic_hash": "f72f9f128f67476fd6e636b73bc53818"
+  },
+  "simple-dart-counter/functions/src/__tests__/tabletAuth.test.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.9699707,
+    "ast_hash": "af285b918f7a67ec647f8daf083af559",
+    "semantic_hash": "af285b918f7a67ec647f8daf083af559"
+  },
+  "simple-dart-counter/functions/src/__tests__/tabletMatchPatch.test.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.9699707,
+    "ast_hash": "249c18c3e959c3d85114b5a65b683465",
+    "semantic_hash": "249c18c3e959c3d85114b5a65b683465"
+  },
+  "simple-dart-counter/functions/src/authz.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.9699707,
+    "ast_hash": "0f294ff54e11cd606c7a365cec6233b5",
+    "semantic_hash": "0f294ff54e11cd606c7a365cec6233b5"
+  },
+  "simple-dart-counter/functions/src/claimAdminInvite.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.9709675,
+    "ast_hash": "a8e010e533b67093f9de4224729c891e",
+    "semantic_hash": "a8e010e533b67093f9de4224729c891e"
+  },
+  "simple-dart-counter/functions/src/claimRegistration.ts": {
+    "mtime": 1787514989.032015,
+    "seen": 1795942630.9709675,
+    "ast_hash": "7b4812421788c8f0ac93b241287d19a2",
+    "semantic_hash": "7b4812421788c8f0ac93b241287d19a2"
+  },
+  "simple-dart-counter/functions/src/createManualRegistration.ts": {
+    "mtime": 1787584237.8557312,
+    "seen": 1795942630.9709675,
+    "ast_hash": "eee104bbd4e63802feca050df9105919",
+    "semantic_hash": "eee104bbd4e63802feca050df9105919"
+  },
+  "simple-dart-counter/functions/src/csoRankingScraper.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.971965,
+    "ast_hash": "a114d67e82697ad3e47cce67c4d050b4",
+    "semantic_hash": "a114d67e82697ad3e47cce67c4d050b4"
+  },
+  "simple-dart-counter/functions/src/getWebRtcIceServers.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.971965,
+    "ast_hash": "3a3879c549401d8bb4b7a6c6350d0b48",
+    "semantic_hash": "3a3879c549401d8bb4b7a6c6350d0b48"
+  },
+  "simple-dart-counter/functions/src/index.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.971965,
+    "ast_hash": "b42592598ba022902309c9910608b3ec",
+    "semantic_hash": "b42592598ba022902309c9910608b3ec"
+  },
+  "simple-dart-counter/functions/src/listMyRegistrations.ts": {
+    "mtime": 1787511711.2586253,
+    "seen": 1795942630.972962,
+    "ast_hash": "d75b4082d625ae41903f021d95a5db68",
+    "semantic_hash": "d75b4082d625ae41903f021d95a5db68"
+  },
+  "simple-dart-counter/functions/src/lookupStoredRegistration.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.972962,
+    "ast_hash": "b4238eaaf6f9ba7a7caaf8b2ce3cc2ee",
+    "semantic_hash": "b4238eaaf6f9ba7a7caaf8b2ce3cc2ee"
+  },
+  "simple-dart-counter/functions/src/onlineGameActions.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.972962,
+    "ast_hash": "483a43a5b457988a3efb6f1b87e357f0",
+    "semantic_hash": "483a43a5b457988a3efb6f1b87e357f0"
+  },
+  "simple-dart-counter/functions/src/pairActions.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.9739594,
+    "ast_hash": "082251d4fc8f42eb4247bec9a762f40e",
+    "semantic_hash": "082251d4fc8f42eb4247bec9a762f40e"
+  },
+  "simple-dart-counter/functions/src/pairing.ts": {
+    "mtime": 1787471213.1257112,
+    "seen": 1795942630.9739594,
+    "ast_hash": "c566b45035a0eadfbc539ee97ec7815b",
+    "semantic_hash": "c566b45035a0eadfbc539ee97ec7815b"
+  },
+  "simple-dart-counter/functions/src/playerActor.ts": {
+    "mtime": 1788808593.875521,
+    "seen": 1795942630.9749568,
+    "ast_hash": "e7ce8db3bed82899b6fd281c3dd60fdb",
+    "semantic_hash": "e7ce8db3bed82899b6fd281c3dd60fdb"
+  },
+  "simple-dart-counter/functions/src/playerIdentity.ts": {
+    "mtime": 1786390681.264025,
+    "seen": 1795942630.9751332,
+    "ast_hash": "79b714df2a6dd34bd8401b113b476b19",
+    "semantic_hash": "79b714df2a6dd34bd8401b113b476b19"
+  },
+  "simple-dart-counter/functions/src/playerRegLinks.ts": {
+    "mtime": 1787504128.7882535,
+    "seen": 1795942630.9751332,
+    "ast_hash": "54057e12ab154ec27437d36b43135a96",
+    "semantic_hash": "54057e12ab154ec27437d36b43135a96"
+  },
+  "simple-dart-counter/functions/src/registerPlayer.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.9751332,
+    "ast_hash": "6523351aab83f2c9dbfa336df0b6a656",
+    "semantic_hash": "6523351aab83f2c9dbfa336df0b6a656"
+  },
+  "simple-dart-counter/functions/src/registerTabletBoardOnline.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.9761329,
+    "ast_hash": "07e0b75da9d525cdcec64304d58c4de5",
+    "semantic_hash": "07e0b75da9d525cdcec64304d58c4de5"
+  },
+  "simple-dart-counter/functions/src/registrationCancel.ts": {
+    "mtime": 1787471031.6061556,
+    "seen": 1795942630.9761329,
+    "ast_hash": "c32d2e7500a1d8879ccd8b35e27aadbb",
+    "semantic_hash": "c32d2e7500a1d8879ccd8b35e27aadbb"
+  },
+  "simple-dart-counter/functions/src/stedarHtmlFetch.ts": {
+    "mtime": 1791636750.2181573,
+    "seen": 1795942630.9761329,
+    "ast_hash": "abd2783a3966b05f0eab9e00cffafc09",
+    "semantic_hash": "abd2783a3966b05f0eab9e00cffafc09"
+  },
+  "simple-dart-counter/functions/src/submitTabletMatchUpdate.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.9771297,
+    "ast_hash": "c246faf5b5827f1178e2ac603e78c76e",
+    "semantic_hash": "c246faf5b5827f1178e2ac603e78c76e"
+  },
+  "simple-dart-counter/functions/src/tabletAuth.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.9771297,
+    "ast_hash": "d1943602a7b11d2febfb9aee7e6d5c80",
+    "semantic_hash": "d1943602a7b11d2febfb9aee7e6d5c80"
+  },
+  "simple-dart-counter/functions/src/tabletMatchPatch.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.978128,
+    "ast_hash": "27f8ad8eb7bc882c953c3526b22dc7f1",
+    "semantic_hash": "27f8ad8eb7bc882c953c3526b22dc7f1"
+  },
+  "simple-dart-counter/functions/src/tournamentSecrets.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.978128,
+    "ast_hash": "1d5f37aecd02b680cce7b4be82955b7b",
+    "semantic_hash": "1d5f37aecd02b680cce7b4be82955b7b"
+  },
+  "simple-dart-counter/functions/src/types.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.978128,
+    "ast_hash": "dabcf5ce0e41a54aecf60b7501eaa16b",
+    "semantic_hash": "dabcf5ce0e41a54aecf60b7501eaa16b"
+  },
+  "simple-dart-counter/functions/src/unregisterPlayer.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.9791365,
+    "ast_hash": "7733a33ecabc36828980dd3973c6a00a",
+    "semantic_hash": "7733a33ecabc36828980dd3973c6a00a"
+  },
+  "simple-dart-counter/functions/src/updateCsoRankings.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.9791365,
+    "ast_hash": "4db5785b9079354e4d77ab8353c6fd22",
+    "semantic_hash": "4db5785b9079354e4d77ab8353c6fd22"
+  },
+  "simple-dart-counter/functions/src/verifyTabletBoardAccess.ts": {
+    "mtime": 1788808593.8911421,
+    "seen": 1795942630.9791365,
+    "ast_hash": "288f306e938a877826aed3a45773d918",
+    "semantic_hash": "288f306e938a877826aed3a45773d918"
+  },
+  "simple-dart-counter/functions/src/webrtcIceConfig.ts": {
+    "mtime": 1788808593.9067633,
+    "seen": 1795942630.980122,
+    "ast_hash": "71a902429525b8cb1f3e14169c5b40ae",
+    "semantic_hash": "71a902429525b8cb1f3e14169c5b40ae"
+  },
+  "simple-dart-counter/functions/tsconfig.json": {
+    "mtime": 1787515025.0793476,
+    "seen": 1795942630.980122,
+    "ast_hash": "a0d9f563352d42619c78ad52508c7fcc",
+    "semantic_hash": "a0d9f563352d42619c78ad52508c7fcc"
+  },
+  "simple-dart-counter/functions/vitest.config.mts": {
+    "mtime": 1787515520.7468371,
+    "seen": 1795942630.980122,
+    "ast_hash": "055f1f040e0b411dbbb0230037f4358b",
+    "semantic_hash": "055f1f040e0b411dbbb0230037f4358b"
+  },
+  "simple-dart-counter/package.json": {
+    "mtime": 1788808593.9067633,
+    "seen": 1795942630.9811196,
+    "ast_hash": "f8ec49c7df11a2697b83a0a664f7b9f2",
+    "semantic_hash": "f8ec49c7df11a2697b83a0a664f7b9f2"
+  },
+  "simple-dart-counter/playwright.config.js": {
+    "mtime": 1788808593.9067633,
+    "seen": 1795942630.9811196,
+    "ast_hash": "a277019976f65f5cd732b0062b53d436",
+    "semantic_hash": "a277019976f65f5cd732b0062b53d436"
+  },
+  "simple-dart-counter/postcss.config.js": {
+    "mtime": 1773172723.2216156,
+    "seen": 1795942630.9811196,
+    "ast_hash": "c76714d5754a5c3fbcc87b2bba27efcc",
+    "semantic_hash": "c76714d5754a5c3fbcc87b2bba27efcc"
+  },
+  "simple-dart-counter/public/.well-known/assetlinks.json": {
+    "mtime": 1773432249.768384,
+    "seen": 1795942630.9821167,
+    "ast_hash": "fea12fa6866fab4038d4178499bb32da",
+    "semantic_hash": "fea12fa6866fab4038d4178499bb32da",
+    "ast_empty": true
+  },
+  "simple-dart-counter/public/data/cso-ranking-doubles.json": {
+    "mtime": 1791636750.2259665,
+    "seen": 1795942630.9821167,
+    "ast_hash": "cd23736641a82ff02d49c06c67948a33",
+    "semantic_hash": "cd23736641a82ff02d49c06c67948a33",
+    "ast_empty": true
+  },
+  "simple-dart-counter/public/data/cso-ranking-men.json": {
+    "mtime": 1791636750.234325,
+    "seen": 1795942630.9821167,
+    "ast_hash": "4200752c79466a2ab93c43517ca653f3",
+    "semantic_hash": "4200752c79466a2ab93c43517ca653f3",
+    "ast_empty": true
+  },
+  "simple-dart-counter/public/data/cso-ranking-women.json": {
+    "mtime": 1791636750.234325,
+    "seen": 1795942630.9821167,
+    "ast_hash": "c9c49b6790a2909cc70615766b93e929",
+    "semantic_hash": "c9c49b6790a2909cc70615766b93e929",
+    "ast_empty": true
+  },
+  "simple-dart-counter/public/manifest.json": {
+    "mtime": 1785606223.112327,
+    "seen": 1795942630.9821167,
+    "ast_hash": "97d1b289883863a1d9a0b116f389cd1c",
+    "semantic_hash": "97d1b289883863a1d9a0b116f389cd1c"
+  },
+  "simple-dart-counter/public/stale-chunk.css": {
+    "mtime": 1788808593.9181473,
+    "seen": 1795942630.9821167,
+    "ast_hash": "f5248a0dbae51cc8d8ab451ff20e1ee9",
+    "semantic_hash": "f5248a0dbae51cc8d8ab451ff20e1ee9",
+    "ast_empty": true
+  },
+  "simple-dart-counter/public/stale-chunk.js": {
+    "mtime": 1788808593.9181473,
+    "seen": 1795942630.9821167,
+    "ast_hash": "f8a31ecd13c951e16120b46959e5af8c",
+    "semantic_hash": "f8a31ecd13c951e16120b46959e5af8c"
+  },
+  "simple-dart-counter/scripts/fetch-rankings.js": {
+    "mtime": 1788808593.9181473,
+    "seen": 1795942630.9821167,
+    "ast_hash": "9e504f2175bb793c50be38a94e6c4bb3",
+    "semantic_hash": "9e504f2175bb793c50be38a94e6c4bb3"
+  },
+  "simple-dart-counter/scripts/stedarHtmlFetch.js": {
+    "mtime": 1788808593.9181473,
+    "seen": 1795942630.983114,
+    "ast_hash": "d7699394e3c0f3973e46877e8cdff40e",
+    "semantic_hash": "d7699394e3c0f3973e46877e8cdff40e"
+  },
+  "simple-dart-counter/server/lanRelay.js": {
+    "mtime": 1788808593.9181473,
+    "seen": 1795942630.983114,
+    "ast_hash": "489a92d8adb47fc5bde9434635fbead9",
+    "semantic_hash": "489a92d8adb47fc5bde9434635fbead9"
+  },
+  "simple-dart-counter/server/store.js": {
+    "mtime": 1788808593.9181473,
+    "seen": 1795942630.983114,
+    "ast_hash": "e91b1e7c8ff9fbc8c4ebe1ab8b56ecca",
+    "semantic_hash": "e91b1e7c8ff9fbc8c4ebe1ab8b56ecca"
+  },
+  "simple-dart-counter/server/wsLite.js": {
+    "mtime": 1788808593.9181473,
+    "seen": 1795942630.9841115,
+    "ast_hash": "d876f3468268cbab5a5674bd25dce1f9",
+    "semantic_hash": "d876f3468268cbab5a5674bd25dce1f9"
+  },
+  "simple-dart-counter/src/App.boot.test.jsx": {
+    "mtime": 1788808593.9181473,
+    "seen": 1795942630.9841115,
+    "ast_hash": "8805c09815231ca4d0979235765fcf3d",
+    "semantic_hash": "8805c09815231ca4d0979235765fcf3d"
+  },
+  "simple-dart-counter/src/App.jsx": {
+    "mtime": 1788808593.9181473,
+    "seen": 1795942630.9851928,
+    "ast_hash": "237f0c5ad24dffd011d04abc187fb8c0",
+    "semantic_hash": "237f0c5ad24dffd011d04abc187fb8c0"
+  },
+  "simple-dart-counter/src/AppMain.jsx": {
+    "mtime": 1791636750.2426314,
+    "seen": 1795942630.985291,
+    "ast_hash": "5f34276a0d335037b32ca3e82537f4e4",
+    "semantic_hash": "5f34276a0d335037b32ca3e82537f4e4"
+  },
+  "simple-dart-counter/src/Stats.jsx": {
+    "mtime": 1777220278.6829095,
+    "seen": 1795942630.9862912,
+    "ast_hash": "fb4395fc95b6fdf197839334078b9935",
+    "semantic_hash": "fb4395fc95b6fdf197839334078b9935"
+  },
+  "simple-dart-counter/src/components/ActiveSessionBanner.jsx": {
+    "mtime": 1786386220.1095238,
+    "seen": 1795942630.9862912,
+    "ast_hash": "2278e312d8a541f0d65522ad4c985547",
+    "semantic_hash": "2278e312d8a541f0d65522ad4c985547"
+  },
+  "simple-dart-counter/src/components/AdminTapField.jsx": {
+    "mtime": 1787335832.2525742,
+    "seen": 1795942630.9862912,
+    "ast_hash": "5e2551a3678546297fb7c474427a5d7c",
+    "semantic_hash": "5e2551a3678546297fb7c474427a5d7c"
+  },
+  "simple-dart-counter/src/components/AppErrorBoundary.jsx": {
+    "mtime": 1788808593.933769,
+    "seen": 1795942630.9872878,
+    "ast_hash": "88637345cf0fe6a465c6caa3a6ad134d",
+    "semantic_hash": "88637345cf0fe6a465c6caa3a6ad134d"
+  },
+  "simple-dart-counter/src/components/AppNavBar.jsx": {
+    "mtime": 1788808593.933769,
+    "seen": 1795942630.9872878,
+    "ast_hash": "afdfa736b6e6a3599c3005502988c565",
+    "semantic_hash": "afdfa736b6e6a3599c3005502988c565"
+  },
+  "simple-dart-counter/src/components/ContextHelpButton.jsx": {
+    "mtime": 1788808593.933769,
+    "seen": 1795942630.9872878,
+    "ast_hash": "00f1973c76c0bb30f5b550aa46ee8747",
+    "semantic_hash": "00f1973c76c0bb30f5b550aa46ee8747"
+  },
+  "simple-dart-counter/src/components/CsoRankingUpdateButton.jsx": {
+    "mtime": 1786295610.4063761,
+    "seen": 1795942630.9882848,
+    "ast_hash": "65f6463de5104a0868c9f4b5434c681e",
+    "semantic_hash": "65f6463de5104a0868c9f4b5434c681e"
+  },
+  "simple-dart-counter/src/components/DoublesThrowerPicker.jsx": {
+    "mtime": 1787472787.7118218,
+    "seen": 1795942630.9882848,
+    "ast_hash": "93bfcb39052591cf848d17022daa67aa",
+    "semantic_hash": "93bfcb39052591cf848d17022daa67aa"
+  },
+  "simple-dart-counter/src/components/FlagIcon.jsx": {
+    "mtime": 1788808593.933769,
+    "seen": 1795942630.9882848,
+    "ast_hash": "00cb304f0e543594e555dab80b47a369",
+    "semantic_hash": "00cb304f0e543594e555dab80b47a369"
+  },
+  "simple-dart-counter/src/components/GameCricket.jsx": {
+    "mtime": 1788808593.933769,
+    "seen": 1795942630.9892826,
+    "ast_hash": "48e59cf0007bf69c16814f5bd52a4aab",
+    "semantic_hash": "48e59cf0007bf69c16814f5bd52a4aab"
+  },
+  "simple-dart-counter/src/components/GameX01.jsx": {
+    "mtime": 1788808593.933769,
+    "seen": 1795942630.9892826,
+    "ast_hash": "9e876d421e6f40024d6a2b184c7be4b4",
+    "semantic_hash": "9e876d421e6f40024d6a2b184c7be4b4"
+  },
+  "simple-dart-counter/src/components/HomeOnlineMenu.jsx": {
+    "mtime": 1788808593.933769,
+    "seen": 1795942630.9892826,
+    "ast_hash": "6ba2da2f1bbd3fa3d0f6437e88240fb0",
+    "semantic_hash": "6ba2da2f1bbd3fa3d0f6437e88240fb0"
+  },
+  "simple-dart-counter/src/components/LanRelayStatusPanel.jsx": {
+    "mtime": 1788808593.933769,
+    "seen": 1795942630.9902797,
+    "ast_hash": "ec1d5654ce7c7e07a9977189fe769818",
+    "semantic_hash": "ec1d5654ce7c7e07a9977189fe769818"
+  },
+  "simple-dart-counter/src/components/MatchStatsView.jsx": {
+    "mtime": 1788808593.949391,
+    "seen": 1795942630.9902797,
+    "ast_hash": "b94af2424d943b24558a8d0f2c12183e",
+    "semantic_hash": "b94af2424d943b24558a8d0f2c12183e"
+  },
+  "simple-dart-counter/src/components/NumericKeyboard.jsx": {
+    "mtime": 1787335828.277515,
+    "seen": 1795942630.991277,
+    "ast_hash": "870992fcc2a7664cbdfd60864e5af520",
+    "semantic_hash": "870992fcc2a7664cbdfd60864e5af520"
+  },
+  "simple-dart-counter/src/components/NumericStepper.jsx": {
+    "mtime": 1787335825.2453465,
+    "seen": 1795942630.991277,
+    "ast_hash": "72fb6e954d796eaa9bfa935000f4366b",
+    "semantic_hash": "72fb6e954d796eaa9bfa935000f4366b"
+  },
+  "simple-dart-counter/src/components/OnlineHub.jsx": {
+    "mtime": 1788808593.949391,
+    "seen": 1795942630.991277,
+    "ast_hash": "44e6cea2fc3f9cf05f61b5de97579538",
+    "semantic_hash": "44e6cea2fc3f9cf05f61b5de97579538"
+  },
+  "simple-dart-counter/src/components/OnlineLobby.jsx": {
+    "mtime": 1776543033.995011,
+    "seen": 1795942630.992275,
+    "ast_hash": "ef230911f6b3a97b7ad5daf95ce02491",
+    "semantic_hash": "ef230911f6b3a97b7ad5daf95ce02491"
+  },
+  "simple-dart-counter/src/components/PauseMenuOverlay.jsx": {
+    "mtime": 1786386204.315247,
+    "seen": 1795942630.992275,
+    "ast_hash": "255a43c2c4713b76d0e14562fd2b3211",
+    "semantic_hash": "255a43c2c4713b76d0e14562fd2b3211"
+  },
+  "simple-dart-counter/src/components/PlayerDuplicateModal.jsx": {
+    "mtime": 1786390681.617496,
+    "seen": 1795942630.992275,
+    "ast_hash": "bf64a3a935d94378694f797ebafe4229",
+    "semantic_hash": "bf64a3a935d94378694f797ebafe4229"
+  },
+  "simple-dart-counter/src/components/RandomPairDrawPanel.jsx": {
+    "mtime": 1787473641.494697,
+    "seen": 1795942630.9932718,
+    "ast_hash": "84d7caeb0aca355990d7f0dacec1c3ac",
+    "semantic_hash": "84d7caeb0aca355990d7f0dacec1c3ac"
+  },
+  "simple-dart-counter/src/components/StickyActionBar.jsx": {
+    "mtime": 1787335825.7827911,
+    "seen": 1795942630.9932718,
+    "ast_hash": "079d7f73fe66f0f09b156b83b46f7221",
+    "semantic_hash": "079d7f73fe66f0f09b156b83b46f7221"
+  },
+  "simple-dart-counter/src/components/TabletBoardQrPanel.jsx": {
+    "mtime": 1788808593.949391,
+    "seen": 1795942630.9932718,
+    "ast_hash": "7daaf573157a30757e92f92b315153fd",
+    "semantic_hash": "7daaf573157a30757e92f92b315153fd"
+  },
+  "simple-dart-counter/src/components/TabletKioskLockBadge.jsx": {
+    "mtime": 1791636750.2426314,
+    "seen": 1795942630.9944725,
+    "ast_hash": "3b6edb55d0eb05400c8190a2ee6c9b30",
+    "semantic_hash": "3b6edb55d0eb05400c8190a2ee6c9b30"
+  },
+  "simple-dart-counter/src/components/TabletKioskPinModal.jsx": {
+    "mtime": 1791636750.2426314,
+    "seen": 1795942630.9944725,
+    "ast_hash": "97370569c30a91f585a8b06bba235ecd",
+    "semantic_hash": "97370569c30a91f585a8b06bba235ecd"
+  },
+  "simple-dart-counter/src/components/TabletWaitingRoom.jsx": {
+    "mtime": 1791636750.2509904,
+    "seen": 1795942630.9944725,
+    "ast_hash": "2d439567fbb920b5763f2af4097a396d",
+    "semantic_hash": "2d439567fbb920b5763f2af4097a396d"
+  },
+  "simple-dart-counter/src/components/TournamentBoardAssignment.jsx": {
+    "mtime": 1788808593.949391,
+    "seen": 1795942630.9954724,
+    "ast_hash": "e70c6d81266f2832d0d64ca44e9fb0e5",
+    "semantic_hash": "e70c6d81266f2832d0d64ca44e9fb0e5"
+  },
+  "simple-dart-counter/src/components/TournamentBracketSetup.jsx": {
+    "mtime": 1788808593.949391,
+    "seen": 1795942630.9954724,
+    "ast_hash": "c0ed1e7e7473add646879e27a03fc6de",
+    "semantic_hash": "c0ed1e7e7473add646879e27a03fc6de"
+  },
+  "simple-dart-counter/src/components/TournamentBracketView.jsx": {
+    "mtime": 1788808593.949391,
+    "seen": 1795942630.9954724,
+    "ast_hash": "d9390da57ffa55519eaeea3abb1e797a",
+    "semantic_hash": "d9390da57ffa55519eaeea3abb1e797a"
+  },
+  "simple-dart-counter/src/components/TournamentGroupsView.jsx": {
+    "mtime": 1791636750.2509904,
+    "seen": 1795942630.996469,
+    "ast_hash": "9185f701be22e9e050d83d7f9fcc76ef",
+    "semantic_hash": "9185f701be22e9e050d83d7f9fcc76ef"
+  },
+  "simple-dart-counter/src/components/TournamentHistory.jsx": {
+    "mtime": 1788808593.9650116,
+    "seen": 1795942630.996469,
+    "ast_hash": "3733af81c597961e31f1a09256d5e310",
+    "semantic_hash": "3733af81c597961e31f1a09256d5e310"
+  },
+  "simple-dart-counter/src/components/TournamentHub.jsx": {
+    "mtime": 1788808593.9650116,
+    "seen": 1795942630.996469,
+    "ast_hash": "67dab707e4ecf70dbb30e208a44d5b7f",
+    "semantic_hash": "67dab707e4ecf70dbb30e208a44d5b7f"
+  },
+  "simple-dart-counter/src/components/TournamentSetup.jsx": {
+    "mtime": 1788808593.9650116,
+    "seen": 1795942630.9974663,
+    "ast_hash": "a96245b729be95d05bb42c3dd05fdc98",
+    "semantic_hash": "a96245b729be95d05bb42c3dd05fdc98"
+  },
+  "simple-dart-counter/src/components/TournamentStatisticsView.jsx": {
+    "mtime": 1787473223.1448212,
+    "seen": 1795942630.9974663,
+    "ast_hash": "290e872fd1bf49a596f01533d39bda10",
+    "semantic_hash": "290e872fd1bf49a596f01533d39bda10"
+  },
+  "simple-dart-counter/src/components/UserProfile.jsx": {
+    "mtime": 1788808593.9650116,
+    "seen": 1795942630.9974663,
+    "ast_hash": "bea25c99b7c2cb3ef62a5cea794596bf",
+    "semantic_hash": "bea25c99b7c2cb3ef62a5cea794596bf"
+  },
+  "simple-dart-counter/src/components/VenueDisplayView.jsx": {
+    "mtime": 1791636750.2509904,
+    "seen": 1795942630.9984634,
+    "ast_hash": "6267ec34979b8742d64de0fbbdacad22",
+    "semantic_hash": "6267ec34979b8742d64de0fbbdacad22"
+  },
+  "simple-dart-counter/src/components/VenueMapLink.jsx": {
+    "mtime": 1787389524.255334,
+    "seen": 1795942630.9984634,
+    "ast_hash": "cd8993c9e34a38e1277bd3adc909a5b3",
+    "semantic_hash": "cd8993c9e34a38e1277bd3adc909a5b3"
+  },
+  "simple-dart-counter/src/components/VenueTvLinkCard.jsx": {
+    "mtime": 1788808593.9650116,
+    "seen": 1795942630.9984634,
+    "ast_hash": "5961c5b30080f8378f49dd3f3b96817b",
+    "semantic_hash": "5961c5b30080f8378f49dd3f3b96817b"
+  },
+  "simple-dart-counter/src/components/VirtualKeyboard.jsx": {
+    "mtime": 1776190607.9879873,
+    "seen": 1795942630.9994612,
+    "ast_hash": "7896fa594b7eac971c6b5b03b468f399",
+    "semantic_hash": "7896fa594b7eac971c6b5b03b468f399"
+  },
+  "simple-dart-counter/src/components/__tests__/ActiveSessionBanner.test.jsx": {
+    "mtime": 1787515901.204761,
+    "seen": 1795942630.9994612,
+    "ast_hash": "752ce866aad323a0e4907ef4ced27947",
+    "semantic_hash": "752ce866aad323a0e4907ef4ced27947"
+  },
+  "simple-dart-counter/src/components/__tests__/AppErrorBoundary.test.jsx": {
+    "mtime": 1788808593.9650116,
+    "seen": 1795942630.9994612,
+    "ast_hash": "497932988c13fd3e8032c26bbcef886b",
+    "semantic_hash": "497932988c13fd3e8032c26bbcef886b"
+  },
+  "simple-dart-counter/src/components/__tests__/AppNavBar.test.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.0004568,
+    "ast_hash": "d95d23ffc7f9061eb23a664ac4583dab",
+    "semantic_hash": "d95d23ffc7f9061eb23a664ac4583dab"
+  },
+  "simple-dart-counter/src/components/__tests__/ContextHelpButton.test.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.0004568,
+    "ast_hash": "50ce29b5b053ccb003f64a14ea980232",
+    "semantic_hash": "50ce29b5b053ccb003f64a14ea980232"
+  },
+  "simple-dart-counter/src/components/__tests__/DoublesThrowerPicker.test.jsx": {
+    "mtime": 1787515904.1435344,
+    "seen": 1795942631.0014534,
+    "ast_hash": "e84ac135e887275634137c4e83361f4c",
+    "semantic_hash": "e84ac135e887275634137c4e83361f4c"
+  },
+  "simple-dart-counter/src/components/__tests__/LanRelayStatusPanel.test.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.0014534,
+    "ast_hash": "4c5cb2775534d2bb42b47af94d4d9e21",
+    "semantic_hash": "4c5cb2775534d2bb42b47af94d4d9e21"
+  },
+  "simple-dart-counter/src/components/__tests__/NumericStepper.test.jsx": {
+    "mtime": 1787515895.5985286,
+    "seen": 1795942631.0014534,
+    "ast_hash": "19a33d497a38e4805b6b6793d4a520c5",
+    "semantic_hash": "19a33d497a38e4805b6b6793d4a520c5"
+  },
+  "simple-dart-counter/src/components/__tests__/PauseMenuOverlay.test.jsx": {
+    "mtime": 1787516477.860346,
+    "seen": 1795942631.0024512,
+    "ast_hash": "fd53d28bc4f1f789193e91e6da5e7f3a",
+    "semantic_hash": "fd53d28bc4f1f789193e91e6da5e7f3a"
+  },
+  "simple-dart-counter/src/components/__tests__/TabletKioskLockBadge.test.jsx": {
+    "mtime": 1791636750.2509904,
+    "seen": 1795942631.0024512,
+    "ast_hash": "f6a4d6f5f02b6288724911c997e99071",
+    "semantic_hash": "f6a4d6f5f02b6288724911c997e99071"
+  },
+  "simple-dart-counter/src/components/__tests__/TabletKioskPinModal.test.jsx": {
+    "mtime": 1791636750.2593465,
+    "seen": 1795942631.0024512,
+    "ast_hash": "623df1a2abea60f272964da5cc2afce3",
+    "semantic_hash": "623df1a2abea60f272964da5cc2afce3"
+  },
+  "simple-dart-counter/src/components/__tests__/TournamentBoardAssignment.test.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.003448,
+    "ast_hash": "f225bfdbcfe512745602d9b6492748ad",
+    "semantic_hash": "f225bfdbcfe512745602d9b6492748ad"
+  },
+  "simple-dart-counter/src/components/__tests__/TournamentHub.test.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.003448,
+    "ast_hash": "c42e250bc6c0e443b575c2de1bd99058",
+    "semantic_hash": "c42e250bc6c0e443b575c2de1bd99058"
+  },
+  "simple-dart-counter/src/components/__tests__/TournamentSetup.modeChoice.test.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.0044458,
+    "ast_hash": "a25936de606c28a429a62f45a92a85df",
+    "semantic_hash": "a25936de606c28a429a62f45a92a85df"
+  },
+  "simple-dart-counter/src/components/__tests__/TournamentSetup.preregLock.test.jsx": {
+    "mtime": 1787585962.275717,
+    "seen": 1795942631.004606,
+    "ast_hash": "29cac90cd4f9aced64b79952e5881b98",
+    "semantic_hash": "29cac90cd4f9aced64b79952e5881b98"
+  },
+  "simple-dart-counter/src/components/__tests__/VenueDisplayView.test.jsx": {
+    "mtime": 1791636750.2593465,
+    "seen": 1795942631.004606,
+    "ast_hash": "3f23cccf3218dc66518d59fd5f5a0142",
+    "semantic_hash": "3f23cccf3218dc66518d59fd5f5a0142"
+  },
+  "simple-dart-counter/src/components/__tests__/VenueMapLink.test.jsx": {
+    "mtime": 1787515898.1549728,
+    "seen": 1795942631.004606,
+    "ast_hash": "f30eed48af214f2735b0abea31de7b35",
+    "semantic_hash": "f30eed48af214f2735b0abea31de7b35"
+  },
+  "simple-dart-counter/src/components/__tests__/VenueTvLinkCard.test.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.0056443,
+    "ast_hash": "a361cc98d6fb2922f52d31d1b4139138",
+    "semantic_hash": "a361cc98d6fb2922f52d31d1b4139138"
+  },
+  "simple-dart-counter/src/components/online/GuestJoinPanel.jsx": {
+    "mtime": 1776590396.8965771,
+    "seen": 1795942631.0056443,
+    "ast_hash": "4d5fc62a154b2956885cf75dbaf031d7",
+    "semantic_hash": "4d5fc62a154b2956885cf75dbaf031d7"
+  },
+  "simple-dart-counter/src/components/online/HostSetupForm.jsx": {
+    "mtime": 1786478253.4197402,
+    "seen": 1795942631.0066462,
+    "ast_hash": "7606620e5b7552946bcbbc6c7d6f840a",
+    "semantic_hash": "7606620e5b7552946bcbbc6c7d6f840a"
+  },
+  "simple-dart-counter/src/components/online/OnlineVideo.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.0066462,
+    "ast_hash": "051c6601477c79934e6da4e742a26994",
+    "semantic_hash": "051c6601477c79934e6da4e742a26994"
+  },
+  "simple-dart-counter/src/components/online/OnlineVideoContainer.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.0066462,
+    "ast_hash": "2e1c6347d48923259c2e841193c63c7f",
+    "semantic_hash": "2e1c6347d48923259c2e841193c63c7f"
+  },
+  "simple-dart-counter/src/components/online/PostMatchView.jsx": {
+    "mtime": 1786477438.0424967,
+    "seen": 1795942631.0076401,
+    "ast_hash": "c12daa29a55d2823f8dc73596ae555f6",
+    "semantic_hash": "c12daa29a55d2823f8dc73596ae555f6"
+  },
+  "simple-dart-counter/src/components/online/PublicGamesList.jsx": {
+    "mtime": 1776543089.5327895,
+    "seen": 1795942631.0076401,
+    "ast_hash": "09e88693babf42d615b1b85a2f0eef7e",
+    "semantic_hash": "09e88693babf42d615b1b85a2f0eef7e"
+  },
+  "simple-dart-counter/src/components/online/WaitingRoom.jsx": {
+    "mtime": 1786476183.7265215,
+    "seen": 1795942631.0076401,
+    "ast_hash": "8cf535d1c8a586660af6e1fcf92c1e92",
+    "semantic_hash": "8cf535d1c8a586660af6e1fcf92c1e92"
+  },
+  "simple-dart-counter/src/components/prereg/CompetitionTypeBadge.jsx": {
+    "mtime": 1787504205.5532563,
+    "seen": 1795942631.0086358,
+    "ast_hash": "9b0721ca8cb5d7b2e670f533457e423f",
+    "semantic_hash": "9b0721ca8cb5d7b2e670f533457e423f"
+  },
+  "simple-dart-counter/src/components/prereg/CsoPlayerNameField.jsx": {
+    "mtime": 1788808593.9806345,
+    "seen": 1795942631.0086358,
+    "ast_hash": "9c04d1d350c3559623e109dd8e219728",
+    "semantic_hash": "9c04d1d350c3559623e109dd8e219728"
+  },
+  "simple-dart-counter/src/components/prereg/DateTimeLocalFields.jsx": {
+    "mtime": 1787514472.7120461,
+    "seen": 1795942631.0086358,
+    "ast_hash": "180659001be2de202dd7210fea0ccdcd",
+    "semantic_hash": "180659001be2de202dd7210fea0ccdcd"
+  },
+  "simple-dart-counter/src/components/prereg/ImportToTournamentButton.jsx": {
+    "mtime": 1787585706.580793,
+    "seen": 1795942631.0096402,
+    "ast_hash": "a00119bda8f8c1165bb5ecc02c8b291f",
+    "semantic_hash": "a00119bda8f8c1165bb5ecc02c8b291f"
+  },
+  "simple-dart-counter/src/components/prereg/MyPreRegTournamentsList.jsx": {
+    "mtime": 1788808593.996255,
+    "seen": 1795942631.0096402,
+    "ast_hash": "96731ae81ff67510eea58fcca0512f6b",
+    "semantic_hash": "96731ae81ff67510eea58fcca0512f6b"
+  },
+  "simple-dart-counter/src/components/prereg/PairStatusPanel.jsx": {
+    "mtime": 1787471100.0057516,
+    "seen": 1795942631.0096402,
+    "ast_hash": "d505d2bdb5b7220b107f70de83d315a1",
+    "semantic_hash": "d505d2bdb5b7220b107f70de83d315a1"
+  },
+  "simple-dart-counter/src/components/prereg/PaymentQrModal.jsx": {
+    "mtime": 1785947626.4815772,
+    "seen": 1795942631.010591,
+    "ast_hash": "c39d976469b3a3aea03aec42de54982b",
+    "semantic_hash": "c39d976469b3a3aea03aec42de54982b"
+  },
+  "simple-dart-counter/src/components/prereg/PlaceSuggestField.jsx": {
+    "mtime": 1787391727.9471657,
+    "seen": 1795942631.010591,
+    "ast_hash": "c0ae364cdec0844eb32422f94300d023",
+    "semantic_hash": "c0ae364cdec0844eb32422f94300d023"
+  },
+  "simple-dart-counter/src/components/prereg/PreRegPageShell.jsx": {
+    "mtime": 1785882954.801654,
+    "seen": 1795942631.010591,
+    "ast_hash": "f064a8157f36e3494157e4a770c1f760",
+    "semantic_hash": "f064a8157f36e3494157e4a770c1f760"
+  },
+  "simple-dart-counter/src/components/prereg/PublicTournamentDirectory.jsx": {
+    "mtime": 1788808593.996255,
+    "seen": 1795942631.0116248,
+    "ast_hash": "8ba2f456901c9428c3be1a6139ad51a0",
+    "semantic_hash": "8ba2f456901c9428c3be1a6139ad51a0"
+  },
+  "simple-dart-counter/src/components/prereg/PublicTournamentPage.jsx": {
+    "mtime": 1788808593.996255,
+    "seen": 1795942631.0116248,
+    "ast_hash": "069d7548da1beb8c0ca859d2c4339631",
+    "semantic_hash": "069d7548da1beb8c0ca859d2c4339631"
+  },
+  "simple-dart-counter/src/components/prereg/RegistrationAdminPanel.jsx": {
+    "mtime": 1787584238.1159568,
+    "seen": 1795942631.0116248,
+    "ast_hash": "ab6d96d4796b0375fc699b8975f6e854",
+    "semantic_hash": "ab6d96d4796b0375fc699b8975f6e854"
+  },
+  "simple-dart-counter/src/components/prereg/RegistrationForm.jsx": {
+    "mtime": 1787476775.0241091,
+    "seen": 1795942631.0126224,
+    "ast_hash": "2c526593d0e1a1e188556de856a4e1d1",
+    "semantic_hash": "2c526593d0e1a1e188556de856a4e1d1"
+  },
+  "simple-dart-counter/src/components/prereg/SpdQrCard.jsx": {
+    "mtime": 1787471119.993847,
+    "seen": 1795942631.0126224,
+    "ast_hash": "f5a9a7f5ca532a8697c86bf7d83601d4",
+    "semantic_hash": "f5a9a7f5ca532a8697c86bf7d83601d4"
+  },
+  "simple-dart-counter/src/components/prereg/TournamentPreRegSetup.jsx": {
+    "mtime": 1788808593.996255,
+    "seen": 1795942631.0136175,
+    "ast_hash": "d015988794a440bc660fed3d027251e3",
+    "semantic_hash": "d015988794a440bc660fed3d027251e3"
+  },
+  "simple-dart-counter/src/components/prereg/__tests__/CompetitionTypeBadge.test.jsx": {
+    "mtime": 1787515889.6160736,
+    "seen": 1795942631.0137267,
+    "ast_hash": "f71aa62e7cf34ce2f21e3a2d855748dc",
+    "semantic_hash": "f71aa62e7cf34ce2f21e3a2d855748dc"
+  },
+  "simple-dart-counter/src/components/prereg/__tests__/DateTimeLocalFields.test.jsx": {
+    "mtime": 1787515992.2892728,
+    "seen": 1795942631.0137267,
+    "ast_hash": "061ffde0baa85e128ef0538ae4ef8a1b",
+    "semantic_hash": "061ffde0baa85e128ef0538ae4ef8a1b"
+  },
+  "simple-dart-counter/src/components/prereg/__tests__/ImportToTournamentButton.test.jsx": {
+    "mtime": 1787585834.3777869,
+    "seen": 1795942631.0137267,
+    "ast_hash": "65584007160d1b241933de110167cfd4",
+    "semantic_hash": "65584007160d1b241933de110167cfd4"
+  },
+  "simple-dart-counter/src/components/prereg/__tests__/PairStatusPanel.test.jsx": {
+    "mtime": 1787515904.0160458,
+    "seen": 1795942631.0147622,
+    "ast_hash": "5f5aad9719383d357775ca77a0c10743",
+    "semantic_hash": "5f5aad9719383d357775ca77a0c10743"
+  },
+  "simple-dart-counter/src/components/prereg/__tests__/RegistrationAdminPanel.test.jsx": {
+    "mtime": 1788808593.996255,
+    "seen": 1795942631.0147622,
+    "ast_hash": "307bc040848166acb89c965eb2919a36",
+    "semantic_hash": "307bc040848166acb89c965eb2919a36"
+  },
+  "simple-dart-counter/src/components/public/PublicResultsHome.jsx": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0157259,
+    "ast_hash": "17f3216c09f40378fc18b702d2236dff",
+    "semantic_hash": "17f3216c09f40378fc18b702d2236dff"
+  },
+  "simple-dart-counter/src/components/public/PublicTopPerformancesView.jsx": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0157259,
+    "ast_hash": "7c2572f790c11a7be961e4feaed789c0",
+    "semantic_hash": "7c2572f790c11a7be961e4feaed789c0"
+  },
+  "simple-dart-counter/src/components/public/PublicTournamentResultsView.jsx": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0157259,
+    "ast_hash": "93e041d29e82d6061553716d80f0f834",
+    "semantic_hash": "93e041d29e82d6061553716d80f0f834"
+  },
+  "simple-dart-counter/src/components/public/__tests__/PublicTournamentResultsView.test.jsx": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0167186,
+    "ast_hash": "5e1fa670400a84ff4cf8a047f5767e48",
+    "semantic_hash": "5e1fa670400a84ff4cf8a047f5767e48"
+  },
+  "simple-dart-counter/src/context/AdminVirtualKeyboardContext.jsx": {
+    "mtime": 1787335837.1912158,
+    "seen": 1795942631.0167186,
+    "ast_hash": "932ba4d0beb4370813f531e967475616",
+    "semantic_hash": "932ba4d0beb4370813f531e967475616"
+  },
+  "simple-dart-counter/src/context/SyncAdapterContext.jsx": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0177162,
+    "ast_hash": "37fe6ddcbe6865ed8eb290a26beb39d9",
+    "semantic_hash": "37fe6ddcbe6865ed8eb290a26beb39d9"
+  },
+  "simple-dart-counter/src/context/ThemeContext.jsx": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0177162,
+    "ast_hash": "6132c16479f89d4e1988b908f8c7f35f",
+    "semantic_hash": "6132c16479f89d4e1988b908f8c7f35f"
+  },
+  "simple-dart-counter/src/context/__tests__/ThemeContext.test.jsx": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0177162,
+    "ast_hash": "cb8219f2167810a96b53c02e107f34b0",
+    "semantic_hash": "cb8219f2167810a96b53c02e107f34b0"
+  },
+  "simple-dart-counter/src/context/__tests__/lightThemeCss.test.js": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0187128,
+    "ast_hash": "8e84641d9af143f56cd4d1fc4849ffcd",
+    "semantic_hash": "8e84641d9af143f56cd4d1fc4849ffcd"
+  },
+  "simple-dart-counter/src/firebase.js": {
+    "mtime": 1776548155.314676,
+    "seen": 1795942631.0187128,
+    "ast_hash": "3676b7b35ac54854dc560e81c598024b",
+    "semantic_hash": "3676b7b35ac54854dc560e81c598024b"
+  },
+  "simple-dart-counter/src/hooks/useListboxKeyboard.js": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0187128,
+    "ast_hash": "48d72a980c98a2827e6b65e581bf16f3",
+    "semantic_hash": "48d72a980c98a2827e6b65e581bf16f3"
+  },
+  "simple-dart-counter/src/hooks/useLobbyMedia.js": {
+    "mtime": 1788808594.0118763,
+    "seen": 1795942631.0197108,
+    "ast_hash": "7c13ea105445e74db77832c954f1ac52",
+    "semantic_hash": "7c13ea105445e74db77832c954f1ac52"
+  },
+  "simple-dart-counter/src/i18n/__tests__/catalog.test.js": {
+    "mtime": 1788808594.0274985,
+    "seen": 1795942631.0197108,
+    "ast_hash": "c0b98c3962efd8fec51f7b5389fdffb0",
+    "semantic_hash": "c0b98c3962efd8fec51f7b5389fdffb0"
+  },
+  "simple-dart-counter/src/i18n/catalog.js": {
+    "mtime": 1788808594.0274985,
+    "seen": 1795942631.0197108,
+    "ast_hash": "83bd19d716af8b09e63199c8a03dd6d8",
+    "semantic_hash": "83bd19d716af8b09e63199c8a03dd6d8"
+  },
+  "simple-dart-counter/src/i18n/cs.js": {
+    "mtime": 1791636750.2593465,
+    "seen": 1795942631.0207076,
+    "ast_hash": "550b9f139f1ea407f4ce3132b190ee83",
+    "semantic_hash": "550b9f139f1ea407f4ce3132b190ee83"
+  },
+  "simple-dart-counter/src/i18n/en.js": {
+    "mtime": 1791636750.2676568,
+    "seen": 1795942631.0207076,
+    "ast_hash": "c27b9af81ad03bdcf4a492bf8f9c2704",
+    "semantic_hash": "c27b9af81ad03bdcf4a492bf8f9c2704"
+  },
+  "simple-dart-counter/src/i18n/pl.js": {
+    "mtime": 1791636750.2676568,
+    "seen": 1795942631.0207076,
+    "ast_hash": "3cd974ce33459583c222b77ef46776f9",
+    "semantic_hash": "3cd974ce33459583c222b77ef46776f9"
+  },
+  "simple-dart-counter/src/index.css": {
+    "mtime": 1788808594.0274985,
+    "seen": 1795942631.021705,
+    "ast_hash": "862d3c80b1505cc0a5d3c0ba914985f4",
+    "semantic_hash": "862d3c80b1505cc0a5d3c0ba914985f4",
+    "ast_empty": true
+  },
+  "simple-dart-counter/src/lazyScreens.jsx": {
+    "mtime": 1788808594.0274985,
+    "seen": 1795942631.021705,
+    "ast_hash": "040a6e3af5b082b096151e580f09f7da",
+    "semantic_hash": "040a6e3af5b082b096151e580f09f7da"
+  },
+  "simple-dart-counter/src/lazyScreens.test.jsx": {
+    "mtime": 1788808594.0274985,
+    "seen": 1795942631.021705,
+    "ast_hash": "8b7c17721ce3e1434bb69c01c8b5a795",
+    "semantic_hash": "8b7c17721ce3e1434bb69c01c8b5a795"
+  },
+  "simple-dart-counter/src/main.jsx": {
+    "mtime": 1788808594.0274985,
+    "seen": 1795942631.021705,
+    "ast_hash": "c7d8e8e843cc665d2a4e3d238e5d8a5a",
+    "semantic_hash": "c7d8e8e843cc665d2a4e3d238e5d8a5a"
+  },
+  "simple-dart-counter/src/online/onlineReconnectStorage.js": {
+    "mtime": 1777221254.5236037,
+    "seen": 1795942631.0227022,
+    "ast_hash": "f733173c627a8d32b29ee4f010d0e56c",
+    "semantic_hash": "f733173c627a8d32b29ee4f010d0e56c"
+  },
+  "simple-dart-counter/src/services/__tests__/matchHistoryCloud.test.js": {
+    "mtime": 1788808594.0274985,
+    "seen": 1795942631.0227022,
+    "ast_hash": "c213a0be308b279c8859b174dbe1113f",
+    "semantic_hash": "c213a0be308b279c8859b174dbe1113f"
+  },
+  "simple-dart-counter/src/services/__tests__/tournamentMerge.test.js": {
+    "mtime": 1788808594.0274985,
+    "seen": 1795942631.0227022,
+    "ast_hash": "6915e0d40443fbb1926ac2a0dc4656d1",
+    "semantic_hash": "6915e0d40443fbb1926ac2a0dc4656d1"
+  },
+  "simple-dart-counter/src/services/__tests__/tournamentSecrets.test.js": {
+    "mtime": 1788808594.0431185,
+    "seen": 1795942631.0236998,
+    "ast_hash": "6f04db2ec2cc0708f3a91e352330d693",
+    "semantic_hash": "6f04db2ec2cc0708f3a91e352330d693"
+  },
+  "simple-dart-counter/src/services/csoRankingService.js": {
+    "mtime": 1786293221.7766163,
+    "seen": 1795942631.0236998,
+    "ast_hash": "92c8972fb0fdbc9cc8d0b318c433ff0a",
+    "semantic_hash": "92c8972fb0fdbc9cc8d0b318c433ff0a"
+  },
+  "simple-dart-counter/src/services/matchHistoryCloud.js": {
+    "mtime": 1788808594.0431185,
+    "seen": 1795942631.0236998,
+    "ast_hash": "2e7416f59a9c92709c8f857e413cf47d",
+    "semantic_hash": "2e7416f59a9c92709c8f857e413cf47d"
+  },
+  "simple-dart-counter/src/services/onlineGamesService.js": {
+    "mtime": 1788808594.0431185,
+    "seen": 1795942631.024847,
+    "ast_hash": "589879efdd7c65b890d5f3bacd65fdf6",
+    "semantic_hash": "589879efdd7c65b890d5f3bacd65fdf6"
+  },
+  "simple-dart-counter/src/services/publicResultsService.js": {
+    "mtime": 1788808594.0431185,
+    "seen": 1795942631.024847,
+    "ast_hash": "ed5f91cdcbd1f8988ae0a67b30fd1a37",
+    "semantic_hash": "ed5f91cdcbd1f8988ae0a67b30fd1a37"
+  },
+  "simple-dart-counter/src/services/syncAdapter/__tests__/cloudSyncAdapter.test.js": {
+    "mtime": 1788808594.0431185,
+    "seen": 1795942631.024847,
+    "ast_hash": "5dd3e8255e3d6ecf1b9298fcd1550ebf",
+    "semantic_hash": "5dd3e8255e3d6ecf1b9298fcd1550ebf"
+  },
+  "simple-dart-counter/src/services/syncAdapter/__tests__/lanRelayConfig.test.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0258815,
+    "ast_hash": "699ed8b1f0092d5cd506519540ebbd3b",
+    "semantic_hash": "699ed8b1f0092d5cd506519540ebbd3b"
+  },
+  "simple-dart-counter/src/services/syncAdapter/__tests__/lanSyncAdapter.test.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0258815,
+    "ast_hash": "2fb64ca41a99e9dbc4b1a3d69f71c7ad",
+    "semantic_hash": "2fb64ca41a99e9dbc4b1a3d69f71c7ad"
+  },
+  "simple-dart-counter/src/services/syncAdapter/cloudSyncAdapter.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0268776,
+    "ast_hash": "014fe3935d1e511c4bce19f971d4d5f9",
+    "semantic_hash": "014fe3935d1e511c4bce19f971d4d5f9"
+  },
+  "simple-dart-counter/src/services/syncAdapter/lanProtocol.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0268776,
+    "ast_hash": "328886deb7be3a50c1a139559e5c50df",
+    "semantic_hash": "328886deb7be3a50c1a139559e5c50df"
+  },
+  "simple-dart-counter/src/services/syncAdapter/lanRelayConfig.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0268776,
+    "ast_hash": "df0e76ac5c11df7f1914413f4d12a186",
+    "semantic_hash": "df0e76ac5c11df7f1914413f4d12a186"
+  },
+  "simple-dart-counter/src/services/syncAdapter/lanSyncAdapter.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0278757,
+    "ast_hash": "a28c5603eaf1edc3679201ca38a42979",
+    "semantic_hash": "a28c5603eaf1edc3679201ca38a42979"
+  },
+  "simple-dart-counter/src/services/tournamentPreRegService.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0278757,
+    "ast_hash": "5a3efafce818247ad1df9c1814dcce85",
+    "semantic_hash": "5a3efafce818247ad1df9c1814dcce85"
+  },
+  "simple-dart-counter/src/services/tournamentSync.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0278757,
+    "ast_hash": "ea07d4e0d637ab86b78424be52256778",
+    "semantic_hash": "ea07d4e0d637ab86b78424be52256778"
+  },
+  "simple-dart-counter/src/test/i18nSetup.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0288756,
+    "ast_hash": "89cebf8068afb1b5ec7d9ca58f471163",
+    "semantic_hash": "89cebf8068afb1b5ec7d9ca58f471163"
+  },
+  "simple-dart-counter/src/test/setup.js": {
+    "mtime": 1787515992.2291775,
+    "seen": 1795942631.0288756,
+    "ast_hash": "98330254b65f5642df627f902ed4f75a",
+    "semantic_hash": "98330254b65f5642df627f902ed4f75a"
+  },
+  "simple-dart-counter/src/translations.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0288756,
+    "ast_hash": "2bf2a9b0288cfcaf54f20c4df1c67fa0",
+    "semantic_hash": "2bf2a9b0288cfcaf54f20c4df1c67fa0"
+  },
+  "simple-dart-counter/src/types/tournamentPreReg.d.ts": {
+    "mtime": 1787584238.2159598,
+    "seen": 1795942631.0298731,
+    "ast_hash": "0f5445a88e018abba2d3d242739443fb",
+    "semantic_hash": "0f5445a88e018abba2d3d242739443fb"
+  },
+  "simple-dart-counter/src/utils/__tests__/appNavigation.test.js": {
+    "mtime": 1788808594.0514627,
+    "seen": 1795942631.0298731,
+    "ast_hash": "0a12011f296976db0e44d256675186d2",
+    "semantic_hash": "0a12011f296976db0e44d256675186d2"
+  },
+  "simple-dart-counter/src/utils/__tests__/appSession.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0308347,
+    "ast_hash": "8488412c4695387c35710764da0d6e99",
+    "semantic_hash": "8488412c4695387c35710764da0d6e99"
+  },
+  "simple-dart-counter/src/utils/__tests__/bankAccount.test.js": {
+    "mtime": 1787515105.0558505,
+    "seen": 1795942631.0308347,
+    "ast_hash": "0239728f2c2753061e714fa7ec324e62",
+    "semantic_hash": "0239728f2c2753061e714fa7ec324e62"
+  },
+  "simple-dart-counter/src/utils/__tests__/contextHelp.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.031831,
+    "ast_hash": "9fb67e077f2fd7b778b66c8a0cd8be23",
+    "semantic_hash": "9fb67e077f2fd7b778b66c8a0cd8be23"
+  },
+  "simple-dart-counter/src/utils/__tests__/csoRanking.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.031831,
+    "ast_hash": "f75418e282adc8b11543049a0134c556",
+    "semantic_hash": "f75418e282adc8b11543049a0134c556"
+  },
+  "simple-dart-counter/src/utils/__tests__/deepEqual.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.031831,
+    "ast_hash": "c79952db44353c0a750031ee091c919b",
+    "semantic_hash": "c79952db44353c0a750031ee091c919b"
+  },
+  "simple-dart-counter/src/utils/__tests__/doublesReferee.test.js": {
+    "mtime": 1787515444.1381803,
+    "seen": 1795942631.0328283,
+    "ast_hash": "02fd4778d03497a3c44f97aae69abfbf",
+    "semantic_hash": "02fd4778d03497a3c44f97aae69abfbf"
+  },
+  "simple-dart-counter/src/utils/__tests__/doublesSeeding.test.js": {
+    "mtime": 1787514730.1375902,
+    "seen": 1795942631.0328283,
+    "ast_hash": "07e09a540cde906b0ee122717cc5d828",
+    "semantic_hash": "07e09a540cde906b0ee122717cc5d828"
+  },
+  "simple-dart-counter/src/utils/__tests__/doublesThrowOrder.test.js": {
+    "mtime": 1787515040.350287,
+    "seen": 1795942631.0328283,
+    "ast_hash": "ed85861201e7e0793efc2293427aa91e",
+    "semantic_hash": "ed85861201e7e0793efc2293427aa91e"
+  },
+  "simple-dart-counter/src/utils/__tests__/drawRandomPairs.test.js": {
+    "mtime": 1787515029.1095593,
+    "seen": 1795942631.0338256,
+    "ast_hash": "9858e0bbb55fc6ca9970492c6fcafee3",
+    "semantic_hash": "9858e0bbb55fc6ca9970492c6fcafee3"
+  },
+  "simple-dart-counter/src/utils/__tests__/firebaseHosting.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0338256,
+    "ast_hash": "e65a2cb957c7f1765ef53d21e82c46f0",
+    "semantic_hash": "e65a2cb957c7f1765ef53d21e82c46f0"
+  },
+  "simple-dart-counter/src/utils/__tests__/groupParallelPlay.test.js": {
+    "mtime": 1787515036.7456515,
+    "seen": 1795942631.0338256,
+    "ast_hash": "7df03116ad20583f5a08eac6ccf4962a",
+    "semantic_hash": "7df03116ad20583f5a08eac6ccf4962a"
+  },
+  "simple-dart-counter/src/utils/__tests__/matchKeepAlive.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0350196,
+    "ast_hash": "01e10dde1fba769e7b28c3d464033b62",
+    "semantic_hash": "01e10dde1fba769e7b28c3d464033b62"
+  },
+  "simple-dart-counter/src/utils/__tests__/matchStats.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0350196,
+    "ast_hash": "31a3be0a847b06b6b7bee277813a85fd",
+    "semantic_hash": "31a3be0a847b06b6b7bee277813a85fd"
+  },
+  "simple-dart-counter/src/utils/__tests__/matchTerminal.test.js": {
+    "mtime": 1791636750.2676568,
+    "seen": 1795942631.0350196,
+    "ast_hash": "f9b007db3e8f57653248bffab73c86cc",
+    "semantic_hash": "f9b007db3e8f57653248bffab73c86cc"
+  },
+  "simple-dart-counter/src/utils/__tests__/onlineGameType.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0360203,
+    "ast_hash": "34cb81233114351a5acfd62afe370f44",
+    "semantic_hash": "34cb81233114351a5acfd62afe370f44"
+  },
+  "simple-dart-counter/src/utils/__tests__/onlineLiveSync.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0360203,
+    "ast_hash": "abb0eac161d348314e558ad7c197682b",
+    "semantic_hash": "abb0eac161d348314e558ad7c197682b"
+  },
+  "simple-dart-counter/src/utils/__tests__/playerIdentity.test.js": {
+    "mtime": 1787515477.111114,
+    "seen": 1795942631.0360203,
+    "ast_hash": "8b3c1d4a2ddaa1ffcb27e11c63a09a62",
+    "semantic_hash": "8b3c1d4a2ddaa1ffcb27e11c63a09a62"
+  },
+  "simple-dart-counter/src/utils/__tests__/preregAdmin.test.js": {
+    "mtime": 1787584238.216957,
+    "seen": 1795942631.0370166,
+    "ast_hash": "f907edbf114f7d707ab75fcde63bea4d",
+    "semantic_hash": "f907edbf114f7d707ab75fcde63bea4d"
+  },
+  "simple-dart-counter/src/utils/__tests__/preregCompetition.test.js": {
+    "mtime": 1787514766.0160124,
+    "seen": 1795942631.0370166,
+    "ast_hash": "d19836580a60f35d2d4e5b9607bd9cb6",
+    "semantic_hash": "d19836580a60f35d2d4e5b9607bd9cb6"
+  },
+  "simple-dart-counter/src/utils/__tests__/preregFinance.test.js": {
+    "mtime": 1787584238.220901,
+    "seen": 1795942631.0370166,
+    "ast_hash": "d27a22ed3193ca71a8c5a39d8ed1b79e",
+    "semantic_hash": "d27a22ed3193ca71a8c5a39d8ed1b79e"
+  },
+  "simple-dart-counter/src/utils/__tests__/preregPlaces.test.js": {
+    "mtime": 1787515047.2314887,
+    "seen": 1795942631.038014,
+    "ast_hash": "2dbf41cb76cae21e9819d0f2950f40aa",
+    "semantic_hash": "2dbf41cb76cae21e9819d0f2950f40aa"
+  },
+  "simple-dart-counter/src/utils/__tests__/preregStorage.test.js": {
+    "mtime": 1787515884.268899,
+    "seen": 1795942631.038014,
+    "ast_hash": "9ec26d801b0295543aec24320f7fa507",
+    "semantic_hash": "9ec26d801b0295543aec24320f7fa507"
+  },
+  "simple-dart-counter/src/utils/__tests__/preregTeamImport.test.js": {
+    "mtime": 1787585823.4561179,
+    "seen": 1795942631.038014,
+    "ast_hash": "dfda898718a1f813de51ab4639299f0a",
+    "semantic_hash": "dfda898718a1f813de51ab4639299f0a"
+  },
+  "simple-dart-counter/src/utils/__tests__/preregTournamentList.test.js": {
+    "mtime": 1787515467.5458987,
+    "seen": 1795942631.0390112,
+    "ast_hash": "ce8ea88f2efadb412be2f23ea1357bc7",
+    "semantic_hash": "ce8ea88f2efadb412be2f23ea1357bc7"
+  },
+  "simple-dart-counter/src/utils/__tests__/prizePool.test.js": {
+    "mtime": 1787515031.798962,
+    "seen": 1795942631.0390112,
+    "ast_hash": "032d715027bd5fc3d34ef65403073ac4",
+    "semantic_hash": "032d715027bd5fc3d34ef65403073ac4"
+  },
+  "simple-dart-counter/src/utils/__tests__/spdQr.test.js": {
+    "mtime": 1787515452.5127966,
+    "seen": 1795942631.0390112,
+    "ast_hash": "1b41f9729a3b08f79a7a1bdc784ece42",
+    "semantic_hash": "1b41f9729a3b08f79a7a1bdc784ece42"
+  },
+  "simple-dart-counter/src/utils/__tests__/staleAssetRecovery.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0400083,
+    "ast_hash": "e840d9418caa1462f488ed7076e9ad31",
+    "semantic_hash": "e840d9418caa1462f488ed7076e9ad31"
+  },
+  "simple-dart-counter/src/utils/__tests__/tabletBoardQr.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0400083,
+    "ast_hash": "7b7f7d82b7ef5ecfc6b12e75a91077ea",
+    "semantic_hash": "7b7f7d82b7ef5ecfc6b12e75a91077ea"
+  },
+  "simple-dart-counter/src/utils/__tests__/tabletBoardSchedule.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0400083,
+    "ast_hash": "3018b2af0d7cf4b1ef98c30bebf3e6ca",
+    "semantic_hash": "3018b2af0d7cf4b1ef98c30bebf3e6ca"
+  },
+  "simple-dart-counter/src/utils/__tests__/tabletCheckInTimeout.test.js": {
+    "mtime": 1791636750.2676568,
+    "seen": 1795942631.0410054,
+    "ast_hash": "658ba091af9931dcb2574b2749b9df40",
+    "semantic_hash": "658ba091af9931dcb2574b2749b9df40"
+  },
+  "simple-dart-counter/src/utils/__tests__/tabletKioskLock.test.js": {
+    "mtime": 1791636750.2676568,
+    "seen": 1795942631.0410054,
+    "ast_hash": "4c1af84f5cb91cfab14ad097562c7b27",
+    "semantic_hash": "4c1af84f5cb91cfab14ad097562c7b27"
+  },
+  "simple-dart-counter/src/utils/__tests__/tournamentCloudPatch.test.js": {
+    "mtime": 1788808594.0670853,
+    "seen": 1795942631.0410054,
+    "ast_hash": "5f0d3e17842d74c874c88b038f6a54e5",
+    "semantic_hash": "5f0d3e17842d74c874c88b038f6a54e5"
+  },
+  "simple-dart-counter/src/utils/__tests__/tournamentGenerator.test.js": {
+    "mtime": 1787515440.6580114,
+    "seen": 1795942631.042003,
+    "ast_hash": "19a2832b6edda93c5d5a47c83f192a0b",
+    "semantic_hash": "19a2832b6edda93c5d5a47c83f192a0b"
+  },
+  "simple-dart-counter/src/utils/__tests__/tournamentLogic.test.js": {
+    "mtime": 1795945310.7963848,
+    "seen": 1795945367.4911737,
+    "ast_hash": "91948ec028127a265e8de18e60746dfd",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/src/utils/__tests__/tournamentRanking.test.js": {
+    "mtime": 1787514766.319122,
+    "seen": 1795942631.042003,
+    "ast_hash": "987e748d761deb217f64b5cf0b22d31b",
+    "semantic_hash": "987e748d761deb217f64b5cf0b22d31b"
+  },
+  "simple-dart-counter/src/utils/__tests__/tournamentRemoteSync.test.js": {
+    "mtime": 1788808594.0827074,
+    "seen": 1795942631.043,
+    "ast_hash": "dab4262d699ba12d357955bfdf8a51d3",
+    "semantic_hash": "dab4262d699ba12d357955bfdf8a51d3"
+  },
+  "simple-dart-counter/src/utils/__tests__/uiResumeStorage.test.js": {
+    "mtime": 1787515886.642687,
+    "seen": 1795942631.043,
+    "ast_hash": "e087235d70c5c70ad0af667016660ce3",
+    "semantic_hash": "e087235d70c5c70ad0af667016660ce3"
+  },
+  "simple-dart-counter/src/utils/__tests__/venueDisplay.test.js": {
+    "mtime": 1791636750.2843125,
+    "seen": 1795942631.0439987,
+    "ast_hash": "fb933bb2fcaf4137041ed81994ded8bc",
+    "semantic_hash": "fb933bb2fcaf4137041ed81994ded8bc"
+  },
+  "simple-dart-counter/src/utils/__tests__/venueDisplayRoutes.test.js": {
+    "mtime": 1788808594.0827074,
+    "seen": 1795942631.0439987,
+    "ast_hash": "5fc13e681436a74eb2e19111d147fb5f",
+    "semantic_hash": "5fc13e681436a74eb2e19111d147fb5f"
+  },
+  "simple-dart-counter/src/utils/__tests__/venueTvWindow.test.js": {
+    "mtime": 1788808594.0827074,
+    "seen": 1795942631.0439987,
+    "ast_hash": "3a4e73be4411fecda63e96275811dacd",
+    "semantic_hash": "3a4e73be4411fecda63e96275811dacd"
+  },
+  "simple-dart-counter/src/utils/__tests__/webrtcIce.test.js": {
+    "mtime": 1788808594.0827074,
+    "seen": 1795942631.0451424,
+    "ast_hash": "e872ceaaf51fd124c162e054d4a7be53",
+    "semantic_hash": "e872ceaaf51fd124c162e054d4a7be53"
+  },
+  "simple-dart-counter/src/utils/appNavigation.js": {
+    "mtime": 1788808594.0827074,
+    "seen": 1795942631.0451424,
+    "ast_hash": "ede64dfaacf12e477b678b0a9b7b145c",
+    "semantic_hash": "ede64dfaacf12e477b678b0a9b7b145c"
+  },
+  "simple-dart-counter/src/utils/appSession.js": {
+    "mtime": 1788808594.0827074,
+    "seen": 1795942631.0451424,
+    "ast_hash": "f8a587798203e3c78bff0814e6dcbb16",
+    "semantic_hash": "f8a587798203e3c78bff0814e6dcbb16"
+  },
+  "simple-dart-counter/src/utils/bankAccount.js": {
+    "mtime": 1787515104.8818507,
+    "seen": 1795942631.0461936,
+    "ast_hash": "d9b49a07815dde30518f9c9890e1fa5c",
+    "semantic_hash": "d9b49a07815dde30518f9c9890e1fa5c"
+  },
+  "simple-dart-counter/src/utils/contextHelp.js": {
+    "mtime": 1788808594.0827074,
+    "seen": 1795942631.0461936,
+    "ast_hash": "f57b140f28ba00d5b275bfebbd91b1ac",
+    "semantic_hash": "f57b140f28ba00d5b275bfebbd91b1ac"
+  },
+  "simple-dart-counter/src/utils/csoRanking.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.0461936,
+    "ast_hash": "39988cce947b334293358f91b9e82a77",
+    "semantic_hash": "39988cce947b334293358f91b9e82a77"
+  },
+  "simple-dart-counter/src/utils/deepEqual.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.0471785,
+    "ast_hash": "fe65d97517b83d65417a5a873a1c5e86",
+    "semantic_hash": "fe65d97517b83d65417a5a873a1c5e86"
+  },
+  "simple-dart-counter/src/utils/doublesReferee.js": {
+    "mtime": 1787478263.4872727,
+    "seen": 1795942631.0471785,
+    "ast_hash": "2ef5f5371d66a6adaba6ed8aad7abe16",
+    "semantic_hash": "2ef5f5371d66a6adaba6ed8aad7abe16"
+  },
+  "simple-dart-counter/src/utils/doublesSeeding.js": {
+    "mtime": 1787471587.2944372,
+    "seen": 1795942631.0471785,
+    "ast_hash": "15a5ac1f3e87bd17e301181a2c5b8eb7",
+    "semantic_hash": "15a5ac1f3e87bd17e301181a2c5b8eb7"
+  },
+  "simple-dart-counter/src/utils/doublesThrowOrder.js": {
+    "mtime": 1787472770.629014,
+    "seen": 1795942631.0481741,
+    "ast_hash": "a29bfbcdddcb0c3e2a9100ce79abc8ce",
+    "semantic_hash": "a29bfbcdddcb0c3e2a9100ce79abc8ce"
+  },
+  "simple-dart-counter/src/utils/drawRandomPairs.js": {
+    "mtime": 1787473741.8747118,
+    "seen": 1795942631.0481741,
+    "ast_hash": "80c7e7e91b0676d8226d660e1dab7a0a",
+    "semantic_hash": "80c7e7e91b0676d8226d660e1dab7a0a"
+  },
+  "simple-dart-counter/src/utils/groupParallelPlay.js": {
+    "mtime": 1787478339.035381,
+    "seen": 1795942631.0481741,
+    "ast_hash": "467c6bd34a160c4a41ee044d034f9e0e",
+    "semantic_hash": "467c6bd34a160c4a41ee044d034f9e0e"
+  },
+  "simple-dart-counter/src/utils/matchKeepAlive.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.0491717,
+    "ast_hash": "233d0c414df499629e86de4e91ee1061",
+    "semantic_hash": "233d0c414df499629e86de4e91ee1061"
+  },
+  "simple-dart-counter/src/utils/matchStats.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.0491717,
+    "ast_hash": "59693cf310c2fb51ca8f6df4d3f1fbfa",
+    "semantic_hash": "59693cf310c2fb51ca8f6df4d3f1fbfa"
+  },
+  "simple-dart-counter/src/utils/matchTerminal.js": {
+    "mtime": 1791636750.2843125,
+    "seen": 1795942631.0501697,
+    "ast_hash": "e699b4fbb8221f7d13604d5817a5273c",
+    "semantic_hash": "e699b4fbb8221f7d13604d5817a5273c"
+  },
+  "simple-dart-counter/src/utils/onlineGameType.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.0501697,
+    "ast_hash": "722dfa780646ccb074d82833ccb79642",
+    "semantic_hash": "722dfa780646ccb074d82833ccb79642"
+  },
+  "simple-dart-counter/src/utils/onlineLiveSync.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.0501697,
+    "ast_hash": "9db977a25ec7621318169596809ff891",
+    "semantic_hash": "9db977a25ec7621318169596809ff891"
+  },
+  "simple-dart-counter/src/utils/openExternalUrl.js": {
+    "mtime": 1787389251.1004171,
+    "seen": 1795942631.051172,
+    "ast_hash": "e3baa3f30fbebb2a287db240a48c4c6b",
+    "semantic_hash": "e3baa3f30fbebb2a287db240a48c4c6b"
+  },
+  "simple-dart-counter/src/utils/playerIdentity.js": {
+    "mtime": 1787390871.977467,
+    "seen": 1795942631.051172,
+    "ast_hash": "61c9ca768e521cf5c060389f2aade2f1",
+    "semantic_hash": "61c9ca768e521cf5c060389f2aade2f1"
+  },
+  "simple-dart-counter/src/utils/preregAdmin.js": {
+    "mtime": 1787584238.2224228,
+    "seen": 1795942631.051172,
+    "ast_hash": "7e9a4d0439acdb6c3c6e468f35c05cc8",
+    "semantic_hash": "7e9a4d0439acdb6c3c6e468f35c05cc8"
+  },
+  "simple-dart-counter/src/utils/preregCompetition.js": {
+    "mtime": 1787473631.7975945,
+    "seen": 1795942631.0521238,
+    "ast_hash": "59a2f78d10e70878d4895fe9b1d63276",
+    "semantic_hash": "59a2f78d10e70878d4895fe9b1d63276"
+  },
+  "simple-dart-counter/src/utils/preregFinance.js": {
+    "mtime": 1787584238.2277417,
+    "seen": 1795942631.0521238,
+    "ast_hash": "bacbc52ec38ae9516549708e87061e68",
+    "semantic_hash": "bacbc52ec38ae9516549708e87061e68"
+  },
+  "simple-dart-counter/src/utils/preregPlaces.js": {
+    "mtime": 1787391727.8449233,
+    "seen": 1795942631.0521238,
+    "ast_hash": "1de10888c74f3c78efb92fe947e2241f",
+    "semantic_hash": "1de10888c74f3c78efb92fe947e2241f"
+  },
+  "simple-dart-counter/src/utils/preregStorage.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.0531616,
+    "ast_hash": "c1da58b42decb91ff95ec6eb2528637a",
+    "semantic_hash": "c1da58b42decb91ff95ec6eb2528637a"
+  },
+  "simple-dart-counter/src/utils/preregTeamImport.js": {
+    "mtime": 1787585682.517924,
+    "seen": 1795942631.0531616,
+    "ast_hash": "899aa3f28111ded5069c8df2060b3d7c",
+    "semantic_hash": "899aa3f28111ded5069c8df2060b3d7c"
+  },
+  "simple-dart-counter/src/utils/preregTournamentList.js": {
+    "mtime": 1787471114.3829772,
+    "seen": 1795942631.0531616,
+    "ast_hash": "19e4166d2d1ae5f888ee6f523317e815",
+    "semantic_hash": "19e4166d2d1ae5f888ee6f523317e815"
+  },
+  "simple-dart-counter/src/utils/prizePool.js": {
+    "mtime": 1785880283.1905074,
+    "seen": 1795942631.0542772,
+    "ast_hash": "27b0dc0e90041f256242879eea07ee9b",
+    "semantic_hash": "27b0dc0e90041f256242879eea07ee9b"
+  },
+  "simple-dart-counter/src/utils/publicResultsRoutes.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.0542772,
+    "ast_hash": "f7ee94eef4c75f2cf983f729d4b8601b",
+    "semantic_hash": "f7ee94eef4c75f2cf983f729d4b8601b"
+  },
+  "simple-dart-counter/src/utils/safeStorage.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.0542772,
+    "ast_hash": "a68f9c47778b997a81f90484a109b112",
+    "semantic_hash": "a68f9c47778b997a81f90484a109b112"
+  },
+  "simple-dart-counter/src/utils/spdQr.js": {
+    "mtime": 1787515467.186674,
+    "seen": 1795942631.055314,
+    "ast_hash": "cf55da215e8a8b4683a0c8a9fd2778cc",
+    "semantic_hash": "cf55da215e8a8b4683a0c8a9fd2778cc"
+  },
+  "simple-dart-counter/src/utils/staleAssetRecovery.js": {
+    "mtime": 1788808594.0983288,
+    "seen": 1795942631.055314,
+    "ast_hash": "f2ca8a725aa395b6ec787a62b0a9db40",
+    "semantic_hash": "f2ca8a725aa395b6ec787a62b0a9db40"
+  },
+  "simple-dart-counter/src/utils/tabletBoardQr.js": {
+    "mtime": 1788808594.113949,
+    "seen": 1795942631.055314,
+    "ast_hash": "fef8eeaaeac402bf32920ed44dc45eff",
+    "semantic_hash": "fef8eeaaeac402bf32920ed44dc45eff"
+  },
+  "simple-dart-counter/src/utils/tabletBoardSchedule.js": {
+    "mtime": 1788808594.113949,
+    "seen": 1795942631.0563118,
+    "ast_hash": "9ff9ba70840bf54b5d409b8dc98b6327",
+    "semantic_hash": "9ff9ba70840bf54b5d409b8dc98b6327"
+  },
+  "simple-dart-counter/src/utils/tabletCheckInTimeout.js": {
+    "mtime": 1786474013.5161605,
+    "seen": 1795942631.0563118,
+    "ast_hash": "56d4d82db7f2ca2eaa6b0f9301629d48",
+    "semantic_hash": "56d4d82db7f2ca2eaa6b0f9301629d48"
+  },
+  "simple-dart-counter/src/utils/tabletKioskLock.js": {
+    "mtime": 1791636750.2843125,
+    "seen": 1795942631.0563118,
+    "ast_hash": "b9bc69a1c1f2cb12dd0ef8fd7fc6a7dc",
+    "semantic_hash": "b9bc69a1c1f2cb12dd0ef8fd7fc6a7dc"
+  },
+  "simple-dart-counter/src/utils/tournamentCloudPatch.js": {
+    "mtime": 1788808594.113949,
+    "seen": 1795942631.05731,
+    "ast_hash": "b3fd6b110b79c2cb6bde7f7e7f4962b6",
+    "semantic_hash": "b3fd6b110b79c2cb6bde7f7e7f4962b6"
+  },
+  "simple-dart-counter/src/utils/tournamentGenerator.js": {
+    "mtime": 1787477905.5424223,
+    "seen": 1795942631.05731,
+    "ast_hash": "91104d646c9e42c686326843c461d984",
+    "semantic_hash": "91104d646c9e42c686326843c461d984"
+  },
+  "simple-dart-counter/src/utils/tournamentLogic.js": {
+    "mtime": 1795945299.8158803,
+    "seen": 1795945367.4911737,
+    "ast_hash": "d2b604f765686193ced5a0e5cd99ab1c",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/src/utils/tournamentRanking.js": {
+    "mtime": 1787471640.1012661,
+    "seen": 1795942631.0583084,
+    "ast_hash": "abf3ff55772d1da769c6bdfbec245266",
+    "semantic_hash": "abf3ff55772d1da769c6bdfbec245266"
+  },
+  "simple-dart-counter/src/utils/tournamentRemoteSync.js": {
+    "mtime": 1788808594.113949,
+    "seen": 1795942631.0583084,
+    "ast_hash": "20e48116b1461ae2f6aad34a8463da79",
+    "semantic_hash": "20e48116b1461ae2f6aad34a8463da79"
+  },
+  "simple-dart-counter/src/utils/uiResumeStorage.js": {
+    "mtime": 1787389264.0942183,
+    "seen": 1795942631.0583084,
+    "ast_hash": "800816929341115e6305aa6878396c18",
+    "semantic_hash": "800816929341115e6305aa6878396c18"
+  },
+  "simple-dart-counter/src/utils/venueDisplay.js": {
+    "mtime": 1791636750.293103,
+    "seen": 1795942631.0593057,
+    "ast_hash": "ddf0b17d5880d7f1df89ba6eb0338f0d",
+    "semantic_hash": "ddf0b17d5880d7f1df89ba6eb0338f0d"
+  },
+  "simple-dart-counter/src/utils/venueDisplayRoutes.js": {
+    "mtime": 1788808594.113949,
+    "seen": 1795942631.0593057,
+    "ast_hash": "6050fe92e4ae5b87ed9b05206ed04611",
+    "semantic_hash": "6050fe92e4ae5b87ed9b05206ed04611"
+  },
+  "simple-dart-counter/src/utils/venueTvWindow.js": {
+    "mtime": 1788808594.113949,
+    "seen": 1795942631.0593057,
+    "ast_hash": "6ae1ace9bc3831b8523e41893fcf1cb6",
+    "semantic_hash": "6ae1ace9bc3831b8523e41893fcf1cb6"
+  },
+  "simple-dart-counter/src/utils/webrtcIce.js": {
+    "mtime": 1788808594.113949,
+    "seen": 1795942631.0603013,
+    "ast_hash": "e0be1ecc5a275c4c30f92ea838e0143f",
+    "semantic_hash": "e0be1ecc5a275c4c30f92ea838e0143f"
+  },
+  "simple-dart-counter/tailwind.config.js": {
+    "mtime": 1791636750.293103,
+    "seen": 1795942631.0603013,
+    "ast_hash": "16cf690602cef3696cfb399c2b74ef85",
+    "semantic_hash": "16cf690602cef3696cfb399c2b74ef85"
+  },
+  "simple-dart-counter/vite.config.js": {
+    "mtime": 1788808594.12957,
+    "seen": 1795942631.0613008,
+    "ast_hash": "297d7e09ef58c554e40157f33eecc703",
+    "semantic_hash": "297d7e09ef58c554e40157f33eecc703"
+  },
+  "AGENTS.md": {
+    "mtime": 1787388502.2227192,
+    "seen": 1795945367.4911737,
+    "ast_hash": "b35879eaaad8d4861d18a84f44a83e96",
+    "semantic_hash": ""
+  },
+  "GEMINI.md": {
+    "mtime": 1791636750.2093441,
+    "seen": 1795945367.4911737,
+    "ast_hash": "87f9f76d3b22d56afaf6d14086c9c607",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/AGENTS.md": {
+    "mtime": 1788808593.8598988,
+    "seen": 1795945367.4911737,
+    "ast_hash": "617a8a1d68448d34ee08c8b2e093cda9",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/GEMINI.md": {
+    "mtime": 1787388502.4474957,
+    "seen": 1795945367.4911737,
+    "ast_hash": "c57e20a54554ea000b1b43e51c36acc9",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/OFFLINE_ARCHITECTURE.md": {
+    "mtime": 1788808593.8598988,
+    "seen": 1795945367.4911737,
+    "ast_hash": "871199a568c441910302a99e7dc932cd",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/README.md": {
+    "mtime": 1771146684.7052944,
+    "seen": 1795945367.4911737,
+    "ast_hash": "3f01850e9fce601d04d6dba39204c1d8",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/index.html": {
+    "mtime": 1788808593.9067633,
+    "seen": 1795945367.4911737,
+    "ast_hash": "04d3100fa694e9072bd515d5cdb3ba54",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/public/privacy.html": {
+    "mtime": 1787390365.6971216,
+    "seen": 1795945367.4911737,
+    "ast_hash": "cab1b104ca1470e2ba7cb42a3fd351f2",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/public/icon-192.png": {
+    "mtime": 1785604166.2979698,
+    "seen": 1795945367.4911737,
+    "ast_hash": "d557ad17696b23ff522f2e151d008f65",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/public/icon-512.png": {
+    "mtime": 1785604031.8027108,
+    "seen": 1795945367.4911737,
+    "ast_hash": "7312a514a61b0becc00f7ce217fe31a6",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/public/icon.svg": {
+    "mtime": 1772655276.7070105,
+    "seen": 1795945367.4911737,
+    "ast_hash": "8326d4078ee24d4314668e6356bec692",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/src/assets/react.svg": {
+    "mtime": 1771146684.7365396,
+    "seen": 1795945367.4911737,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": ""
+  },
+  "simple-dart-counter/functions/package-lock.json": {
+    "mtime": 1787515098.030658,
+    "seen": 1795942631.0613008,
+    "ast_hash": "e4a2091641dfa71293b109a91f8b8f9b",
+    "semantic_hash": "e4a2091641dfa71293b109a91f8b8f9b"
+  },
+  "simple-dart-counter/package-lock.json": {
+    "mtime": 1787516544.934245,
+    "seen": 1795942631.0622919,
+    "ast_hash": "3f85fe535776a31964a789f0b634c047",
+    "semantic_hash": "3f85fe535776a31964a789f0b634c047"
+  }
+}

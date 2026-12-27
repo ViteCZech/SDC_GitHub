@@ -6,6 +6,7 @@ import {
   clearTabletKioskLock,
   isTabletKioskSessionValid,
   loadTabletKioskLocked,
+  ensureKioskPin,
   normalizeKioskPinCandidate,
   persistTabletKioskLocked,
   resolveTabletKioskPin,
@@ -38,11 +39,23 @@ describe('tabletKioskLock', () => {
     expect(normalizeKioskPinCandidate(null)).toBe('');
   });
 
-  it('preferuje heslo tabletu, fallback je PIN turnaje', () => {
+  it('preferuje samostatný kioskPin, pak heslo tabletu a PIN turnaje', () => {
+    expect(resolveTabletKioskPin({ kioskPin: '2468', tabletPassword: '9876', activePin: '1234' })).toBe('2468');
     expect(resolveTabletKioskPin({ tabletPassword: '9876', activePin: '1234' })).toBe('9876');
     expect(resolveTabletKioskPin({ tabletPassword: 'ab12', activePin: '1234' })).toBe('1234');
     expect(resolveTabletKioskPin({ tabletPassword: '', activePin: '', tournamentPin: '4321' })).toBe('4321');
     expect(resolveTabletKioskPin({})).toBe('');
+  });
+
+  it('ensureKioskPin drží platný kód jiný než PIN turnaje, jinak losuje', () => {
+    expect(ensureKioskPin('2468', '1234')).toBe('2468');
+    expect(ensureKioskPin(' 2468 ', '1234')).toBe('2468');
+    const replaced = ensureKioskPin('1234', '1234');
+    expect(replaced).toMatch(/^\d{4}$/);
+    expect(replaced).not.toBe('1234');
+    const generated = ensureKioskPin('ab', '9999');
+    expect(generated).toMatch(/^\d{4}$/);
+    expect(generated).not.toBe('9999');
   });
 
   it('verifikace PINu rozlišuje shodu i formát', () => {

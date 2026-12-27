@@ -21,6 +21,7 @@ function stripSecrets(tournamentData) {
   const rest = { ...tournamentData };
   delete rest.tabletPassword;
   delete rest.boardAuthTokens;
+  delete rest.kioskPin;
   delete rest.lanAdminToken;
   return rest;
 }
@@ -155,6 +156,12 @@ export function createLanStore(dataDir = defaultLanDataDir()) {
         state?.tournamentData?.tabletPassword != null
           ? String(state.tournamentData.tabletPassword).trim().slice(0, 5)
           : prev?.tabletPassword || '',
+      kioskPin:
+        state?.tournamentData?.kioskPin != null
+          ? (/^\d{4}$/.test(String(state.tournamentData.kioskPin).trim())
+            ? String(state.tournamentData.kioskPin).trim()
+            : '')
+          : prev?.kioskPin || '',
       boardAuthTokens:
         state?.tournamentData?.boardAuthTokens && typeof state.tournamentData.boardAuthTokens === 'object'
           ? clone(state.tournamentData.boardAuthTokens, {})
@@ -193,9 +200,11 @@ export function createLanStore(dataDir = defaultLanDataDir()) {
     const password = String(opts.tabletPassword ?? '').trim().slice(0, 5);
     const board = String(opts.board ?? '').replace(/\D/g, '').slice(0, 2);
     const tokens = rec.boardAuthTokens && typeof rec.boardAuthTokens === 'object' ? rec.boardAuthTokens : {};
-    if (token && board && tokens[board] && tokens[board] === token) return { ok: true };
-    if (token && Object.values(tokens).includes(token)) return { ok: true };
-    if (rec.tabletPassword && password && rec.tabletPassword === password) return { ok: true };
+    const kioskPin = /^\d{4}$/.test(String(rec.kioskPin ?? '').trim()) ? String(rec.kioskPin).trim() : '';
+    const granted = kioskPin ? { ok: true, kioskPin } : { ok: true };
+    if (token && board && tokens[board] && tokens[board] === token) return granted;
+    if (token && Object.values(tokens).includes(token)) return granted;
+    if (rec.tabletPassword && password && rec.tabletPassword === password) return granted;
     if (!rec.tabletPassword && !Object.keys(tokens).length) return { ok: true };
     if (!rec.tabletPassword && !token) return { ok: true };
     return { ok: false, reason: 'bad_password' };
@@ -276,6 +285,7 @@ export function createLanStore(dataDir = defaultLanDataDir()) {
       if (!rec) return null;
       return {
         tabletPassword: rec.tabletPassword || '',
+        kioskPin: rec.kioskPin || '',
         boardAuthTokens: rec.boardAuthTokens || null,
       };
     },

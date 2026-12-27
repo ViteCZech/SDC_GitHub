@@ -328,6 +328,9 @@ gameStatsTitle: 'Game Statistics', activity7Days: 'Activity (Last 7 Days)',
       'Game tablets are enabled — set a password for them (1–5 characters, must differ from the PIN). You cannot continue without it.',
     tournTabletPasswordInvalid: 'Game-tablet password must be 1–5 characters and must not match the PIN.',
     tournTabletPasswordDistinct: 'Password must not be the same as the tournament PIN.',
+    tournKioskPinLabel: 'Kiosk PIN',
+    tournKioskPinHint:
+      '4 digits, different from the tournament PIN. The board tablet asks for it to unlock. An empty field gets a random code.',
     preregCsoRecreationalHint:
       'If you are not in the CSO ranking, enter your name manually — registration will proceed without a CSO ID.',
     tabletQrSectionTitle: 'Boards / Tablets',

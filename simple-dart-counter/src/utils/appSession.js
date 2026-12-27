@@ -12,6 +12,7 @@ export const SESSION_PIN_KEY = 'dartsSessionPin';
 export const SESSION_BOARD_KEY = 'dartsSessionBoard';
 export const SESSION_TABLET_PW_KEY = 'dartsSessionTabletPw';
 export const SESSION_BOARD_TOKEN_KEY = 'dartsSessionBoardToken';
+export const SESSION_KIOSK_PIN_KEY = 'dartsSessionKioskPin';
 export const LOCAL_TOURNAMENT_HISTORY_KEY = 'darts_history_local';
 
 export function generatePin() {
@@ -45,6 +46,8 @@ export function createDefaultTournamentDraft() {
     cloudEnabled: false,
     /** Heslo pro herní tablety (max. 5 znaků, odlišné od PIN); jen při cloudEnabled */
     tabletPassword: '',
+    /** Samostatný 4místný Kiosk PIN tabletu (jiný než PIN turnaje); jen při cloudEnabled */
+    kioskPin: '',
     /** Žebříček ČŠO (Stedar) pro našeptávač v kroku 2: 'men' | 'women' */
     csoRankingGender: 'men',
     /** Zapnout oficiální žebříček ČŠO (našeptávač + auto-ranking) v kroku 2 */
@@ -56,7 +59,7 @@ export function createDefaultTournamentDraft() {
   };
 }
 
-export function persistSpectatorSession(role, pin, boardStr = '', tabletPassword = '', boardToken = '') {
+export function persistSpectatorSession(role, pin, boardStr = '', tabletPassword = '', boardToken = '', kioskPin = '') {
   if (role !== 'viewer' && role !== 'tablet') return;
   const p = String(pin ?? '').trim();
   if (!/^\d{4}$/.test(p)) return;
@@ -66,6 +69,9 @@ export function persistSpectatorSession(role, pin, boardStr = '', tabletPassword
     safeStorage.setItem(SESSION_BOARD_KEY, String(boardStr ?? '').trim());
     const bt = String(boardToken ?? '').trim();
     const tp = String(tabletPassword ?? '').trim().slice(0, 5);
+    const kp = String(kioskPin ?? '').trim();
+    if (/^\d{4}$/.test(kp)) safeStorage.setItem(SESSION_KIOSK_PIN_KEY, kp);
+    else safeStorage.removeItem(SESSION_KIOSK_PIN_KEY);
     if (bt) {
       safeStorage.setItem(SESSION_BOARD_TOKEN_KEY, bt);
       safeStorage.removeItem(SESSION_TABLET_PW_KEY);
@@ -78,6 +84,7 @@ export function persistSpectatorSession(role, pin, boardStr = '', tabletPassword
     safeStorage.removeItem(SESSION_BOARD_KEY);
     safeStorage.removeItem(SESSION_TABLET_PW_KEY);
     safeStorage.removeItem(SESSION_BOARD_TOKEN_KEY);
+    safeStorage.removeItem(SESSION_KIOSK_PIN_KEY);
   }
 }
 
@@ -87,11 +94,21 @@ export function clearSpectatorSession() {
   safeStorage.removeItem(SESSION_BOARD_KEY);
   safeStorage.removeItem(SESSION_TABLET_PW_KEY);
   safeStorage.removeItem(SESSION_BOARD_TOKEN_KEY);
+  safeStorage.removeItem(SESSION_KIOSK_PIN_KEY);
 }
 
 export function loadStoredTabletPassword() {
   try {
     return String(safeStorage.getItem(SESSION_TABLET_PW_KEY) ?? '').trim().slice(0, 5);
+  } catch {
+    return '';
+  }
+}
+
+export function loadStoredKioskPin() {
+  try {
+    const kp = String(safeStorage.getItem(SESSION_KIOSK_PIN_KEY) ?? '').trim();
+    return /^\d{4}$/.test(kp) ? kp : '';
   } catch {
     return '';
   }

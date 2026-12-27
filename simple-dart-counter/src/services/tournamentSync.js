@@ -87,10 +87,13 @@ export function splitTournamentSecrets(tournamentData) {
   if (!tournamentData || typeof tournamentData !== 'object') {
     return { publicData: tournamentData, secrets: null };
   }
-  const { tabletPassword, boardAuthTokens, ...rest } = tournamentData;
+  const { tabletPassword, boardAuthTokens, kioskPin, ...rest } = tournamentData;
   const secrets = {};
   const password = tabletPassword != null ? String(tabletPassword).trim().slice(0, 5) : '';
   if (password) secrets.tabletPassword = password;
+  const kp = String(kioskPin ?? '').trim();
+  const tournamentPin = String(tournamentData.pin ?? tournamentData.tournamentId ?? '').trim();
+  if (/^\d{4}$/.test(kp) && kp !== tournamentPin) secrets.kioskPin = kp;
   if (boardAuthTokens && typeof boardAuthTokens === 'object' && Object.keys(boardAuthTokens).length) {
     secrets.boardAuthTokens = boardAuthTokens;
   }
@@ -104,7 +107,7 @@ function stripSecretsFromListenerData(raw) {
   if (!raw || typeof raw !== 'object') return raw;
   const td = raw.tournamentData;
   if (!td || typeof td !== 'object') return raw;
-  if (!('tabletPassword' in td) && !('boardAuthTokens' in td)) return raw;
+  if (!('tabletPassword' in td) && !('boardAuthTokens' in td) && !('kioskPin' in td)) return raw;
   const { publicData } = splitTournamentSecrets(td);
   return { ...raw, tournamentData: publicData };
 }
@@ -357,6 +360,7 @@ export async function syncTournamentToCloud(pin, tournamentState) {
       if (!wroteTournamentData) {
         update['tournamentData.tabletPassword'] = deleteField();
         update['tournamentData.boardAuthTokens'] = deleteField();
+        update['tournamentData.kioskPin'] = deleteField();
       }
       transaction.update(ref, update);
     });
@@ -917,7 +921,7 @@ export async function verifyTournamentPin(pin) {
  * Herní tablet: ověří PIN + board token / heslo přes Cloud Function (tajemství nejsou ve veřejném dokumentu).
  * @param {string} pin
  * @param {string} [tabletPassword]
- * @returns {Promise<{ ok: boolean, reason?: 'not_found'|'bad_password'|'error' }>}
+ * @returns {Promise<{ ok: boolean, reason?: 'not_found'|'bad_password'|'error', kioskPin?: string }>}
  */
 export async function verifyTabletBoardAccess(pin, tabletPassword, opts = {}) {
   if (!app || !pin) return { ok: false, reason: 'error' };
@@ -933,7 +937,10 @@ export async function verifyTabletBoardAccess(pin, tabletPassword, opts = {}) {
       boardToken: String(opts.boardToken ?? '').trim() || undefined,
     });
     const data = result?.data && typeof result.data === 'object' ? result.data : {};
-    if (data.ok === true) return { ok: true };
+    if (data.ok === true) {
+      const kioskPin = String(data.kioskPin ?? '').trim();
+      return /^\d{4}$/.test(kioskPin) ? { ok: true, kioskPin } : { ok: true };
+    }
     const reason = data.reason === 'bad_password' ? 'bad_password' : 'not_found';
     return { ok: false, reason };
   } catch (err) {
@@ -945,7 +952,7 @@ export async function verifyTabletBoardAccess(pin, tabletPassword, opts = {}) {
 /**
  * Vlastník: načte heslo tabletů a QR tokeny z privátní kolekce.
  * @param {string} pin
- * @returns {Promise<{ tabletPassword?: string, boardAuthTokens?: Record<string, string> }|null>}
+ * @returns {Promise<{ tabletPassword?: string, kioskPin?: string, boardAuthTokens?: Record<string, string> }|null>}
  */
 export async function loadTournamentSecrets(pin) {
   if (!db || !pin) return null;
@@ -958,6 +965,7 @@ export async function loadTournamentSecrets(pin) {
     const data = snap.data() || {};
     return {
       tabletPassword: data.tabletPassword != null ? String(data.tabletPassword) : '',
+      kioskPin: /^\d{4}$/.test(String(data.kioskPin ?? '').trim()) ? String(data.kioskPin).trim() : '',
       boardAuthTokens:
         data.boardAuthTokens && typeof data.boardAuthTokens === 'object'
           ? data.boardAuthTokens
